@@ -15,7 +15,7 @@ from docx.shared import Pt
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from doc_fase3 import fase_3, notas_equipo, explorador  # noqa: E402
+from doc_fase3 import fase_3, notas_equipo, explorador, repositorio  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -199,6 +199,7 @@ def main():
     fase_3(doc, tabla, bullets)
     notas_equipo(doc, tabla, bullets)
     explorador(doc, tabla, bullets)
+    repositorio(doc, tabla, bullets)
     out = ROOT / "docs" / "Proyecto3-CPD.docx"
     doc.save(out)
     print("Documento generado:", out)

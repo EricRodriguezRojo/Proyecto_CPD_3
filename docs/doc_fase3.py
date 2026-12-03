@@ -290,3 +290,42 @@ def explorador(doc, tabla, bullets):
         "page was checked visually in a browser.",
         "Provincial values shown at municipality level are labelled as provincial in the app.",
     ])
+
+
+def repositorio(doc, tabla, bullets):
+    """Sección 7: control de versiones en GitHub y gestión con issues."""
+    doc.add_heading("7. Version control and project tracking (GitHub)", 1)
+    doc.add_heading("What was done", 2)
+    bullets(doc, [
+        "A git repository was created and published to https://github.com/EricRodriguezRojo/Proyecto_CPD_3 "
+        "(branch main).",
+        "History is organised by project phase, one commit per deliverable, with conventional prefixes "
+        "(feat, docs, chore): scaffolding, initial ETL, phase 2 data lake, phase 3 warehouse, Streamlit "
+        "explorer and documentation.",
+        "One GitHub issue per piece of completed work (and one per pending phase) records what was done, "
+        "how, and why it matters; completed issues are closed with a link to the commit.",
+        "A README explains the layout, the run order and the known limitations.",
+        "Issues created: #1-#8 (completed work, closed with the commit that delivered it), #9-#11 (phases 4, "
+        "5 and 6) and #12-#14 (technical debt: municipality coordinates, a real unemployment dataset, "
+        "homonymous municipalities and education coverage).",
+        "Authentication: the push used the stored Git credentials; the GitHub CLI was authorised with the "
+        "browser device flow by the repository owner, so no password or token was ever shared.",
+    ])
+    doc.add_heading("How it is organised", 2)
+    tabla(doc, ["Versioned", "Not versioned (and why)"], [
+        ["Code (etl/, app/, docs/ generators), documentation, README", "Virtual environment (rebuildable)"],
+        ["Clean data in Parquet and the small CSVs", "Raw layer data/raw: large, comes from the shared Drive "
+         "(only the provincial coefficients and the INE municipality dictionary are kept)"],
+        ["Warehouse tables as CSV and Parquet", "Three CSVs above 40 MB and the DuckDB file: they are "
+         "recreated by the ETL scripts and would bloat the repository (GitHub limit: 100 MB per file)"],
+        ["Team notes (docs/notas_fuentes)", "chatbot_template: an unrelated project with its own repository"],
+    ])
+    doc.add_heading("Why it matters", 2)
+    bullets(doc, [
+        "Traceability: every change has an author, a date and a reason, which the grading rubric values "
+        "(well-organised repository, good practices).",
+        "Teamwork: both team members work on the same code and can review each other's changes.",
+        "Reproducibility: anyone can clone the repository, download the raw data and rebuild every table "
+        "with four commands.",
+        "Issues turn the work into a visible backlog: what is done, what is pending and what was learnt.",
+    ])

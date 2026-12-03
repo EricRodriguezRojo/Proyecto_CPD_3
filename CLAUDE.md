@@ -83,7 +83,8 @@ organizado con buenas prácticas y un vídeo con variedad de casos de uso.
   Orden: limpieza_datasets.py -> territorio.py -> construir_dwh.py -> docs/generar_documentacion.py.
 - Fase 3 hecha. Limitaciones: 17 nombres homónimos sin asignar, estudios solo en ~4.100 municipios, clima/suelo/
   telecom/agua a nivel provincia, sin coordenadas de municipio, `Tasa_Desempleo_ine` no es desempleo.
-- Siguiente: Fase 4 (EDA y correlaciones).
+- App Streamlit: `streamlit run app/streamlit_app.py` (o lanzar_app.bat). Repo y issues en GitHub (EricRodriguezRojo/Proyecto_CPD_3, issues 1-14).
+- Siguiente: Fase 4 (EDA y correlaciones), issue 9.
 - Capas `data/clean/` y `data/clean/{csv,parquet}`: capas del Data Lake.
 - `chatbot_template/`: plantilla heredada de otro proyecto (chatbot con Telegram y WhatsApp, `uv`).
   Contiene el dashboard Streamlit de Red Eléctrica:
