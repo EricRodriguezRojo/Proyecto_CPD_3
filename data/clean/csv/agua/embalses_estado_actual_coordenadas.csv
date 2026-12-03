@@ -1,0 +1,445 @@
+id,name,slug,province,basin,river,maximum_capacity_hm3,latitude,longitude,observed_at,volume_hm3,capacity_hm3,fill_percentage,freshness_status
+42,A Frieira (Vile),a-frieira-vile,Ourense,Miño-Sil,Miño,44.4,42.1554,-8.1972,2026-12-01,37.0,44.0,84.09,fresh
+269,Aceña,acena,Ávila,Tajo,Aceña,24.0,40.622758,-4.220933,2026-12-01,12.0,24.0,50.0,fresh
+270,"Agavanzal, Nª Sª de",agavanzal-n-s-de,Zamora,Duero,Tera,36.0,41.982928,-6.205491,2026-12-01,32.0,36.0,88.89,fresh
+271,Agrio (Aznalcollar),agrio-aznalcollar,Sevilla,Guadalquivir,Agrio,20.0,37.550918,-6.303489,2026-12-01,18.0,20.0,90.0,fresh
+272,Aguascebas,aguascebas,Jaén,Guadalquivir,Aguascebas Chico,6.37,38.044651,-2.948251,2026-12-01,3.0,6.0,50.0,fresh
+273,Águeda,agueda,Salamanca,Duero,Águeda,15.0,40.513473,-6.485912,2026-12-01,11.0,15.0,73.33,fresh
+274,"Aguijón, El",aguijon-el,Badajoz,Guadiana,Alcarrache,11.0,38.474055,-6.901868,2026-12-01,10.0,11.0,90.91,fresh
+52,Aguilar de Campoo,aguilar-de-campoo,Palencia,Duero,Pisuerga,247.0,42.816171,-4.3313,2026-12-01,103.0,247.0,41.7,fresh
+1013,Aixola,aixola,Gipuzkoa,País Vasco Interna,Ego,2.726,43.157838,-2.506782,,,,,
+275,Alange,alange,Badajoz,Guadiana,Matachel,852.0,38.715689,-6.243405,2026-12-01,432.0,852.0,50.7,fresh
+43,Alarcón,alarcon,Cuenca,Júcar,Júcar,1112.0,39.700006,-2.206468,2026-12-01,799.0,1118.0,71.47,fresh
+1078,Albagés,albages,Lleida,Ebro,Set,83.87,41.4561,0.7637,,,,,
+276,Albarellos,albarellos,Ourense,Miño-Sil,Avia,91.0,42.387246,-8.213485,2026-12-01,38.0,91.0,41.76,fresh
+277,Albiña,albina,Araba/Álava,Ebro,Illumpe Erreka,5.0,43.002048,-2.621119,2026-12-01,3.0,5.0,60.0,fresh
+278,Alcañiz (Estanca),alcaniz-estanca,Teruel,Ebro,Guadalope,7.0,41.061345,-0.192694,2026-12-01,6.0,7.0,85.71,fresh
+14,Alcántara,alcantara,Cáceres,Tajo,Tajo,3161.8,39.777727,-6.437145,2026-12-01,1788.0,3160.0,56.58,fresh
+279,Alcollarín,alcollarin,Cáceres,Guadiana,Alcollarin,52.0,39.266607,-5.757149,2026-12-01,19.0,52.0,36.54,fresh
+280,Alcorlo,alcorlo,Guadalajara,Tajo,Bornoba,180.0,41.027342,-3.03381,2026-12-01,99.0,180.0,55.0,fresh
+281,Aldeadávila,aldeadavila,Salamanca,Duero,Duero,114.0,41.255983,-6.578107,2026-12-01,108.0,114.0,94.74,fresh
+1099,Aldeanueva,aldeanueva,Cáceres,Tajo,Ambroz,0.116,40.264,-5.942,,,,,
+282,Alfilorios,alfilorios,Asturias,Norte cantábrico occidental,Barrea,8.16,43.287802,-5.917225,2026-12-01,3.0,8.0,37.5,fresh
+50,Alfonso XIII,alfonso-xiii,Murcia,Segura,Quipar,13.7,38.206048,-1.605129,2026-12-01,1.0,22.0,4.55,fresh
+283,Algar,algar,Valencia/València,Júcar,Palancia,6.0,39.793731,-0.386196,2026-12-01,0.0,6.0,0.0,fresh
+284,Algeciras,algeciras,Murcia,Segura,Algeciras,45.0,37.893475,-1.403146,2026-12-01,5.0,45.0,11.11,fresh
+285,Alloz,alloz,Navarra,Ebro,Salado,66.0,42.728387,-1.944526,2026-12-01,21.0,66.0,31.82,fresh
+55,Almendra (Villarino),almendra-villarino,Salamanca,Duero,Tormes,2649.0,41.217723,-6.179037,2026-12-01,1007.0,2649.0,38.01,fresh
+286,Almodóvar,almodovar,Cádiz,Guadalete y Barbate,Almodóvar,5.0,36.154701,-5.641231,2026-12-01,3.0,6.0,50.0,fresh
+287,Almoguera,almoguera,Guadalajara,Tajo,Tajo,7.0,40.291447,-2.923108,2026-12-01,6.0,7.0,85.71,fresh
+26,Alqueva,alqueva,Badajoz,Guadiana,Guadiana,4150.0,38.50379,-7.382962,,,,,
+288,Alsa - Mediajo,alsa-mediajo,Cantabria,Norte cantábrico occidental,Torina,22.0,43.090736,-4.023472,2026-12-01,17.0,22.0,77.27,fresh
+289,Amadorio,amadorio,Alicante/Alacant,Júcar,Amadorio,16.0,38.544116,-0.264243,2026-12-01,4.0,16.0,25.0,fresh
+290,Añarbe,anarbe,Gipuzkoa,Norte cantábrico oriental,Anarbe Ibaia,38.0,43.22526,-1.872773,2026-12-01,19.0,38.0,50.0,fresh
+291,Anchuricas,anchuricas,Jaén,Segura,Segura,6.0,38.195485,-2.546533,2026-12-01,4.0,6.0,66.67,fresh
+64,Andévalo,andevalo,Huelva,Guadiana,Malagon,634.4,37.646225,-7.325227,2026-12-01,538.0,634.0,84.86,fresh
+292,Aracena,aracena,Huelva,Guadalquivir,Rivera de Huelva,129.0,37.934031,-6.483964,2026-12-01,112.0,129.0,86.82,fresh
+293,Arbón,arbon,Asturias,Norte cantábrico occidental,Navia,38.2,43.431204,-6.762208,2026-12-01,38.0,41.0,92.68,fresh
+294,Arcos de la Frontera,arcos-de-la-frontera,Cádiz,Guadalete y Barbate,Guadalete,14.0,36.76296,-5.785398,2026-12-01,13.0,14.0,92.86,fresh
+1025,Ardisa,ardisa,Zaragoza,Ebro,Gallego,1.871,42.197277,-0.751653,,,,,
+295,Arenós,arenos,Castellón/Castelló,Júcar,Mijares,137.0,40.104126,-0.578434,2026-12-01,54.0,137.0,39.42,fresh
+296,Arenoso,arenoso,Córdoba,Guadalquivir,Arenoso,167.0,38.061197,-4.426108,2026-12-01,115.0,167.0,68.86,fresh
+297,Argos,argos,Murcia,Segura,Argos,10.0,38.163301,-1.738866,2026-12-01,6.0,10.0,60.0,fresh
+1073,Arguis,arguis,Huesca,Ebro,Isuela,1.981,42.3051,-0.4263,,,,,
+298,Arlanzón,arlanzon,Burgos,Duero,Arlanzón,22.0,42.252633,-3.333843,2026-12-01,14.0,22.0,63.64,fresh
+299,Arquillo de San Blas,arquillo-de-san-blas,Teruel,Júcar,Turia,21.0,40.368162,-1.234452,2026-12-01,14.0,21.0,66.67,fresh
+1097,Árrago (Contraembalse),arrago-contraembalse,Cáceres,Tajo,Arrago,1.43,40.1147,-6.5979,,,,,
+1016,Arriaran,arriaran,Gipuzkoa,País Vasco Interna,Arriaran,3.2,43.073174,-2.239455,,,,,
+300,"Atance, El",atance-el,Guadalajara,Tajo,Salado,35.0,41.098909,-2.771479,2026-12-01,18.0,35.0,51.43,fresh
+301,"Atazar, El",atazar-el,Madrid,Tajo,Lozoya,426.0,40.918501,-3.515627,2026-12-01,270.0,426.0,63.38,fresh
+1102,Azud de Hervás,azud-de-hervas,Cáceres,Tajo,Ambroz,1.0,40.2767,-5.8682,,,,,
+302,Azután,azutan,Toledo,Tajo,Tajo,84.0,39.82117,-5.00735,2026-12-01,75.0,113.0,66.37,fresh
+1046,Bachimaña,bachimana,Huesca,Ebro,Caldares,7.0,42.785596,-0.224166,,,,,
+1017,Baiona,baiona,Pontevedra,Galicia-Costa,Baíña,0.64,42.094831,-8.846706,,,,,
+303,Baños,banos,Cáceres,Tajo,Baños,41.0,40.295279,-5.885593,2026-12-01,25.0,41.0,60.98,fresh
+304,Bao,bao,Ourense,Miño-Sil,Bibei,238.0,42.191333,-7.141019,2026-12-01,159.0,238.0,66.81,fresh
+35,Barasona (Joaquín Costa),barasona-joaquin-costa,Huesca,Ebro,Ésera,92.6,42.155317,0.329906,2026-12-01,72.0,85.0,84.71,fresh
+305,Barbate,barbate,Cádiz,Guadalete y Barbate,Barbate,228.0,36.399425,-5.695121,2026-12-01,156.0,228.0,68.42,fresh
+306,"Barca, La",barca-la,Asturias,Norte cantábrico occidental,Narcea,34.0,43.302194,-6.356354,2026-12-01,20.0,29.0,68.97,fresh
+66,Bárcena,barcena,León,Miño-Sil,Sil,341.0,42.5795,-6.5582,2026-12-01,153.0,341.0,44.87,fresh
+1014,Barrendiola,barrendiola,Gipuzkoa,País Vasco Interna,Urola,1.482,43.007742,-2.346945,,,,,
+307,Barrie de la Maza,barrie-de-la-maza,A Coruña,Galicia-Costa,Tambre,31.0,42.89968,-8.737176,2026-12-01,11.0,31.0,35.48,fresh
+308,Barrios de Luna,barrios-de-luna,León,Duero,Luna,311.0,42.883672,-5.905397,2026-12-01,79.0,311.0,25.4,fresh
+309,Baserca,baserca,Lleida,Ebro,Noguera Ribagorzana,22.0,42.587619,0.760149,2026-12-01,13.0,22.0,59.09,fresh
+1047,Bayco,bayco,Albacete,Segura,Bayco,6.2,38.649728,-1.49872,,,,,
+1018,Beche,beche,A Coruña,Galicia-Costa,Roufrío,0.27,43.181737,-8.304914,,,,,
+310,Beleña,belena,Guadalajara,Tajo,Sorbe,53.0,40.958466,-3.201622,2026-12-01,23.0,53.0,43.4,fresh
+40,Belesar,belesar,Lugo,Miño-Sil,Miño,654.6,42.758718,-7.629855,2026-12-01,188.0,655.0,28.7,fresh
+311,Bellús,bellus,Valencia/València,Júcar,Albaida,69.0,38.920037,-0.459278,2026-12-01,14.0,69.0,20.29,fresh
+8,Bembézar,bembezar,Córdoba,Guadalquivir,Bembézar,332.0,37.966001,-5.286102,2026-12-01,251.0,328.0,76.52,fresh
+312,Benagéber,benageber,Valencia/València,Júcar,Turia,221.0,39.779845,-1.121844,2026-12-01,83.0,221.0,37.56,fresh
+313,Beniarrés,beniarres,Alicante/Alacant,Júcar,Serpis,27.0,38.803938,-0.374615,2026-12-01,7.0,27.0,25.93,fresh
+314,Benínar,beninar,Almería,Sur,Adra,63.0,36.895988,-3.028279,2026-12-01,10.0,63.0,15.87,fresh
+315,Bermejales,bermejales,Granada,Guadalquivir,Cacín,91.011,36.973981,-3.878579,2026-12-01,62.0,91.0,68.13,fresh
+1058,Bermejales (Contraembalse),bermejales-contraembalse,Granada,Guadalquivir,Cacín,0.5,37.0982,-3.9309,,,,,
+316,Béznar,beznar,Granada,Sur,Izbor,53.0,36.922461,-3.555839,2026-12-01,34.0,53.0,64.15,fresh
+317,Boadella,boadella,Girona,Cataluña (cuencas internas),Muga,61.0,42.346472,2.810856,2026-12-01,38.0,61.0,62.3,fresh
+21,Bolarque,bolarque,Guadalajara,Tajo,Tajo,31.0,40.426421,-2.78797,2026-12-01,27.0,31.0,87.1,fresh
+318,Boquerón,boqueron,Badajoz,Guadiana,Rosal,5.51,39.15654,-6.407408,2026-12-01,3.0,6.0,50.0,fresh
+319,Borbollon,borbollon,Cáceres,Tajo,Arrago,88.0,40.141937,-6.553212,2026-12-01,59.0,88.0,67.05,fresh
+11,Bornos,bornos,Cádiz,Guadalete y Barbate,Guadalete,195.0,36.827475,-5.704406,2026-12-01,132.0,200.0,66.0,fresh
+320,Brovales,brovales,Badajoz,Guadiana,Brovales,7.0,38.356595,-6.698119,2026-12-01,5.0,7.0,71.43,fresh
+321,Búbal,bubal,Huesca,Ebro,Gallego,63.0,42.704248,-0.310502,2026-12-01,18.0,63.0,28.57,fresh
+20,Buendía,buendia,Cuenca,Tajo,Guadiela,1637.9,40.369882,-2.600993,2026-12-01,807.0,1705.0,47.33,fresh
+322,Búrdalo,burdalo,Cáceres,Guadiana,Búrdalo,79.0,39.199674,-5.942585,2026-12-01,23.0,79.0,29.11,fresh
+323,Burgomillodo,burgomillodo,Segovia,Duero,Duratón,14.0,41.331297,-3.879914,2026-12-01,7.0,14.0,50.0,fresh
+324,Burguillo - Puente Nuevo,burguillo-puente-nuevo,Ávila,Tajo,Alberche,201.0,40.43387,-4.59933,2026-12-01,90.0,201.0,44.78,fresh
+325,Buseo,buseo,Valencia/València,Júcar,Reatillo,8.0,39.585488,-0.949364,2026-12-01,1.0,8.0,12.5,fresh
+326,Cáceres - Guadiloba,caceres-guadiloba,Cáceres,Tajo,Guadiloba,20.0,39.484348,-6.28255,2026-12-01,9.0,20.0,45.0,fresh
+327,Cala,cala,Sevilla,Guadalquivir,Cala,59.0,37.729839,-6.117188,2026-12-01,28.0,59.0,47.46,fresh
+328,Calanda,calanda,Teruel,Ebro,Guadalope,54.0,40.898305,-0.213007,2026-12-01,25.0,54.0,46.3,fresh
+1019,Caldas de Reis,caldas-de-reis,Pontevedra,Galicia-Costa,Umia,6.15,42.608257,-8.616027,,,,,
+329,Camarasa,camarasa,Lleida,Ebro,Noguera Pallaresa,163.0,41.962748,0.861981,2026-12-01,84.0,163.0,51.53,fresh
+48,Camarillas,camarillas,Albacete,Segura,Mundo,36.5,38.369048,-1.637899,2026-12-01,12.0,36.0,33.33,fresh
+330,"Campañana, La",campanana-la,León,Miño-Sil,Balen,14.0,42.503408,-6.762308,2026-12-01,7.0,14.0,50.0,fresh
+331,Camporredondo,camporredondo,Palencia,Duero,Carrión,69.0,42.913792,-4.720614,2026-12-01,24.0,69.0,34.78,fresh
+332,Canales,canales,Granada,Guadalquivir,Genil,70.0,37.155955,-3.457884,2026-12-01,56.0,70.0,80.0,fresh
+333,Canchales,canchales,Badajoz,Guadiana,Lacara,26.0,38.976629,-6.517782,2026-12-01,19.0,26.0,73.08,fresh
+334,Cancho del Fresno,cancho-del-fresno,Cáceres,Guadiana,Ruecas,15.0,39.406055,-5.387727,2026-12-01,10.0,15.0,66.67,fresh
+335,Canelles,canelles,Huesca,Ebro,Noguera Ribagorzana,679.0,42.024993,0.622247,2026-12-01,320.0,679.0,47.13,fresh
+336,Cañón de Santolea,canon-de-santolea,Teruel,Ebro,Guadalope,82.0,40.754878,-0.334899,2026-12-01,15.0,82.0,18.29,fresh
+337,Casares de Arbas,casares-de-arbas,León,Duero,Casares,37.0,42.929864,-5.770785,2026-12-01,9.0,37.0,24.32,fresh
+338,Casasola,casasola,Málaga,Sur,Campanillas,22.0,36.814919,-4.499204,2026-12-01,7.0,22.0,31.82,fresh
+339,Caspe II,caspe,Zaragoza,Ebro,Guadalope,82.0,41.12305,-0.020436,2026-12-01,53.0,82.0,64.63,fresh
+1049,Castilseras,castilseras,Ciudad Real,Guadiana,Valdeazogues,5.3,38.743607,-4.788,,,,,
+340,Castrejón,castrejon,Toledo,Tajo,Tajo,44.0,39.85002,-4.275841,2026-12-01,40.0,44.0,90.91,fresh
+38,Castrelo de Miño,castrelo-de-mino,Ourense,Miño-Sil,Miño,60.0,42.323919,-7.984028,2026-12-01,53.0,60.0,88.33,fresh
+341,Castro,castro,Zamora,Duero,Duero,27.0,41.573685,-6.167543,2026-12-01,25.0,27.0,92.59,fresh
+342,Castro de las Cogotas,castro-de-las-cogotas,Ávila,Duero,Adaja,58.0,40.700924,-4.697841,2026-12-01,21.0,58.0,36.21,fresh
+343,"Castro, El",castro-el,Toledo,Tajo,Algodor,7.6,39.794882,-3.755585,2026-12-01,3.0,8.0,37.5,fresh
+1031,Catllar (Gaià),catllar-gai,Tarragona,Cataluña (cuencas internas),Gaià,60.04,41.213399,1.330552,,,,,
+344,Cavallers,cavallers,Lleida,Ebro,Noguera de Tor,16.0,42.590741,0.856416,2026-12-01,15.0,16.0,93.75,fresh
+345,Cazalegas,cazalegas,Toledo,Tajo,Alberche,7.0,40.026292,-4.679005,2026-12-01,6.0,7.0,85.71,fresh
+346,Cecebre,cecebre,A Coruña,Galicia-Costa,Mero,22.0,43.271498,-8.278116,2026-12-01,9.0,22.0,40.91,fresh
+15,Cedillo,cedillo,Cáceres,Tajo,Tajo,260.0,39.657597,-7.211001,2026-12-01,253.0,260.0,97.31,fresh
+347,Celemín,celemin,Cádiz,Guadalete y Barbate,Celemin,45.0,36.307729,-5.748299,2026-12-01,33.0,45.0,73.33,fresh
+348,Cenza,cenza,Ourense,Miño-Sil,Conselo,40.0,42.203323,-7.263155,2026-12-01,16.0,40.0,40.0,fresh
+1080,Cereceda,cereceda,Burgos,Ebro,Ebro,1.997,42.788,-3.4667,,,,,
+349,Cernadilla,cernadilla,Zamora,Duero,Tera,255.0,42.02261,-6.543806,2026-12-01,81.0,255.0,31.76,fresh
+350,Certescáns,certescans,Lleida,Ebro,Serra Plana,16.0,42.710015,1.301839,2026-12-01,8.0,16.0,50.0,fresh
+351,Cervera,cervera,Palencia,Duero,Rivera,10.0,42.872749,-4.542828,2026-12-01,3.0,10.0,30.0,fresh
+352,Chandrexa,chandrexa,Ourense,Miño-Sil,Navea,61.0,42.250542,-7.383516,2026-12-01,33.0,61.0,54.1,fresh
+353,Chanza,chanza,Huelva,Guadiana,Chanza,338.0,37.62588,-7.461417,2026-12-01,188.0,338.0,55.62,fresh
+1096,Charco del Cura,charco-del-cura,Ávila,Tajo,Alberche,3.47,40.4243,-4.5015,,,,,
+354,Charco Redondo,charco-redondo,Cádiz,Sur,Cañas o Palmones,82.0,36.251282,-5.561736,2026-12-01,46.0,82.0,56.1,fresh
+27,Cijara,cijara,Badajoz,Guadiana,Guadiana,1507.0,39.315083,-4.846661,2026-12-01,1181.0,1505.0,78.47,fresh
+355,Ciurana,ciurana,Tarragona,Ebro,Siurana,12.0,41.254205,0.923052,2026-12-01,9.0,12.0,75.0,fresh
+356,"Cohilla, La",cohilla-la,Cantabria,Norte cantábrico occidental,Nansa,12.0,43.124104,-4.395536,2026-12-01,2.0,12.0,16.67,fresh
+357,Colomera,colomera,Granada,Guadalquivir,Colomera,40.0,37.41452,-3.709487,2026-12-01,31.0,40.0,77.5,fresh
+53,Compuerto,compuerto,Palencia,Duero,Carrión,95.0,42.876485,-4.784402,2026-12-01,25.0,95.0,26.32,fresh
+358,Concepción,concepcion,Málaga,Sur,Verde,62.0,36.557524,-4.962588,2026-12-01,26.0,62.0,41.94,fresh
+359,"Conchas, Las",conchas-las,Ourense,Miño-Sil,Limia,71.51,41.96941,-7.983859,2026-12-01,29.0,80.0,36.25,fresh
+360,Conde Guadalhorce,conde-guadalhorce,Málaga,Sur,Turón,66.49,36.913933,-4.824189,2026-12-01,38.0,66.0,57.58,fresh
+44,Contreras (Villargordo del Cabriel),contreras-villargordo-del-cabriel,Valencia/València,Júcar,Cabriel,361.0,39.618263,-1.534585,2026-12-01,249.0,361.0,68.98,fresh
+1033,Cordobilla,cordobilla,Córdoba,Guadalquivir,Genil,34.0,37.350592,-4.705774,,,,,
+361,Cornalbo,cornalbo,Badajoz,Guadiana,Albarregas,3.5,38.994453,-6.185588,2026-12-01,2.0,3.0,66.67,fresh
+362,Cortes II,cortes-ii,Valencia/València,Júcar,Júcar,118.0,39.237621,-1.005323,2026-12-01,97.0,118.0,82.2,fresh
+363,Corumbel Bajo,corumbel-bajo,Huelva,"Tinto, Odiel y Piedras",Corumbel,18.0,37.441126,-6.557722,2026-12-01,13.0,19.0,68.42,fresh
+364,Crevillente,crevillente,Alicante/Alacant,Segura,Bosch,13.0,38.261592,-0.794157,2026-12-01,7.0,13.0,53.85,fresh
+1118,Cúber,cuber,Illes Balears,Illes Balears,,4.64,39.7829,2.7924,,,,,
+365,Cubilar,cubilar,Cáceres,Guadiana,Cubilar,6.0,39.246284,-5.470888,2026-12-01,2.0,6.0,33.33,fresh
+366,Cubillas,cubillas,Granada,Guadalquivir,Cubillas,14.0,37.282113,-3.6714,2026-12-01,9.0,14.0,64.29,fresh
+367,Cuerda del Pozo,cuerda-del-pozo,Soria,Duero,Duero,249.0,41.867772,-2.765534,2026-12-01,151.0,249.0,60.64,fresh
+368,Cueva Foradada,cueva-foradada,Teruel,Ebro,Martín,22.078,40.973189,-0.694237,2026-12-01,16.0,22.0,72.73,fresh
+369,Cuevas de Almanzora,cuevas-de-almanzora,Almería,Sur,Almanzora,161.0,37.345542,-1.934857,2026-12-01,14.0,161.0,8.7,fresh
+1056,Dañador,danador,Jaén,Guadalquivir,Dañador,4.0,38.4105,-3.0348,,,,,
+370,Doiras,doiras,Asturias,Norte cantábrico occidental,Navia,97.0,43.311766,-6.838282,2026-12-01,73.0,97.0,75.26,fresh
+1035,Doña Aldonza,dona-aldonza,Jaén,Guadalquivir,Guadalquivir,23.0,37.939793,-3.298806,,,,,
+371,Ebro,ebro,Cantabria,Ebro,Ebro,541.0,43.006497,-3.988254,2026-12-01,271.0,541.0,50.09,fresh
+372,Edrada-Mao,edrada-mao,Ourense,Miño-Sil,Edrada,14.0,42.332714,-7.533328,2026-12-01,8.0,14.0,57.14,fresh
+373,Eiras,eiras,Pontevedra,Galicia-Costa,Oitaven,22.0,42.34186,-8.474002,2026-12-01,18.0,22.0,81.82,fresh
+1034,El Alisillo,el-alisillo,Ciudad Real,Guadalquivir,Montoro,28.0,38.526426,-4.099909,,,,,
+47,El Cenajo,el-cenajo,Albacete,Segura,Segura,436.9,38.386297,-1.878071,2026-12-01,228.0,437.0,52.17,fresh
+1030,El Cobanallo,el-cobanallo,León,Duero,Ería,61.95,42.254131,-6.312428,,,,,
+1044,El Ferial,el-ferial,Navarra,Ebro,Val de La Fuente del Ferial,8.09,42.289927,-1.574326,,,,,
+33,El Grado,el-grado,Huesca,Ebro,Cinca,399.4,42.11003,0.220231,2026-12-01,209.0,400.0,52.25,fresh
+374,El Naranjero,el-naranjero,Valencia/València,Júcar,Júcar,29.0,39.269736,-0.884737,2026-12-01,21.0,29.0,72.41,fresh
+375,El Portillo,el-portillo,Granada,Guadalquivir,Castril,31.0,37.817606,-2.788178,2026-12-01,28.0,31.0,90.32,fresh
+9,El Tranco,el-tranco,Jaén,Guadalquivir,Guadalquivir,497.8,38.130463,-2.79173,2026-12-01,364.0,506.0,71.94,fresh
+376,El Vicario,el-vicario,Ciudad Real,Guadiana,Guadiana,32.0,39.066231,-3.917441,2026-12-01,19.0,32.0,59.38,fresh
+58,El Villar,el-villar,Madrid,Tajo,Lozoya,22.4,40.96672,-3.56156,2026-12-01,12.0,23.0,52.17,fresh
+1039,Encinarejo,encinarejo,Jaén,Guadalquivir,Jándula,15.0,38.194138,-3.985507,,,,,
+377,Enciso,enciso,La Rioja,Ebro,Cidacos,46.0,42.130702,-2.288894,2026-12-01,18.0,46.0,39.13,fresh
+19,Entrepeñas,entrepenas,Guadalajara,Tajo,Tajo,802.56,40.586693,-2.671685,2026-12-01,485.0,813.0,59.66,fresh
+378,Escales,escales,Huesca,Ebro,Noguera Ribagorzana,152.0,42.361871,0.750116,2026-12-01,114.0,152.0,75.0,fresh
+379,Escalona,escalona,Valencia/València,Júcar,Escalona,99.0,39.134449,-0.721762,2026-12-01,5.0,99.0,5.05,fresh
+1051,Escarra,escarra,Huesca,Ebro,Escarra,5.16,42.740376,-0.362981,,,,,
+380,Eúgui,eugui,Navarra,Ebro,Arga,21.0,42.985098,-1.516272,2026-12-01,10.0,21.0,47.62,fresh
+381,Eume,eume,A Coruña,Galicia-Costa,Eume,123.0,43.380092,-7.954123,2026-12-01,87.0,123.0,70.73,fresh
+382,"Fernandina, La",fernandina-la,Jaén,Guadalquivir,Guarrizas,247.0,38.237629,-3.53531,2026-12-01,176.0,247.0,71.26,fresh
+383,Fervenza,fervenza,A Coruña,Galicia-Costa,Xallas,103.0,43.002832,-8.966468,2026-12-01,62.0,103.0,60.19,fresh
+384,Finisterre,finisterre,Toledo,Tajo,Algodor,133.0,39.626364,-3.69363,2026-12-01,23.0,133.0,17.29,fresh
+30,Flix,flix,Tarragona,Ebro,Ebro,4.171,41.233338,0.533188,2026-12-01,10.0,11.0,90.91,fresh
+1053,Foix,foix,Barcelona,Cataluña (cuencas internas),Foix,3.34,41.258393,1.641275,,,,,
+385,Forata,forata,Valencia/València,Júcar,Magro,37.3,39.342228,-0.88325,2026-12-01,16.0,37.0,43.24,fresh
+386,"Forcadas, As",forcadas-as,A Coruña,Galicia-Costa,Das Ferrerias,11.0,43.604354,-8.073577,2026-12-01,4.0,11.0,36.36,fresh
+387,Francisco Abellán,francisco-abellan,Granada,Guadalquivir,Fardes,58.0,37.300204,-3.278591,2026-12-01,26.0,58.0,44.83,fresh
+388,Fresneda,fresneda,Ciudad Real,Guadalquivir,Jándula,19.0,38.540243,-3.626539,2026-12-01,14.0,19.0,73.68,fresh
+1029,Fuente del Azufre,fuente-del-azufre,León,Miño-Sil,Sil,0.86,42.570483,-6.572216,,,,,
+18,Gabriel y Galán,gabriel-y-galan,Cáceres,Tajo,Alagón,924.1,40.315839,-6.128051,2026-12-01,478.0,911.0,52.47,fresh
+1069,Gallipuén,gallipuen,Teruel,Ebro,Guadalopillo,3.698,40.8781,-0.411,,,,,
+23,García de Sola (Puerto Peña),garcia-de-sola-puerto-pena,Badajoz,Guadiana,Guadiana,558.6,39.253722,-5.117013,2026-12-01,291.0,554.0,52.53,fresh
+389,Gargáligas,gargaligas,Badajoz,Guadiana,Gargaligas,21.0,39.196819,-5.354973,2026-12-01,9.0,21.0,42.86,fresh
+390,Gasset,gasset,Ciudad Real,Guadiana,Becea,41.7,39.153055,-3.955932,2026-12-01,24.0,39.0,61.54,fresh
+391,Gergal,gergal,Sevilla,Guadalquivir,Rivera de Huelva,35.0,37.616436,-6.053385,2026-12-01,24.0,35.0,68.57,fresh
+2,Giribaile,giribaile,Jaén,Guadalquivir,Guadalimar,475.5,38.105607,-3.406759,2026-12-01,353.0,491.0,71.89,fresh
+392,González Lacasa,gonzalez-lacasa,La Rioja,Ebro,Albercos,33.0,42.183402,-2.682181,2026-12-01,10.0,33.0,30.3,fresh
+1119,Gorg Blau,gorg-blau,Illes Balears,Illes Balears,,7.34,39.8132,2.8256,,,,,
+393,Guadalcacín II,guadalcacin-ii,Cádiz,Guadalete y Barbate,Majaceite,800.0,36.648985,-5.698409,2026-12-01,668.0,800.0,83.5,fresh
+394,Guadalén,guadalen,Jaén,Guadalquivir,Guadalén,163.0,38.201943,-3.46031,2026-12-01,71.0,163.0,43.56,fresh
+395,Guadalest,guadalest,Alicante/Alacant,Júcar,Beniarda,13.0,38.685268,-0.20181,2026-12-01,3.0,13.0,23.08,fresh
+396,Guadalhorce-Guadalteba,guadalhorce-guadalteba,Málaga,Sur,Guadalhorce,279.0,36.958538,-4.848648,2026-12-01,247.0,279.0,88.53,fresh
+397,Guadalmellato,guadalmellato,Córdoba,Guadalquivir,Guadalmellato,145.0,38.074322,-4.685142,2026-12-01,87.0,145.0,60.0,fresh
+398,Guadalmena,guadalmena,Jaén,Guadalquivir,Guadalmena,345.0,38.419303,-2.893733,2026-12-01,252.0,345.0,73.04,fresh
+1054,Guadanuño,guadanuno,Córdoba,Guadalquivir,Guadanuño,1.68,38.0226,-4.7982,,,,,
+399,Guadarranque,guadarranque,Cádiz,Sur,Guadarranque,88.0,36.323117,-5.477773,2026-12-01,65.0,88.0,73.86,fresh
+400,Guajaraz,guajaraz,Toledo,Tajo,Guajaraz,18.0,39.781266,-4.08783,2026-12-01,15.0,18.0,83.33,fresh
+1075,Guara,guara,Huesca,Ebro,Calcón,3.645,42.234,-0.223,,,,,
+401,Guiamets,guiamets,Tarragona,Ebro,Les Olles,10.46,41.097193,0.763801,2026-12-01,7.0,10.0,70.0,fresh
+402,Guijo de Granadilla,guijo-de-granadilla,Cáceres,Tajo,Alagón,13.0,40.200505,-6.137178,2026-12-01,12.0,13.0,92.31,fresh
+403,Guístolas,guistolas,Ourense,Miño-Sil,Navea,4.73,42.337212,-7.319597,2026-12-01,3.0,5.0,60.0,fresh
+1055,Hornachuelos,hornachuelos,Córdoba,Guadalquivir,Bembézar,12.01,37.828,-5.2361,,,,,
+404,Horno Tejero,horno-tejero,Badajoz,Guadiana,Lacara,24.0,39.170311,-6.433939,2026-12-01,13.0,24.0,54.17,fresh
+405,Huesna,huesna,Sevilla,Guadalquivir,Huesna,135.0,37.809404,-5.688617,2026-12-01,93.0,135.0,68.89,fresh
+1012,Ibai-Eder,ibai-eder,Gipuzkoa,País Vasco Interna,Urola,11.3,43.121058,-2.225602,2026-12-01,6.0,11.0,54.55,fresh
+406,Ibiur,ibiur,Gipuzkoa,País Vasco Interna,Ibiur Erreka,8.0,43.072542,-2.121464,2026-12-01,5.0,8.0,62.5,fresh
+1116,Infierno,infierno-ceuta,Ceuta,Ceuta,,0.599,35.890675,-5.347049,,,,,
+407,Ip,ip,Huesca,Ebro,Ip,5.0,42.720733,-0.457793,2026-12-01,3.0,5.0,60.0,fresh
+408,Irabia,irabia,Navarra,Ebro,Irati,14.0,42.995924,-1.146712,2026-12-01,7.0,14.0,50.0,fresh
+409,Irueña,iruena,Salamanca,Duero,Águeda,110.0,40.405326,-6.62138,2026-12-01,72.0,110.0,65.45,fresh
+36,Itoiz,itoiz,Navarra,Ebro,Irati,418.0,42.847,-1.348491,2026-12-01,133.0,417.0,31.89,fresh
+1,Iznájar,iznajar,Córdoba,Guadalquivir,Genil,981.0,37.2693,-4.292167,2026-12-01,701.0,920.0,76.2,fresh
+410,Jándula,jandula,Jaén,Guadalquivir,Jándula,325.0,38.290443,-3.943241,2026-12-01,182.0,325.0,56.0,fresh
+411,"Jarosa, La",jarosa-la,Madrid,Tajo,Jarosa,7.0,40.667616,-4.123389,2026-12-01,3.0,7.0,42.86,fresh
+412,Jarrama,jarrama,Huelva,"Tinto, Odiel y Piedras",Jarrama,43.0,37.670829,-6.500882,2026-12-01,26.0,43.0,60.47,fresh
+413,Jerte - Plasencia,jerte-plasencia,Cáceres,Tajo,Jerte,58.56,40.130609,-6.017704,2026-12-01,39.0,59.0,66.1,fresh
+1052,José Bautista,jose-bautista,Murcia,Segura,Guadalentín,5.55,37.868765,-1.335108,,,,,
+414,José Torán,jose-toran,Sevilla,Guadalquivir,Guadalbacar,100.911,37.765511,-5.469543,2026-12-01,61.0,101.0,60.4,fresh
+1043,Judío,judio,Murcia,Segura,Judio,8.47,38.292622,-1.42822,,,,,
+415,La Baells,la-baells,Barcelona,Cataluña (cuencas internas),Llobregat,109.43,42.147785,1.895742,2026-12-01,96.0,109.0,88.07,fresh
+10,La Bolera,la-bolera,Jaén,Guadalquivir,Guadalentín,53.2,37.789204,-2.902048,2026-12-01,21.0,54.0,38.89,fresh
+5,La Breña II,la-brena,Córdoba,Guadalquivir,Guadiato,823.4,37.863484,-5.025317,2026-12-01,638.0,823.0,77.52,fresh
+416,La Cabezuela,la-cabezuela,Ciudad Real,Guadiana,Jabalon,43.0,38.711212,-3.262285,2026-12-01,22.0,43.0,51.16,fresh
+49,La Cierva,la-cierva,Murcia,Segura,Mula,5.13,38.064525,-1.493616,2026-12-01,4.0,7.0,57.14,fresh
+417,La Colada,la-colada,Córdoba,Guadiana,Guadamatilla,58.0,38.511089,-5.001618,2026-12-01,48.0,58.0,82.76,fresh
+46,La Fuensanta,la-fuensanta,Albacete,Segura,Segura,209.6,38.370834,-2.2649,2026-12-01,135.0,210.0,64.29,fresh
+418,La Llosa del Cavall,la-llosa-del-cavall,Lleida,Cataluña (cuencas internas),Cardener,80.0,42.118808,1.609439,2026-12-01,63.0,80.0,78.75,fresh
+419,La Muela,la-muela,Valencia/València,Júcar,,20.0,39.233204,-0.928607,2026-12-01,18.0,20.0,90.0,fresh
+420,La Pedrera,la-pedrera,Alicante/Alacant,Segura,Alcoriza,246.0,38.009002,-0.861855,2026-12-01,85.0,246.0,34.55,fresh
+25,La Serena,la-serena,Badajoz,Guadiana,Zújar,3218.8,38.868682,-5.185755,2026-12-01,2633.0,3219.0,81.8,fresh
+45,La Toba,la-toba,Cuenca,Júcar,Júcar,9.7,40.204385,-1.90153,2026-12-01,4.0,10.0,40.0,fresh
+1071,La Trapa,la-trapa,Zaragoza,Ebro,Val de Jaime,1.0,41.160259,0.116309,,,,,
+421,Lanuza,lanuza,Huesca,Ebro,Gallego,17.0,42.759605,-0.32169,2026-12-01,13.0,17.0,76.47,fresh
+1015,Lareo,lareo,Gipuzkoa,País Vasco Interna,Agauntza,2.23,42.975892,-2.11187,,,,,
+1117,Las Adelfas,las-adelfas,Melilla,Melilla,,0.41,35.309,-2.9584,,,,,
+422,Las Fitas,las-fitas,Huesca,Ebro,Carnerario,9.0,41.803733,-0.064701,2026-12-01,5.0,9.0,55.56,fresh
+1072,Las Navas,las-navas,Huesca,Ebro,Astón,2.217,42.2839,-0.6395,,,,,
+423,Laverné,laverne,Zaragoza,Ebro,Laverné,38.0,42.081771,-1.080764,2026-12-01,6.0,38.0,15.79,fresh
+424,Lechago,lechago,Teruel,Ebro,Pancrudo,18.16,40.956354,-1.286902,2026-12-01,11.0,18.0,61.11,fresh
+425,Limonero,limonero,Málaga,Sur,Guadalmedina,22.0,36.773326,-4.429433,2026-12-01,13.0,22.0,59.09,fresh
+426,Linares del Arroyo,linares-del-arroyo,Segovia,Duero,Riaza,54.55,41.499544,-3.531067,2026-12-01,21.0,54.0,38.89,fresh
+1074,Linsoles,linsoles,Huesca,Ebro,Ésera,2.55,42.5809,0.4777,,,,,
+427,Llauset,llauset,Huesca,Ebro,Llauset,17.0,42.583396,0.688397,2026-12-01,11.0,17.0,64.71,fresh
+428,Llerena,llerena,Badajoz,Guadiana,Conejo,8.0,38.299714,-5.910389,2026-12-01,7.0,8.0,87.5,fresh
+429,Loriguilla,loriguilla,Valencia/València,Júcar,Turia,73.0,39.678047,-0.923768,2026-12-01,18.0,73.0,24.66,fresh
+3,Los Hurones,los-hurones,Cádiz,Guadalete y Barbate,Majaceite,136.0,36.692914,-5.524865,2026-12-01,80.0,135.0,59.26,fresh
+430,Los Machos,los-machos,Huelva,"Tinto, Odiel y Piedras",Piedras,12.0,37.302691,-7.190425,2026-12-01,3.0,12.0,25.0,fresh
+431,Los Molinos del Matachel,los-molinos,Badajoz,Guadiana,Matachel,34.0,38.5353,-6.121,2026-12-01,29.0,34.0,85.29,fresh
+1040,Los Rodeos,los-rodeos,Murcia,Segura,Mula,15.01,38.042641,-1.312058,,,,,
+432,Loteta (La),loteta-la,Zaragoza,Ebro,Carrizal,104.0,41.81279,-1.335135,2026-12-01,6.0,104.0,5.77,fresh
+433,Maidevera,maidevera,Zaragoza,Ebro,Aranda,20.0,41.584047,-1.765738,2026-12-01,14.0,20.0,70.0,fresh
+1079,Mairaga,mairaga,Navarra,Ebro,Mairaga,2.321,42.637631,-1.587949,,,,,
+1045,Malvecino,malvecino,Zaragoza,Ebro,Onzanova,7.33,42.204517,-1.397846,,,,,
+434,Mansilla,mansilla,La Rioja,Ebro,Najerilla,68.0,42.145814,-2.948683,2026-12-01,35.0,68.0,51.47,fresh
+435,María Cristina,maria-cristina,Castellón/Castelló,Júcar,Viuda,18.448,40.046552,-0.163518,2026-12-01,4.0,18.0,22.22,fresh
+436,Martín Gonzalo,martin-gonzalo,Córdoba,Guadalquivir,Martin Gonzalo Cordoba,20.0,38.056922,-4.35166,2026-12-01,12.0,20.0,60.0,fresh
+1036,Matahoz,matahoz,Cantabria,Norte cantábrico occidental,Puntedas,22.9,43.073616,-4.011232,,,,,
+437,Matalavilla,matalavilla,León,Miño-Sil,Valseco,65.0,42.835591,-6.430931,2026-12-01,29.0,65.0,44.62,fresh
+32,Mediano,mediano,Huesca,Ebro,Cinca,436.39,42.361563,0.18165,2026-12-01,180.0,435.0,41.38,fresh
+438,"Melonares, Los",melonares-los,Sevilla,Guadalquivir,Viar,186.0,37.765061,-5.89347,2026-12-01,154.0,186.0,82.8,fresh
+28,Mequinenza,mequinenza,Zaragoza,Ebro,Ebro,1372.67,41.339227,-0.039251,2026-12-01,665.0,1373.0,48.43,fresh
+1026,Mezalocha,mezalocha,Zaragoza,Ebro,Huerva,3.151,41.41506,-1.06874,,,,,
+439,"Minilla, La",minilla-la,Sevilla,Guadalquivir,Rivera de Huelva,58.0,37.694815,-6.2028,2026-12-01,30.0,58.0,51.72,fresh
+440,Molino de Chincha,molino-de-chincha,Cuenca,Tajo,Guadiela,6.0,40.543774,-2.168205,2026-12-01,6.0,6.0,100.0,fresh
+441,Moneva,moneva,Zaragoza,Ebro,Aguasvivas,8.0,41.163177,-0.831478,2026-12-01,4.0,8.0,50.0,fresh
+442,Monteagudo de las Vicarías,monteagudo,Soria,Ebro,Nágima,10.0,41.38589,-2.18038,2026-12-01,7.0,10.0,70.0,fresh
+443,Montearagón,montearagon,Huesca,Ebro,Flumen,52.0,42.207517,-0.370487,2026-12-01,24.0,52.0,46.15,fresh
+444,Montefurado,montefurado,Lugo,Miño-Sil,Bibei,10.5,42.363023,-7.228436,2026-12-01,9.0,10.0,90.0,fresh
+1032,Montejaque,montejaque,Málaga,Sur,Campobuche,36.0,36.750608,-5.258769,,,,,
+445,Montijo,montijo,Badajoz,Guadiana,Guadiana,11.0,38.934941,-6.674319,2026-12-01,11.0,11.0,100.0,fresh
+446,Montoro,montoro,Ciudad Real,Guadalquivir,Montoro,105.0,38.544775,-4.127949,2026-12-01,90.0,105.0,85.71,fresh
+1050,Moratalla,moratalla,Murcia,Segura,Moratalla,5.31,38.234775,-1.753657,,,,,
+1077,Mularroya,mularroya,Zaragoza,Ebro,Grío,96.951,41.4749,-1.4268,,,,,
+447,Nagore,nagore,Navarra,Ebro,Urrobi,4.71,42.850471,-1.372322,2026-12-01,4.0,5.0,80.0,fresh
+448,Navacerrada,navacerrada,Madrid,Tajo,Navacerrada,11.0,40.719088,-4.008042,2026-12-01,5.0,11.0,45.45,fresh
+449,Navalcán,navalcan,Toledo,Tajo,Guadyerbas,33.917,40.035941,-5.103585,2026-12-01,22.0,34.0,64.71,fresh
+1098,Navalmoral de la Mata,navalmoral-de-la-mata,Cáceres,Tajo,Arroyo del Baldío de Torreseca,2.83,40.0616,-5.6083,,,,,
+450,Navamuño,navamuno,Salamanca,Tajo,Angostura,14.0,40.342649,-5.781613,2026-12-01,8.0,14.0,57.14,fresh
+451,Negratín,negratin,Granada,Guadalquivir,Guadiana Menor,571.0,37.587053,-2.867007,2026-12-01,328.0,571.0,57.44,fresh
+452,Nogales,nogales,Badajoz,Guadiana,Do Nogales,18.0,38.556107,-6.727284,2026-12-01,12.0,18.0,66.67,fresh
+453,Odiel,odiel,Huelva,"Tinto, Odiel y Piedras",Odiel,8.0,37.792128,-6.610586,2026-12-01,7.0,8.0,87.5,fresh
+454,Oliana,oliana,Lleida,Ebro,Segre,84.0,42.139424,1.31183,2026-12-01,58.0,84.0,69.05,fresh
+455,Olivargas,olivargas,Huelva,"Tinto, Odiel y Piedras",Olivargas,29.0,37.713183,-6.816856,2026-12-01,23.0,29.0,79.31,fresh
+456,Ordunte,ordunte,Burgos,Norte cantábrico oriental,Ordunte,22.0,43.151583,-3.297503,2026-12-01,10.0,22.0,45.45,fresh
+22,Orellana,orellana,Badajoz,Guadiana,Guadiana,802.0,39.046859,-5.395841,2026-12-01,602.0,808.0,74.5,fresh
+1100,Pajarero,pajarero,Ávila,Tajo,Garganta del Pajarero,0.54,40.3128,-4.5594,,,,,
+457,Pajares,pajares,La Rioja,Ebro,Piqueras,35.0,42.07806,-2.59303,2026-12-01,12.0,35.0,34.29,fresh
+458,Pálmaces,palmaces,Guadalajara,Tajo,Canamares,31.0,41.066701,-2.919115,2026-12-01,19.0,31.0,61.29,fresh
+459,"Pardo, El",pardo-el,Madrid,Tajo,Manzanares,43.0,40.573079,-3.79108,2026-12-01,14.0,43.0,32.56,fresh
+460,Parras (Las),parras-las,Teruel,Ebro,Parras,5.0,40.825319,-0.918991,2026-12-01,3.0,5.0,60.0,fresh
+41,Peares,peares,Lugo,Miño-Sil,Miño,182.16,42.528854,-7.704602,2026-12-01,151.0,182.0,82.97,fresh
+1037,Pedro Marín,pedro-marin,Jaén,Guadalquivir,Guadalquivir,19.0,37.9145,-3.363123,,,,,
+461,Pena,pena,Teruel,Ebro,Pena,18.0,40.81256,0.132977,2026-12-01,11.0,18.0,61.11,fresh
+462,"Peña, La",pena-la,Huesca,Ebro,Gallego,15.352,42.389274,-0.730082,2026-12-01,10.0,15.0,66.67,fresh
+463,Peñarroya,penarroya,Ciudad Real,Guadiana,Guadiana,51.0,39.031567,-2.968785,2026-12-01,50.0,51.0,98.04,fresh
+464,Peñarrubia,penarrubia,Ourense,Miño-Sil,Sil,13.0,42.483728,-6.822853,2026-12-01,11.0,13.0,84.62,fresh
+465,Pías (San Agustín),pias-san-agustin,Ourense,Miño-Sil,Bibei,10.0,42.113906,-6.988899,2026-12-01,7.0,10.0,70.0,fresh
+60,Picadas,picadas,Madrid,Tajo,Alberche,15.22,40.337486,-4.258415,2026-12-01,10.0,15.0,66.67,fresh
+466,Piedra Aguda,piedra-aguda,Badajoz,Guadiana,Olivenza,16.0,38.665938,-7.028257,2026-12-01,13.0,16.0,81.25,fresh
+467,Piedras,piedras,Huelva,"Tinto, Odiel y Piedras",Piedras,60.0,37.390671,-7.262343,2026-12-01,23.0,60.0,38.33,fresh
+56,Pinilla,pinilla,Madrid,Tajo,Lozoya,38.05,40.935315,-3.799101,2026-12-01,22.0,38.0,57.89,fresh
+468,"Pintado, El",pintado-el,Sevilla,Guadalquivir,Viar,215.0,38.009292,-5.956825,2026-12-01,173.0,215.0,80.47,fresh
+1042,Pliego,pliego,Murcia,Segura,Pliego,8.74,37.974413,-1.535359,,,,,
+1020,Pontillón de Castro,pontillon-de-castro,Pontevedra,Galicia-Costa,Rons,1.6,42.5001,-8.6227,,,,,
+469,"Pontón Alto, El",ponton-alto-el,Segovia,Duero,Eresma,7.0,40.90726,-4.027423,2026-12-01,6.0,7.0,85.71,fresh
+470,Porma-(Juan Benet),porma-juan-benet,León,Duero,Porma,318.0,42.950791,-5.284086,2026-12-01,127.0,318.0,39.94,fresh
+471,Portaje,portaje,Cáceres,Tajo,Fresnedosa,23.0,39.875553,-6.518967,2026-12-01,18.0,23.0,78.26,fresh
+472,"Portas, Las",portas-las,Ourense,Miño-Sil,Camba,536.0,42.096205,-7.268813,2026-12-01,238.0,536.0,44.4,fresh
+473,"Portiña, La",portina-la,Toledo,Tajo,Portina,5.0,40.003133,-4.840292,2026-12-01,2.0,5.0,40.0,fresh
+65,Portodemouros,portodemouros,A Coruña,Galicia-Costa,Ulla,297.0,42.849084,-8.131192,2026-12-01,100.0,297.0,33.67,fresh
+1095,Pozo de los Ramos,pozo-de-los-ramos,Guadalajara,Tajo,Sorbe,1.12,41.0268,-3.1994,,,,,
+474,Prada,prada,Ourense,Miño-Sil,Xares,122.0,42.275255,-7.034163,2026-12-01,63.0,122.0,51.64,fresh
+475,Proserpina,proserpina,Badajoz,Guadiana,Pardillas,5.0,38.971952,-6.361215,2026-12-01,4.0,5.0,80.0,fresh
+476,Pto. Vallehermoso,pto-vallehermoso,Ciudad Real,Guadiana,Azuer,7.0,38.857199,-3.156129,2026-12-01,6.0,7.0,85.71,fresh
+477,Puebla de Cazalla,puebla-de-cazalla,Sevilla,Guadalquivir,Corbones,63.087,37.116271,-5.218373,2026-12-01,37.0,63.0,58.73,fresh
+478,Puente de Santolea,puente-de-santolea,Teruel,Ebro,Guadalope,18.0,40.747129,-0.343375,2026-12-01,18.0,18.0,100.0,fresh
+6,Puente Nuevo,puente-nuevo,Córdoba,Guadalquivir,Guadiato,281.73,38.138262,-4.975406,2026-12-01,201.0,281.0,71.53,fresh
+479,Puente Porto,puente-porto,Zamora,Duero,Bajo del Castillon,23.0,42.107244,-6.826527,2026-12-01,7.0,23.0,30.43,fresh
+480,Puentes,puentes,Murcia,Segura,Guadalentín,26.0,37.743138,-1.835624,2026-12-01,11.0,26.0,42.31,fresh
+57,Puentes Viejas (Buitrago),puentes-viejas-buitrago,Madrid,Tajo,Lozoya,53.0,41.007277,-3.609887,2026-12-01,34.0,53.0,64.15,fresh
+481,Quéntar,quentar,Granada,Guadalquivir,Aguas Blancas,14.0,37.210675,-3.432059,2026-12-01,0.0,14.0,0.0,fresh
+482,Quiebrajano,quiebrajano,Jaén,Guadalquivir,Quiebrajano,33.0,37.625746,-3.714848,2026-12-01,25.0,33.0,75.76,fresh
+483,Rábanos,rabanos,Soria,Duero,Duero,6.4,41.729997,-2.461094,2026-12-01,6.0,8.0,75.0,fresh
+484,Regajo,regajo,Castellón/Castelló,Júcar,Palancia,6.0,39.893503,-0.52723,2026-12-01,3.0,6.0,50.0,fresh
+1115,Renegado,renegado,Ceuta,Ceuta,,1.645,35.896926,-5.34894,,,,,
+54,Requejada,requejada,Palencia,Duero,Pisuerga,59.0,42.926653,-4.502368,2026-12-01,33.0,59.0,55.93,fresh
+1038,Respomuso,respomuso,Huesca,Ebro,Aguas Limpias,17.87,42.813863,-0.290146,,,,,
+485,Retortillo,retortillo,Sevilla,Guadalquivir,Retortillo,61.0,37.854777,-5.370617,2026-12-01,47.0,61.0,77.05,fresh
+1057,Retortillo (Derivación),retortillo-derivacion,Córdoba,Guadalquivir,Retortillo,3.8,37.747,-5.3086,,,,,
+486,Rialb,rialb,Lleida,Ebro,Segre,404.0,41.999762,1.248208,2026-12-01,228.0,404.0,56.44,fresh
+487,Riaño,riano,León,Duero,Esla,641.0,42.984649,-5.011777,2026-12-01,262.0,641.0,40.87,fresh
+29,Ribarroja,ribarroja,Zaragoza,Ebro,Ebro,210.7,41.317843,0.35455,2026-12-01,203.0,210.0,96.67,fresh
+488,"Ribeira, A",ribeira-a,A Coruña,Galicia-Costa,Eume,33.0,43.475583,-7.807656,2026-12-01,26.0,33.0,78.79,fresh
+489,Ricobayo,ricobayo,Zamora,Duero,Esla,1145.0,41.673314,-5.947118,2026-12-01,316.0,1145.0,27.6,fresh
+490,Riocobo,riocobo,Lugo,Galicia-Costa,Cobo,6.0,43.670526,-7.446578,2026-12-01,3.0,6.0,50.0,fresh
+1041,Riolobos,riolobos,Salamanca,Duero,Riolobos,13.87,40.994881,-5.304174,,,,,
+491,Rioseco,rioseco,Asturias,Norte cantábrico occidental,Nalón,3.72,43.223635,-5.463132,2026-12-01,4.0,4.0,100.0,fresh
+61,Riosequillo,riosequillo,Madrid,Tajo,Lozoya,50.0,40.966765,-3.676613,2026-12-01,31.0,50.0,62.0,fresh
+492,Riudecanyes,riudecanyes,Tarragona,Cataluña (cuencas internas),Riudecanyes,5.32,41.136857,0.952176,2026-12-01,1.0,5.0,20.0,fresh
+493,Rivera de Gata,rivera-de-gata,Cáceres,Tajo,Rivera de Gata,49.0,40.144953,-6.630021,2026-12-01,27.0,49.0,55.1,fresh
+494,Rosarito,rosarito,Toledo,Tajo,Tiétar,82.0,40.100055,-5.272421,2026-12-01,37.0,82.0,45.12,fresh
+495,"Rozas, Las",rozas-las,León,Miño-Sil,Sil,28.0,42.921677,-6.334036,2026-12-01,6.0,28.0,21.43,fresh
+496,Ruecas,ruecas,Cáceres,Guadiana,Ruecas,42.0,39.282101,-5.480389,2026-12-01,24.0,42.0,57.14,fresh
+497,Rules,rules,Granada,Sur,Guadalfeo,111.0,36.875038,-3.47406,2026-12-01,91.0,111.0,81.98,fresh
+498,Rumblar,rumblar,Jaén,Guadalquivir,Rumblar,126.0,38.193433,-3.779014,2026-12-01,79.0,140.0,56.43,fresh
+499,Salas,salas,Ourense,Miño-Sil,Salas,87.0,41.921174,-7.913718,2026-12-01,24.0,87.0,27.59,fresh
+67,Salime,salime,Asturias,Norte cantábrico occidental,Navia,237.8,43.145237,-6.89607,2026-12-01,80.0,238.0,33.61,fresh
+500,Sallente,sallente,Lleida,Ebro,Lora,6.0,42.503839,0.990097,2026-12-01,2.0,6.0,33.33,fresh
+501,Salor,salor,Cáceres,Tajo,Salor,14.0,39.356524,-6.279956,2026-12-01,7.0,14.0,50.0,fresh
+502,San Antón,san-anton,Navarra,Norte cantábrico oriental,Endara,5.0,43.272775,-1.773801,2026-12-01,3.0,5.0,60.0,fresh
+503,San Bartolomé,san-bartolome,Zaragoza,Ebro,Luesia,5.195,42.218232,-1.150269,2026-12-01,2.0,6.0,33.33,fresh
+504,San Clemente,san-clemente,Granada,Guadalquivir,Guardal,117.0,37.86999,-2.64376,2026-12-01,20.0,117.0,17.09,fresh
+505,San José,san-jose,Valladolid,Duero,Duero,6.0,41.407091,-5.247531,2026-12-01,6.0,6.0,100.0,fresh
+59,San Juan,san-juan,Madrid,Tajo,Alberche,144.5,40.394836,-4.378954,2026-12-01,90.0,138.0,65.22,fresh
+506,San Lorenzo,san-lorenzo,La Rioja,Ebro,Cardenas,9.481,42.30361,-2.894568,2026-12-01,9.0,10.0,90.0,fresh
+507,San Martiño,san-martino,Lugo,Miño-Sil,Sil,10.0,42.385981,-7.119632,2026-12-01,9.0,10.0,90.0,fresh
+508,San Pedro,san-pedro,Lugo,Miño-Sil,Sil,6.0,42.433666,-7.682229,2026-12-01,5.0,6.0,83.33,fresh
+4,San Rafael de Navallana,san-rafael-de-navallana,Córdoba,Guadalquivir,Guadalmellato,157.0,37.977718,-4.646106,2026-12-01,100.0,160.0,62.5,fresh
+509,San Salvador,san-salvador,Huesca,Ebro,Clamor,137.0,41.764895,0.202669,2026-12-01,50.0,137.0,36.5,fresh
+510,San Sebastián,san-sebastian,Ourense,Miño-Sil,Bibei,45.02,42.154784,-6.921339,2026-12-01,25.0,46.0,54.35,fresh
+63,Sancho,sancho,Huelva,"Tinto, Odiel y Piedras",Murtigas,58.0,37.472409,-7.032084,2026-12-01,48.0,58.0,82.76,fresh
+511,Sant Pons,sant-pons,Lleida,Cataluña (cuencas internas),Cardener,24.0,41.981745,1.591243,2026-12-01,22.0,24.0,91.67,fresh
+37,Santa Ana,santa-ana,Huesca,Ebro,Noguera Ribagorzana,237.0,41.8843,0.5858,2026-12-01,142.0,237.0,59.92,fresh
+512,Santa Eulalia,santa-eulalia,Ourense,Miño-Sil,Xares,10.0,42.340022,-7.051627,2026-12-01,8.0,10.0,80.0,fresh
+513,Santa María de Belsué,santa-maria-de-belsue,Huesca,Ebro,Flumen,14.0,42.308147,-0.351596,2026-12-01,1.0,14.0,7.14,fresh
+514,Santa Teresa,santa-teresa,Salamanca,Duero,Tormes,496.0,40.594878,-5.582935,2026-12-01,359.0,496.0,72.38,fresh
+515,Santillana,santillana,Madrid,Tajo,Manzanares,91.0,40.723454,-3.8336,2026-12-01,56.0,91.0,61.54,fresh
+39,Santo Estevo,santo-estevo,Ourense,Miño-Sil,Sil,212.0,42.414743,-7.649948,2026-12-01,194.0,213.0,91.08,fresh
+516,Santolea,santolea,Teruel,Ebro,Guadalope,5.0,40.754878,-0.334899,2026-12-01,3.0,5.0,60.0,fresh
+517,Santomera,santomera,Murcia,Segura,Salada,26.0,38.110409,-1.092387,2026-12-01,3.0,26.0,11.54,fresh
+518,Sau,sau,Barcelona,Cataluña (cuencas internas),Ter,165.0,41.976382,2.38981,2026-12-01,119.0,165.0,72.12,fresh
+519,Saucelle,saucelle,Salamanca,Duero,Duero,181.0,41.129212,-6.745845,2026-12-01,176.0,181.0,97.24,fresh
+520,Sequeiros,sequeiros,Lugo,Miño-Sil,Sil,11.0,42.422234,-7.230509,2026-12-01,10.0,11.0,90.91,fresh
+521,Serones,serones,Ávila,Duero,Voltoya,6.0,40.679606,-4.452012,2026-12-01,6.0,6.0,100.0,fresh
+522,Sichar,sichar,Castellón/Castelló,Júcar,Mijares,49.0,40.015719,-0.250063,2026-12-01,18.0,49.0,36.73,fresh
+7,Sierra Boyera,sierra-boyera,Córdoba,Guadalquivir,Guadiato,40.91,38.2621,-5.223,2026-12-01,28.0,39.0,71.79,fresh
+523,Sierra Brava,sierra-brava,Cáceres,Guadiana,Pizarroso,233.0,39.232895,-5.639101,2026-12-01,104.0,233.0,44.64,fresh
+524,Siles,siles,Jaén,Guadalquivir,Guadalimar,30.0,38.404104,-2.612156,2026-12-01,24.0,30.0,80.0,fresh
+34,Sobrón,sobron,Araba/Álava,Ebro,Ebro,20.0,42.765029,-3.154502,2026-12-01,17.0,20.0,85.0,fresh
+525,Sotonera,sotonera,Huesca,Ebro,Sotón,189.0,42.12833,-0.676634,2026-12-01,58.0,189.0,30.69,fresh
+526,Sta Uxia,sta-uxia,A Coruña,Galicia-Costa,Xallas,18.0,42.921628,-9.10167,2026-12-01,14.0,18.0,77.78,fresh
+527,Susqueda,susqueda,Girona,Cataluña (cuencas internas),Ter,233.0,41.97963,2.471634,2026-12-01,192.0,233.0,82.4,fresh
+1076,Tabescán,tabescan,Lleida,Ebro,Noguera de Cardós,0.637,42.6386,1.2566,,,,,
+528,Taibilla,taibilla,Albacete,Segura,Taibilla,9.0,38.184842,-2.257667,2026-12-01,8.0,9.0,88.89,fresh
+529,"Tajera, La",tajera-la,Guadalajara,Tajo,Tajuña,68.0,40.854368,-2.592325,2026-12-01,31.0,64.0,48.44,fresh
+530,Talave,talave,Albacete,Segura,Mundo,35.0,38.5102,-1.893978,2026-12-01,9.0,35.0,25.71,fresh
+531,Tanes,tanes,Asturias,Norte cantábrico occidental,Nalón,34.0,43.204073,-5.401225,2026-12-01,17.0,34.0,50.0,fresh
+532,Tentudia,tentudia,Badajoz,Guadiana,Bodion,5.0,38.091801,-6.315422,2026-12-01,4.0,5.0,80.0,fresh
+533,Terradets,terradets,Lleida,Ebro,Noguera Pallaresa,33.0,42.072308,0.88902,2026-12-01,32.0,33.0,96.97,fresh
+534,Terroba,terroba,La Rioja,Ebro,Leza,8.0,42.252282,-2.448508,2026-12-01,1.0,8.0,12.5,fresh
+535,"Torcas, Las",torcas-las,Zaragoza,Ebro,Huerva,7.0,41.282475,-1.100438,2026-12-01,1.0,7.0,14.29,fresh
+536,Torcón,torcon,Toledo,Tajo,Torcon,7.0,39.618419,-4.366539,2026-12-01,3.0,7.0,42.86,fresh
+537,Torre de Abrahán,torre-de-abrahan,Ciudad Real,Guadiana,Bullaque,183.0,39.39553,-4.244427,2026-12-01,133.0,183.0,72.68,fresh
+538,Torre del Águila,torre-del-aguila,Sevilla,Guadalquivir,Salado de Moron,48.16,37.039219,-5.719813,2026-12-01,7.0,48.0,14.58,fresh
+17,Torrejón-Tajo,torrejon-tajo,Cáceres,Tajo,Tajo,166.0,39.797322,-5.840372,,,,,
+1103,Torrejón-Tiétar,torrejon-tietar,Cáceres,Tajo,Tiétar,18.09,39.8445,-5.9889,,,,,
+1027,Torrollón,torrollon,Huesca,Ebro,Grande,1.62,41.920145,-0.270711,,,,,
+1021,Touro,touro,A Coruña,Galicia-Costa,Ulla,3.78,42.828839,-8.241496,,,,,
+539,Tous - La Ribera,tous-la-ribera,Valencia/València,Júcar,Júcar,379.0,39.19375,-0.709336,2026-12-01,66.0,379.0,17.41,fresh
+540,"Tranquera, La",tranquera-la,Zaragoza,Ebro,Piedra,82.0,41.236704,-1.797919,2026-12-01,47.0,82.0,57.32,fresh
+541,Tremp ó Talárn,tremp-o-talarn,Lleida,Ebro,Noguera Pallaresa,227.0,42.209559,0.946548,2026-12-01,123.0,227.0,54.19,fresh
+542,Ulldecona,ulldecona,Castellón/Castelló,Júcar,Senia,11.0,40.680272,0.225315,2026-12-01,6.0,11.0,54.55,fresh
+543,Ullivarri,ullivarri,Araba/Álava,Ebro,Zadorra Ibaia,147.2,42.918834,-2.572382,2026-12-01,80.0,146.0,54.79,fresh
+544,Urdalur,urdalur,Navarra,Ebro,Altzania,5.4,42.914429,-2.240571,2026-12-01,3.0,6.0,50.0,fresh
+545,Urdiceto,urdiceto,Huesca,Ebro,Urdiceto,5.0,42.665111,0.281088,2026-12-01,2.0,5.0,40.0,fresh
+1011,Urkulu,urkulu,Gipuzkoa,País Vasco Interna,Deba,10.0,43.019454,-2.473738,2026-12-01,8.0,10.0,80.0,fresh
+546,Urrunaga,urrunaga,Araba/Álava,Ebro,Santa Engracia Itsasadar,72.0,42.994972,-2.661751,2026-12-01,37.0,72.0,51.39,fresh
+547,Úzquiza,uzquiza,Burgos,Duero,Arlanzón,75.0,42.292753,-3.342185,2026-12-01,42.0,75.0,56.0,fresh
+548,Vadiello,vadiello,Huesca,Ebro,Guatizalema,16.0,42.253563,-0.275401,2026-12-01,8.0,16.0,50.0,fresh
+549,"Vado, El",vado-el,Guadalajara,Tajo,Jarama,56.0,41.02535,-3.303726,2026-12-01,19.0,56.0,33.93,fresh
+550,Vadomojón,vadomojon,Jaén,Guadalquivir,Guadajoz,145.987,37.620186,-4.197377,2026-12-01,110.0,146.0,75.34,fresh
+551,"Val, El",val-el,Zaragoza,Ebro,Casa,24.0,41.878491,-1.806933,2026-12-01,13.0,24.0,54.17,fresh
+1028,Valcomuna,valcomuna,Teruel,Ebro,Vall Comuna,2.217,41.070226,0.128916,,,,,
+1070,Valdabra,valdabra,Huesca,Ebro,Valdabra,1.346,42.0699,-0.4429,,,,,
+1094,Valdajos,valdajos,Toledo,Tajo,Tajo,0.5,40.0438,-3.3215,,,,,
+16,Valdecañas,valdecanas,Cáceres,Tajo,Tajo,1446.0,39.817054,-5.434062,2026-12-01,764.0,1446.0,52.84,fresh
+552,Valdeinfierno,valdeinfierno,Murcia,Segura,Luchena,11.16,37.813593,-1.980445,2026-12-01,0.0,12.0,0.0,fresh
+553,Valdeobispo,valdeobispo,Cáceres,Tajo,Alagón,53.0,40.139526,-6.195945,2026-12-01,48.0,53.0,90.57,fresh
+554,Valdepatao,valdepatao,Huesca,Ebro,Valdepatao,6.0,41.550481,0.058592,2026-12-01,1.0,6.0,16.67,fresh
+555,Valmayor,valmayor,Madrid,Tajo,Aulencia,124.0,40.554904,-4.062939,2026-12-01,88.0,124.0,70.97,fresh
+556,Valparaíso,valparaiso,Zamora,Duero,Tera,169.0,41.971633,-6.359258,2026-12-01,153.0,169.0,90.53,fresh
+557,Valuengo,valuengo,Badajoz,Guadiana,Ardila,20.0,38.308069,-6.638861,2026-12-01,9.0,20.0,45.0,fresh
+558,Vega del Jabalón,vega-del-jabalon,Ciudad Real,Guadiana,Jabalon,34.0,38.772279,-3.739208,2026-12-01,12.0,34.0,35.29,fresh
+559,Velle,velle,Ourense,Miño-Sil,Miño,17.0,42.41091,-7.783941,2026-12-01,14.0,17.0,82.35,fresh
+560,"Vellón,El-(Pedrezuela)",vellon-el-pedrezuela,Madrid,Tajo,Guadalix,41.0,40.770002,-3.648819,2026-12-01,35.0,41.0,85.37,fresh
+561,"Vencías, Las",vencias-las,Segovia,Duero,Duratón,5.0,41.420675,-3.96001,2026-12-01,4.0,5.0,80.0,fresh
+562,Víboras,viboras,Jaén,Guadalquivir,Viboras,17.0,37.634649,-3.988158,2026-12-01,8.0,17.0,47.06,fresh
+1022,Vilagarcía,vilagarcia,Pontevedra,Galicia-Costa,O Con,0.28,42.61126,-8.723251,,,,,
+1023,Vilasenín,vilasenin,A Coruña,Galicia-Costa,Portigo de Vilasenín,1.4,43.148697,-8.42314,,,,,
+563,Vilasouto,vilasouto,Lugo,Miño-Sil,Mao,21.0,42.665383,-7.410416,2026-12-01,6.0,21.0,28.57,fresh
+1048,Villafranca,villafranca,Córdoba,Guadalquivir,Guadalquivir,6.0,37.95802,-4.532829,,,,,
+564,Villagonzalo,villagonzalo,Salamanca,Duero,Tormes,6.0,40.836986,-5.510247,2026-12-01,6.0,6.0,100.0,fresh
+565,Villagudín,villagudin,A Coruña,Galicia-Costa,Veduido,18.0,43.101264,-8.497995,2026-12-01,17.0,18.0,94.44,fresh
+566,Villalba de los Barros,villalba-de-los-barros,Badajoz,Guadiana,Guadajira,106.0,38.547255,-6.49827,2026-12-01,94.0,106.0,88.68,fresh
+567,Villalcampo,villalcampo,Zamora,Duero,Duero,65.5,41.48351,-6.068507,2026-12-01,64.0,66.0,96.97,fresh
+568,Villameca,villameca,León,Duero,Tuerto,19.0,42.658767,-6.077544,2026-12-01,4.0,19.0,21.05,fresh
+1101,Villar de Plasencia,villar-de-plasencia,Cáceres,Tajo,Garganta de la Oliva,0.059,40.1323,-6.0168,,,,,
+569,Villar del Rey,villar-del-rey,Badajoz,Guadiana,Zapaton,131.0,39.200586,-6.848756,2026-12-01,96.0,131.0,73.28,fresh
+570,"Viñuela, La",vinuela-la,Málaga,Sur,Guaro,165.0,36.882545,-4.174169,2026-12-01,136.0,165.0,82.42,fresh
+571,Yeguas,yeguas,Córdoba,Guadalquivir,Yeguas,229.0,38.101311,-4.216076,2026-12-01,173.0,229.0,75.55,fresh
+31,Yesa,yesa,Navarra,Ebro,Aragón,446.86,42.605478,-1.094677,2026-12-01,119.0,447.0,26.62,fresh
+572,Zahara-El Gastor,zahara-el-gastor,Cádiz,Guadalete y Barbate,Guadalete,223.0,36.833788,-5.362545,2026-12-01,143.0,223.0,64.13,fresh
+1024,Zamáns,zamans,Pontevedra,Galicia-Costa,Zamáns,2.02,42.1599,-8.7029,,,,,
+1093,Zorita,zorita,Guadalajara,Tajo,Tajo,2.61,40.3503,-2.8958,,,,,
+62,Zufre,zufre,Huelva,Guadalquivir,Rivera de Huelva,175.3,37.830278,-6.321219,2026-12-01,134.0,175.0,76.57,fresh
+24,Zújar,zujar,Badajoz,Guadiana,Zújar,309.0,38.90834,-5.441132,2026-12-01,270.0,302.0,89.4,fresh

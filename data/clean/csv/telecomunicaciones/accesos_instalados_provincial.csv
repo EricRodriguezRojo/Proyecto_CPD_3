@@ -1,0 +1,498 @@
+anio,provincia,tecnologia_acceso,lineas_accesos
+2021,Albacete,Accesos instalados FTTH y FTTN,629145.0
+2021,Albacete,Accesos instalados HFC DOCSIS 3.0,96227.0
+2021,Alicante/Alacant,Accesos instalados FTTH y FTTN,3798175.0
+2021,Alicante/Alacant,Accesos instalados HFC DOCSIS 3.0,455855.0
+2021,Almería,Accesos instalados FTTH y FTTN,951649.0
+2021,Almería,Accesos instalados HFC DOCSIS 3.0,66922.0
+2021,Araba/Álava,Accesos instalados FTTH y FTTN,472666.0
+2021,Araba/Álava,Accesos instalados HFC DOCSIS 3.0,90486.0
+2021,Asturias,Accesos instalados FTTH y FTTN,1555438.0
+2021,Asturias,Accesos instalados HFC DOCSIS 3.0,456151.0
+2021,Badajoz,Accesos instalados FTTH y FTTN,903532.0
+2021,Badajoz,Accesos instalados HFC DOCSIS 3.0,500.0
+2021,"Balears, Illes",Accesos instalados FTTH y FTTN,1069436.0
+2021,"Balears, Illes",Accesos instalados HFC DOCSIS 3.0,207246.0
+2021,Barcelona,Accesos instalados FTTH y FTTN,7804412.0
+2021,Barcelona,Accesos instalados HFC DOCSIS 3.0,764648.0
+2021,Bizkaia,Accesos instalados FTTH y FTTN,1808198.0
+2021,Bizkaia,Accesos instalados HFC DOCSIS 3.0,399303.0
+2021,Burgos,Accesos instalados FTTH y FTTN,503418.0
+2021,Burgos,Accesos instalados HFC DOCSIS 3.0,109757.0
+2021,Cantabria,Accesos instalados FTTH y FTTN,798491.0
+2021,Cantabria,Accesos instalados HFC DOCSIS 3.0,183958.0
+2021,Castellón/Castelló,Accesos instalados FTTH y FTTN,1067457.0
+2021,Castellón/Castelló,Accesos instalados HFC DOCSIS 3.0,176004.0
+2021,Ceuta,Accesos instalados FTTH y FTTN,65548.0
+2021,Ciudad Real,Accesos instalados FTTH y FTTN,738801.0
+2021,Ciudad Real,Accesos instalados HFC DOCSIS 3.0,56094.0
+2021,"Coruña, A",Accesos instalados FTTH y FTTN,1374374.0
+2021,"Coruña, A",Accesos instalados HFC DOCSIS 3.0,306987.0
+2021,Cuenca,Accesos instalados FTTH y FTTN,291314.0
+2021,Cuenca,Accesos instalados HFC DOCSIS 3.0,26126.0
+2021,Cáceres,Accesos instalados FTTH y FTTN,493655.0
+2021,Cádiz,Accesos instalados FTTH y FTTN,1347921.0
+2021,Cádiz,Accesos instalados HFC DOCSIS 3.0,325245.0
+2021,Córdoba,Accesos instalados FTTH y FTTN,1074812.0
+2021,Córdoba,Accesos instalados HFC DOCSIS 3.0,123313.0
+2021,Gipuzkoa,Accesos instalados FTTH y FTTN,897392.0
+2021,Gipuzkoa,Accesos instalados HFC DOCSIS 3.0,214908.0
+2021,Girona,Accesos instalados FTTH y FTTN,932055.0
+2021,Girona,Accesos instalados HFC DOCSIS 3.0,30614.0
+2021,Granada,Accesos instalados FTTH y FTTN,1339497.0
+2021,Granada,Accesos instalados HFC DOCSIS 3.0,106222.0
+2021,Guadalajara,Accesos instalados FTTH y FTTN,394997.0
+2021,Guadalajara,Accesos instalados HFC DOCSIS 3.0,34920.0
+2021,Huelva,Accesos instalados FTTH y FTTN,674873.0
+2021,Huelva,Accesos instalados HFC DOCSIS 3.0,76366.0
+2021,Huesca,Accesos instalados FTTH y FTTN,277175.0
+2021,Huesca,Accesos instalados HFC DOCSIS 3.0,26302.0
+2021,Jaén,Accesos instalados FTTH y FTTN,838858.0
+2021,Jaén,Accesos instalados HFC DOCSIS 3.0,83718.0
+2021,León,Accesos instalados FTTH y FTTN,649764.0
+2021,León,Accesos instalados HFC DOCSIS 3.0,139337.0
+2021,Lleida,Accesos instalados FTTH y FTTN,552483.0
+2021,Lleida,Accesos instalados HFC DOCSIS 3.0,45932.0
+2021,Lugo,Accesos instalados FTTH y FTTN,320059.0
+2021,Lugo,Accesos instalados HFC DOCSIS 3.0,90987.0
+2021,Madrid,Accesos instalados FTTH y FTTN,10725685.0
+2021,Madrid,Accesos instalados HFC DOCSIS 3.0,1358419.0
+2021,Melilla,Accesos instalados FTTH y FTTN,87224.0
+2021,Murcia,Accesos instalados FTTH y FTTN,2038832.0
+2021,Murcia,Accesos instalados HFC DOCSIS 3.0,325070.0
+2021,Málaga,Accesos instalados FTTH y FTTN,2701116.0
+2021,Málaga,Accesos instalados HFC DOCSIS 3.0,153632.0
+2021,Navarra,Accesos instalados FTTH y FTTN,848144.0
+2021,Navarra,Accesos instalados HFC DOCSIS 3.0,157542.0
+2021,Ourense,Accesos instalados FTTH y FTTN,426637.0
+2021,Ourense,Accesos instalados HFC DOCSIS 3.0,74509.0
+2021,Palencia,Accesos instalados FTTH y FTTN,218257.0
+2021,Palencia,Accesos instalados HFC DOCSIS 3.0,47173.0
+2021,"Palmas, Las",Accesos instalados FTTH y FTTN,960856.0
+2021,"Palmas, Las",Accesos instalados HFC DOCSIS 3.0,152893.0
+2021,Pontevedra,Accesos instalados FTTH y FTTN,991770.0
+2021,Pontevedra,Accesos instalados HFC DOCSIS 3.0,235448.0
+2021,"Rioja, La",Accesos instalados FTTH y FTTN,545773.0
+2021,"Rioja, La",Accesos instalados HFC DOCSIS 3.0,92636.0
+2021,Salamanca,Accesos instalados FTTH y FTTN,427135.0
+2021,Salamanca,Accesos instalados HFC DOCSIS 3.0,102478.0
+2021,Santa Cruz de Tenerife,Accesos instalados FTTH y FTTN,966984.0
+2021,Santa Cruz de Tenerife,Accesos instalados HFC DOCSIS 3.0,121970.0
+2021,Segovia,Accesos instalados FTTH y FTTN,200275.0
+2021,Segovia,Accesos instalados HFC DOCSIS 3.0,18339.0
+2021,Sevilla,Accesos instalados FTTH y FTTN,3014634.0
+2021,Sevilla,Accesos instalados HFC DOCSIS 3.0,331070.0
+2021,Soria,Accesos instalados FTTH y FTTN,116739.0
+2021,Soria,Accesos instalados HFC DOCSIS 3.0,19632.0
+2021,Tarragona,Accesos instalados FTTH y FTTN,1127270.0
+2021,Tarragona,Accesos instalados HFC DOCSIS 3.0,55249.0
+2021,Teruel,Accesos instalados FTTH y FTTN,160809.0
+2021,Toledo,Accesos instalados FTTH y FTTN,1023471.0
+2021,Toledo,Accesos instalados HFC DOCSIS 3.0,59158.0
+2021,Valencia/València,Accesos instalados FTTH y FTTN,4366534.0
+2021,Valencia/València,Accesos instalados HFC DOCSIS 3.0,977310.0
+2021,Valladolid,Accesos instalados FTTH y FTTN,756735.0
+2021,Valladolid,Accesos instalados HFC DOCSIS 3.0,173407.0
+2021,Zamora,Accesos instalados FTTH y FTTN,182928.0
+2021,Zamora,Accesos instalados HFC DOCSIS 3.0,52544.0
+2021,Zaragoza,Accesos instalados FTTH y FTTN,1457828.0
+2021,Zaragoza,Accesos instalados HFC DOCSIS 3.0,221578.0
+2021,Ávila,Accesos instalados FTTH y FTTN,183562.0
+2021,Ávila,Accesos instalados HFC DOCSIS 3.0,18912.0
+2022,Albacete,Accesos instalados FTTH y FTTN,652637.0
+2022,Albacete,Accesos instalados HFC DOCSIS 3.0,96361.0
+2022,Alicante/Alacant,Accesos instalados FTTH y FTTN,4283519.0
+2022,Alicante/Alacant,Accesos instalados HFC DOCSIS 3.0,462982.0
+2022,Almería,Accesos instalados FTTH y FTTN,1188390.0
+2022,Almería,Accesos instalados HFC DOCSIS 3.0,66912.0
+2022,Araba/Álava,Accesos instalados FTTH y FTTN,526655.0
+2022,Araba/Álava,Accesos instalados HFC DOCSIS 3.0,6089.0
+2022,Asturias,Accesos instalados FTTH y FTTN,1685480.0
+2022,Asturias,Accesos instalados HFC DOCSIS 3.0,55128.0
+2022,Badajoz,Accesos instalados FTTH y FTTN,1002463.0
+2022,Badajoz,Accesos instalados HFC DOCSIS 3.0,300.0
+2022,"Balears, Illes",Accesos instalados FTTH y FTTN,1108630.0
+2022,"Balears, Illes",Accesos instalados HFC DOCSIS 3.0,207243.0
+2022,Barcelona,Accesos instalados FTTH y FTTN,8294464.0
+2022,Barcelona,Accesos instalados HFC DOCSIS 3.0,764019.0
+2022,Bizkaia,Accesos instalados FTTH y FTTN,1997758.0
+2022,Bizkaia,Accesos instalados HFC DOCSIS 3.0,41116.0
+2022,Burgos,Accesos instalados FTTH y FTTN,567614.0
+2022,Burgos,Accesos instalados HFC DOCSIS 3.0,109739.0
+2022,Cantabria,Accesos instalados FTTH y FTTN,838519.0
+2022,Cantabria,Accesos instalados HFC DOCSIS 3.0,183950.0
+2022,Castellón/Castelló,Accesos instalados FTTH y FTTN,1119814.0
+2022,Castellón/Castelló,Accesos instalados HFC DOCSIS 3.0,175958.0
+2022,Ceuta,Accesos instalados FTTH y FTTN,66800.0
+2022,Ciudad Real,Accesos instalados FTTH y FTTN,796406.0
+2022,Ciudad Real,Accesos instalados HFC DOCSIS 3.0,55090.0
+2022,"Coruña, A",Accesos instalados FTTH y FTTN,1603077.0
+2022,"Coruña, A",Accesos instalados HFC DOCSIS 3.0,40853.0
+2022,Cuenca,Accesos instalados FTTH y FTTN,380993.0
+2022,Cuenca,Accesos instalados HFC DOCSIS 3.0,26127.0
+2022,Cáceres,Accesos instalados FTTH y FTTN,538767.0
+2022,Cádiz,Accesos instalados FTTH y FTTN,1459407.0
+2022,Cádiz,Accesos instalados HFC DOCSIS 3.0,325280.0
+2022,Córdoba,Accesos instalados FTTH y FTTN,1177838.0
+2022,Córdoba,Accesos instalados HFC DOCSIS 3.0,121284.0
+2022,Gipuzkoa,Accesos instalados FTTH y FTTN,975330.0
+2022,Gipuzkoa,Accesos instalados HFC DOCSIS 3.0,25376.0
+2022,Girona,Accesos instalados FTTH y FTTN,1076275.0
+2022,Girona,Accesos instalados HFC DOCSIS 3.0,30627.0
+2022,Granada,Accesos instalados FTTH y FTTN,1471681.0
+2022,Granada,Accesos instalados HFC DOCSIS 3.0,106208.0
+2022,Guadalajara,Accesos instalados FTTH y FTTN,417395.0
+2022,Guadalajara,Accesos instalados HFC DOCSIS 3.0,34915.0
+2022,Huelva,Accesos instalados FTTH y FTTN,780450.0
+2022,Huelva,Accesos instalados HFC DOCSIS 3.0,76290.0
+2022,Huesca,Accesos instalados FTTH y FTTN,290157.0
+2022,Huesca,Accesos instalados HFC DOCSIS 3.0,26295.0
+2022,Jaén,Accesos instalados FTTH y FTTN,916965.0
+2022,Jaén,Accesos instalados HFC DOCSIS 3.0,81946.0
+2022,León,Accesos instalados FTTH y FTTN,704441.0
+2022,León,Accesos instalados HFC DOCSIS 3.0,139368.0
+2022,Lleida,Accesos instalados FTTH y FTTN,610414.0
+2022,Lleida,Accesos instalados HFC DOCSIS 3.0,45927.0
+2022,Lugo,Accesos instalados FTTH y FTTN,382649.0
+2022,Lugo,Accesos instalados HFC DOCSIS 3.0,9853.0
+2022,Madrid,Accesos instalados FTTH y FTTN,11184411.0
+2022,Madrid,Accesos instalados HFC DOCSIS 3.0,1360210.0
+2022,Melilla,Accesos instalados FTTH y FTTN,92557.0
+2022,Murcia,Accesos instalados FTTH y FTTN,2191757.0
+2022,Murcia,Accesos instalados HFC DOCSIS 3.0,312186.0
+2022,Málaga,Accesos instalados FTTH y FTTN,2928218.0
+2022,Málaga,Accesos instalados HFC DOCSIS 3.0,153202.0
+2022,Navarra,Accesos instalados FTTH y FTTN,775148.0
+2022,Navarra,Accesos instalados HFC DOCSIS 3.0,157530.0
+2022,Ourense,Accesos instalados FTTH y FTTN,488142.0
+2022,Ourense,Accesos instalados HFC DOCSIS 3.0,5753.0
+2022,Palencia,Accesos instalados FTTH y FTTN,243598.0
+2022,Palencia,Accesos instalados HFC DOCSIS 3.0,47172.0
+2022,"Palmas, Las",Accesos instalados FTTH y FTTN,1080426.0
+2022,"Palmas, Las",Accesos instalados HFC DOCSIS 3.0,153148.0
+2022,Pontevedra,Accesos instalados FTTH y FTTN,1106974.0
+2022,Pontevedra,Accesos instalados HFC DOCSIS 3.0,65834.0
+2022,"Rioja, La",Accesos instalados FTTH y FTTN,618934.0
+2022,"Rioja, La",Accesos instalados HFC DOCSIS 3.0,92624.0
+2022,Salamanca,Accesos instalados FTTH y FTTN,486143.0
+2022,Salamanca,Accesos instalados HFC DOCSIS 3.0,102491.0
+2022,Santa Cruz de Tenerife,Accesos instalados FTTH y FTTN,1056835.0
+2022,Santa Cruz de Tenerife,Accesos instalados HFC DOCSIS 3.0,121999.0
+2022,Segovia,Accesos instalados FTTH y FTTN,232084.0
+2022,Segovia,Accesos instalados HFC DOCSIS 3.0,18337.0
+2022,Sevilla,Accesos instalados FTTH y FTTN,3318723.0
+2022,Sevilla,Accesos instalados HFC DOCSIS 3.0,322448.0
+2022,Soria,Accesos instalados FTTH y FTTN,128206.0
+2022,Soria,Accesos instalados HFC DOCSIS 3.0,19631.0
+2022,Tarragona,Accesos instalados FTTH y FTTN,1290621.0
+2022,Tarragona,Accesos instalados HFC DOCSIS 3.0,55243.0
+2022,Teruel,Accesos instalados FTTH y FTTN,187271.0
+2022,Toledo,Accesos instalados FTTH y FTTN,1198023.0
+2022,Toledo,Accesos instalados HFC DOCSIS 3.0,59149.0
+2022,Valencia/València,Accesos instalados FTTH y FTTN,4816387.0
+2022,Valencia/València,Accesos instalados HFC DOCSIS 3.0,953591.0
+2022,Valladolid,Accesos instalados FTTH y FTTN,808192.0
+2022,Valladolid,Accesos instalados HFC DOCSIS 3.0,173455.0
+2022,Zamora,Accesos instalados FTTH y FTTN,234816.0
+2022,Zamora,Accesos instalados HFC DOCSIS 3.0,52532.0
+2022,Zaragoza,Accesos instalados FTTH y FTTN,1608187.0
+2022,Zaragoza,Accesos instalados HFC DOCSIS 3.0,221559.0
+2022,Ávila,Accesos instalados FTTH y FTTN,216197.0
+2022,Ávila,Accesos instalados HFC DOCSIS 3.0,18914.0
+2023,Albacete,Accesos instalados FTTH y FTTN,745501.0
+2023,Albacete,Accesos instalados HFC DOCSIS 3.0,96371.0
+2023,Alicante/Alacant,Accesos instalados FTTH y FTTN,4668664.0
+2023,Alicante/Alacant,Accesos instalados HFC DOCSIS 3.0,463012.0
+2023,Almería,Accesos instalados FTTH y FTTN,1394008.0
+2023,Almería,Accesos instalados HFC DOCSIS 3.0,66908.0
+2023,Araba/Álava,Accesos instalados FTTH y FTTN,582784.0
+2023,Araba/Álava,Accesos instalados HFC DOCSIS 3.0,3783.0
+2023,Asturias,Accesos instalados FTTH y FTTN,1966786.0
+2023,Asturias,Accesos instalados HFC DOCSIS 3.0,33515.0
+2023,Badajoz,Accesos instalados FTTH y FTTN,1115070.0
+2023,"Balears, Illes",Accesos instalados FTTH y FTTN,1171426.0
+2023,"Balears, Illes",Accesos instalados HFC DOCSIS 3.0,207229.0
+2023,Barcelona,Accesos instalados FTTH y FTTN,8405357.0
+2023,Barcelona,Accesos instalados HFC DOCSIS 3.0,763981.0
+2023,Bizkaia,Accesos instalados FTTH y FTTN,2175041.0
+2023,Bizkaia,Accesos instalados HFC DOCSIS 3.0,25811.0
+2023,Burgos,Accesos instalados FTTH y FTTN,652209.0
+2023,Burgos,Accesos instalados HFC DOCSIS 3.0,109728.0
+2023,Cantabria,Accesos instalados FTTH y FTTN,945835.0
+2023,Cantabria,Accesos instalados HFC DOCSIS 3.0,183926.0
+2023,Castellón/Castelló,Accesos instalados FTTH y FTTN,1282419.0
+2023,Castellón/Castelló,Accesos instalados HFC DOCSIS 3.0,175895.0
+2023,Ceuta,Accesos instalados FTTH y FTTN,65452.0
+2023,Ciudad Real,Accesos instalados FTTH y FTTN,910378.0
+2023,Ciudad Real,Accesos instalados HFC DOCSIS 3.0,55086.0
+2023,"Coruña, A",Accesos instalados FTTH y FTTN,2007507.0
+2023,"Coruña, A",Accesos instalados HFC DOCSIS 3.0,25836.0
+2023,Cuenca,Accesos instalados FTTH y FTTN,433010.0
+2023,Cuenca,Accesos instalados HFC DOCSIS 3.0,26125.0
+2023,Cáceres,Accesos instalados FTTH y FTTN,651584.0
+2023,Cádiz,Accesos instalados FTTH y FTTN,1569716.0
+2023,Cádiz,Accesos instalados HFC DOCSIS 3.0,325437.0
+2023,Córdoba,Accesos instalados FTTH y FTTN,1295655.0
+2023,Córdoba,Accesos instalados HFC DOCSIS 3.0,106074.0
+2023,Gipuzkoa,Accesos instalados FTTH y FTTN,1030674.0
+2023,Gipuzkoa,Accesos instalados HFC DOCSIS 3.0,14957.0
+2023,Girona,Accesos instalados FTTH y FTTN,1158470.0
+2023,Girona,Accesos instalados HFC DOCSIS 3.0,30614.0
+2023,Granada,Accesos instalados FTTH y FTTN,1648369.0
+2023,Granada,Accesos instalados HFC DOCSIS 3.0,106194.0
+2023,Guadalajara,Accesos instalados FTTH y FTTN,442399.0
+2023,Guadalajara,Accesos instalados HFC DOCSIS 3.0,34910.0
+2023,Huelva,Accesos instalados FTTH y FTTN,896575.0
+2023,Huelva,Accesos instalados HFC DOCSIS 3.0,76278.0
+2023,Huesca,Accesos instalados FTTH y FTTN,351306.0
+2023,Huesca,Accesos instalados HFC DOCSIS 3.0,26291.0
+2023,Jaén,Accesos instalados FTTH y FTTN,1018729.0
+2023,Jaén,Accesos instalados HFC DOCSIS 3.0,76418.0
+2023,León,Accesos instalados FTTH y FTTN,825665.0
+2023,León,Accesos instalados HFC DOCSIS 3.0,139370.0
+2023,Lleida,Accesos instalados FTTH y FTTN,666731.0
+2023,Lleida,Accesos instalados HFC DOCSIS 3.0,45927.0
+2023,Lugo,Accesos instalados FTTH y FTTN,479256.0
+2023,Lugo,Accesos instalados HFC DOCSIS 3.0,9989.0
+2023,Madrid,Accesos instalados FTTH y FTTN,10856732.0
+2023,Madrid,Accesos instalados HFC DOCSIS 3.0,1361892.0
+2023,Melilla,Accesos instalados FTTH y FTTN,88240.0
+2023,Murcia,Accesos instalados FTTH y FTTN,2579288.0
+2023,Murcia,Accesos instalados HFC DOCSIS 3.0,309612.0
+2023,Málaga,Accesos instalados FTTH y FTTN,3406020.0
+2023,Málaga,Accesos instalados HFC DOCSIS 3.0,152627.0
+2023,Navarra,Accesos instalados FTTH y FTTN,937857.0
+2023,Navarra,Accesos instalados HFC DOCSIS 3.0,157513.0
+2023,Ourense,Accesos instalados FTTH y FTTN,557520.0
+2023,Ourense,Accesos instalados HFC DOCSIS 3.0,4271.0
+2023,Palencia,Accesos instalados FTTH y FTTN,284549.0
+2023,Palencia,Accesos instalados HFC DOCSIS 3.0,47167.0
+2023,"Palmas, Las",Accesos instalados FTTH y FTTN,1171194.0
+2023,"Palmas, Las",Accesos instalados HFC DOCSIS 3.0,153432.0
+2023,Pontevedra,Accesos instalados FTTH y FTTN,1280584.0
+2023,Pontevedra,Accesos instalados HFC DOCSIS 3.0,26989.0
+2023,"Rioja, La",Accesos instalados FTTH y FTTN,652013.0
+2023,"Rioja, La",Accesos instalados HFC DOCSIS 3.0,92625.0
+2023,Salamanca,Accesos instalados FTTH y FTTN,596946.0
+2023,Salamanca,Accesos instalados HFC DOCSIS 3.0,102477.0
+2023,Santa Cruz de Tenerife,Accesos instalados FTTH y FTTN,1135672.0
+2023,Santa Cruz de Tenerife,Accesos instalados HFC DOCSIS 3.0,121994.0
+2023,Segovia,Accesos instalados FTTH y FTTN,302626.0
+2023,Segovia,Accesos instalados HFC DOCSIS 3.0,18332.0
+2023,Sevilla,Accesos instalados FTTH y FTTN,3533821.0
+2023,Sevilla,Accesos instalados HFC DOCSIS 3.0,320212.0
+2023,Soria,Accesos instalados FTTH y FTTN,136793.0
+2023,Soria,Accesos instalados HFC DOCSIS 3.0,19622.0
+2023,Tarragona,Accesos instalados FTTH y FTTN,1406139.0
+2023,Tarragona,Accesos instalados HFC DOCSIS 3.0,55247.0
+2023,Teruel,Accesos instalados FTTH y FTTN,224697.0
+2023,Toledo,Accesos instalados FTTH y FTTN,1272182.0
+2023,Toledo,Accesos instalados HFC DOCSIS 3.0,59146.0
+2023,Valencia/València,Accesos instalados FTTH y FTTN,5059804.0
+2023,Valencia/València,Accesos instalados HFC DOCSIS 3.0,952046.0
+2023,Valladolid,Accesos instalados FTTH y FTTN,908276.0
+2023,Valladolid,Accesos instalados HFC DOCSIS 3.0,173438.0
+2023,Zamora,Accesos instalados FTTH y FTTN,282049.0
+2023,Zamora,Accesos instalados HFC DOCSIS 3.0,52536.0
+2023,Zaragoza,Accesos instalados FTTH y FTTN,1685158.0
+2023,Zaragoza,Accesos instalados HFC DOCSIS 3.0,221478.0
+2023,Ávila,Accesos instalados FTTH y FTTN,257456.0
+2023,Ávila,Accesos instalados HFC DOCSIS 3.0,18914.0
+2024,Albacete,Accesos instalados FTTH y FTTN,693467.0
+2024,Albacete,Accesos instalados HFC DOCSIS 3.0,96380.0
+2024,Alicante/Alacant,Accesos instalados FTTH y FTTN,5617381.0
+2024,Alicante/Alacant,Accesos instalados HFC DOCSIS 3.0,428034.0
+2024,Almería,Accesos instalados FTTH y FTTN,1418796.0
+2024,Almería,Accesos instalados HFC DOCSIS 3.0,66913.0
+2024,Araba/Álava,Accesos instalados FTTH y FTTN,572745.0
+2024,Araba/Álava,Accesos instalados HFC DOCSIS 3.0,377.0
+2024,Asturias,Accesos instalados FTTH y FTTN,1986584.0
+2024,Asturias,Accesos instalados HFC DOCSIS 3.0,20251.0
+2024,Badajoz,Accesos instalados FTTH y FTTN,1075665.0
+2024,"Balears, Illes",Accesos instalados FTTH y FTTN,1376425.0
+2024,"Balears, Illes",Accesos instalados HFC DOCSIS 3.0,207202.0
+2024,Barcelona,Accesos instalados FTTH y FTTN,8034337.0
+2024,Barcelona,Accesos instalados HFC DOCSIS 3.0,757610.0
+2024,Bizkaia,Accesos instalados FTTH y FTTN,2145660.0
+2024,Bizkaia,Accesos instalados HFC DOCSIS 3.0,1627.0
+2024,Burgos,Accesos instalados FTTH y FTTN,639517.0
+2024,Burgos,Accesos instalados HFC DOCSIS 3.0,109709.0
+2024,Cantabria,Accesos instalados FTTH y FTTN,930012.0
+2024,Cantabria,Accesos instalados HFC DOCSIS 3.0,184010.0
+2024,Castellón/Castelló,Accesos instalados FTTH y FTTN,1274490.0
+2024,Castellón/Castelló,Accesos instalados HFC DOCSIS 3.0,175883.0
+2024,Ceuta,Accesos instalados FTTH y FTTN,65705.0
+2024,Ciudad Real,Accesos instalados FTTH y FTTN,877779.0
+2024,Ciudad Real,Accesos instalados HFC DOCSIS 3.0,55088.0
+2024,"Coruña, A",Accesos instalados FTTH y FTTN,2134046.0
+2024,"Coruña, A",Accesos instalados HFC DOCSIS 3.0,9376.0
+2024,Cuenca,Accesos instalados FTTH y FTTN,509544.0
+2024,Cuenca,Accesos instalados HFC DOCSIS 3.0,26125.0
+2024,Cáceres,Accesos instalados FTTH y FTTN,661142.0
+2024,Cádiz,Accesos instalados FTTH y FTTN,1687211.0
+2024,Cádiz,Accesos instalados HFC DOCSIS 3.0,325474.0
+2024,Córdoba,Accesos instalados FTTH y FTTN,1367921.0
+2024,Córdoba,Accesos instalados HFC DOCSIS 3.0,105991.0
+2024,Gipuzkoa,Accesos instalados FTTH y FTTN,1024090.0
+2024,Gipuzkoa,Accesos instalados HFC DOCSIS 3.0,1581.0
+2024,Girona,Accesos instalados FTTH y FTTN,1111604.0
+2024,Girona,Accesos instalados HFC DOCSIS 3.0,30604.0
+2024,Granada,Accesos instalados FTTH y FTTN,1585108.0
+2024,Granada,Accesos instalados HFC DOCSIS 3.0,106204.0
+2024,Guadalajara,Accesos instalados FTTH y FTTN,409297.0
+2024,Guadalajara,Accesos instalados HFC DOCSIS 3.0,34906.0
+2024,Huelva,Accesos instalados FTTH y FTTN,1011754.0
+2024,Huelva,Accesos instalados HFC DOCSIS 3.0,72750.0
+2024,Huesca,Accesos instalados FTTH y FTTN,303456.0
+2024,Huesca,Accesos instalados HFC DOCSIS 3.0,26350.0
+2024,Jaén,Accesos instalados FTTH y FTTN,1005945.0
+2024,Jaén,Accesos instalados HFC DOCSIS 3.0,76430.0
+2024,León,Accesos instalados FTTH y FTTN,763072.0
+2024,León,Accesos instalados HFC DOCSIS 3.0,139361.0
+2024,Lleida,Accesos instalados FTTH y FTTN,634313.0
+2024,Lleida,Accesos instalados HFC DOCSIS 3.0,45927.0
+2024,Lugo,Accesos instalados FTTH y FTTN,526175.0
+2024,Lugo,Accesos instalados HFC DOCSIS 3.0,2599.0
+2024,Madrid,Accesos instalados FTTH y FTTN,10346147.0
+2024,Madrid,Accesos instalados HFC DOCSIS 3.0,1363212.0
+2024,Melilla,Accesos instalados FTTH y FTTN,88200.0
+2024,Murcia,Accesos instalados FTTH y FTTN,3147681.0
+2024,Murcia,Accesos instalados HFC DOCSIS 3.0,309513.0
+2024,Málaga,Accesos instalados FTTH y FTTN,3859000.0
+2024,Málaga,Accesos instalados HFC DOCSIS 3.0,152415.0
+2024,Navarra,Accesos instalados FTTH y FTTN,873713.0
+2024,Navarra,Accesos instalados HFC DOCSIS 3.0,157505.0
+2024,Ourense,Accesos instalados FTTH y FTTN,578135.0
+2024,Ourense,Accesos instalados HFC DOCSIS 3.0,1511.0
+2024,Palencia,Accesos instalados FTTH y FTTN,253070.0
+2024,Palencia,Accesos instalados HFC DOCSIS 3.0,47157.0
+2024,"Palmas, Las",Accesos instalados FTTH y FTTN,1248800.0
+2024,"Palmas, Las",Accesos instalados HFC DOCSIS 3.0,153354.0
+2024,Pontevedra,Accesos instalados FTTH y FTTN,1394292.0
+2024,Pontevedra,Accesos instalados HFC DOCSIS 3.0,6213.0
+2024,"Rioja, La",Accesos instalados FTTH y FTTN,601563.0
+2024,"Rioja, La",Accesos instalados HFC DOCSIS 3.0,92619.0
+2024,Salamanca,Accesos instalados FTTH y FTTN,601623.0
+2024,Salamanca,Accesos instalados HFC DOCSIS 3.0,102480.0
+2024,Santa Cruz de Tenerife,Accesos instalados FTTH y FTTN,1197731.0
+2024,Santa Cruz de Tenerife,Accesos instalados HFC DOCSIS 3.0,121982.0
+2024,Segovia,Accesos instalados FTTH y FTTN,318413.0
+2024,Segovia,Accesos instalados HFC DOCSIS 3.0,18349.0
+2024,Sevilla,Accesos instalados FTTH y FTTN,3548166.0
+2024,Sevilla,Accesos instalados HFC DOCSIS 3.0,319857.0
+2024,Soria,Accesos instalados FTTH y FTTN,161719.0
+2024,Soria,Accesos instalados HFC DOCSIS 3.0,19619.0
+2024,Tarragona,Accesos instalados FTTH y FTTN,1303374.0
+2024,Tarragona,Accesos instalados HFC DOCSIS 3.0,55244.0
+2024,Teruel,Accesos instalados FTTH y FTTN,277888.0
+2024,Toledo,Accesos instalados FTTH y FTTN,1326084.0
+2024,Toledo,Accesos instalados HFC DOCSIS 3.0,59142.0
+2024,Valencia/València,Accesos instalados FTTH y FTTN,4798217.0
+2024,Valencia/València,Accesos instalados HFC DOCSIS 3.0,951704.0
+2024,Valladolid,Accesos instalados FTTH y FTTN,895033.0
+2024,Valladolid,Accesos instalados HFC DOCSIS 3.0,173430.0
+2024,Zamora,Accesos instalados FTTH y FTTN,287041.0
+2024,Zamora,Accesos instalados HFC DOCSIS 3.0,52532.0
+2024,Zaragoza,Accesos instalados FTTH y FTTN,1619568.0
+2024,Zaragoza,Accesos instalados HFC DOCSIS 3.0,221475.0
+2024,Ávila,Accesos instalados FTTH y FTTN,302539.0
+2024,Ávila,Accesos instalados HFC DOCSIS 3.0,18911.0
+2025,Albacete,Accesos instalados FTTH y FTTN,727919.0
+2025,Albacete,Accesos instalados HFC DOCSIS 3.0,94676.0
+2025,Alicante/Alacant,Accesos instalados FTTH y FTTN,5776321.0
+2025,Alicante/Alacant,Accesos instalados HFC DOCSIS 3.0,431014.0
+2025,Almería,Accesos instalados FTTH y FTTN,1460266.0
+2025,Almería,Accesos instalados HFC DOCSIS 3.0,67326.0
+2025,Araba/Álava,Accesos instalados FTTH y FTTN,469606.0
+2025,Araba/Álava,Accesos instalados HFC DOCSIS 3.0,350.0
+2025,Asturias,Accesos instalados FTTH y FTTN,1666076.0
+2025,Asturias,Accesos instalados HFC DOCSIS 3.0,21104.0
+2025,Badajoz,Accesos instalados FTTH y FTTN,1111415.0
+2025,"Balears, Illes",Accesos instalados FTTH y FTTN,1478089.0
+2025,"Balears, Illes",Accesos instalados HFC DOCSIS 3.0,211206.0
+2025,Barcelona,Accesos instalados FTTH y FTTN,7714244.0
+2025,Barcelona,Accesos instalados HFC DOCSIS 3.0,759765.0
+2025,Bizkaia,Accesos instalados FTTH y FTTN,1688382.0
+2025,Bizkaia,Accesos instalados HFC DOCSIS 3.0,1640.0
+2025,Burgos,Accesos instalados FTTH y FTTN,693795.0
+2025,Burgos,Accesos instalados HFC DOCSIS 3.0,111769.0
+2025,Cantabria,Accesos instalados FTTH y FTTN,985296.0
+2025,Cantabria,Accesos instalados HFC DOCSIS 3.0,190257.0
+2025,Castellón/Castelló,Accesos instalados FTTH y FTTN,1301957.0
+2025,Castellón/Castelló,Accesos instalados HFC DOCSIS 3.0,178688.0
+2025,Ceuta,Accesos instalados FTTH y FTTN,90758.0
+2025,Ciudad Real,Accesos instalados FTTH y FTTN,947064.0
+2025,Ciudad Real,Accesos instalados HFC DOCSIS 3.0,55376.0
+2025,"Coruña, A",Accesos instalados FTTH y FTTN,2021522.0
+2025,"Coruña, A",Accesos instalados HFC DOCSIS 3.0,14250.0
+2025,Cuenca,Accesos instalados FTTH y FTTN,520796.0
+2025,Cuenca,Accesos instalados HFC DOCSIS 3.0,26182.0
+2025,Cáceres,Accesos instalados FTTH y FTTN,685866.0
+2025,Cádiz,Accesos instalados FTTH y FTTN,1819929.0
+2025,Cádiz,Accesos instalados HFC DOCSIS 3.0,337371.0
+2025,Córdoba,Accesos instalados FTTH y FTTN,1409473.0
+2025,Córdoba,Accesos instalados HFC DOCSIS 3.0,106248.0
+2025,Gipuzkoa,Accesos instalados FTTH y FTTN,896226.0
+2025,Gipuzkoa,Accesos instalados HFC DOCSIS 3.0,1428.0
+2025,Girona,Accesos instalados FTTH y FTTN,1195767.0
+2025,Girona,Accesos instalados HFC DOCSIS 3.0,31239.0
+2025,Granada,Accesos instalados FTTH y FTTN,1627516.0
+2025,Granada,Accesos instalados HFC DOCSIS 3.0,109227.0
+2025,Guadalajara,Accesos instalados FTTH y FTTN,399578.0
+2025,Guadalajara,Accesos instalados HFC DOCSIS 3.0,35233.0
+2025,Huelva,Accesos instalados FTTH y FTTN,1066444.0
+2025,Huelva,Accesos instalados HFC DOCSIS 3.0,75085.0
+2025,Huesca,Accesos instalados FTTH y FTTN,335184.0
+2025,Huesca,Accesos instalados HFC DOCSIS 3.0,26583.0
+2025,Jaén,Accesos instalados FTTH y FTTN,1084464.0
+2025,Jaén,Accesos instalados HFC DOCSIS 3.0,77314.0
+2025,León,Accesos instalados FTTH y FTTN,838811.0
+2025,León,Accesos instalados HFC DOCSIS 3.0,140492.0
+2025,Lleida,Accesos instalados FTTH y FTTN,643210.0
+2025,Lleida,Accesos instalados HFC DOCSIS 3.0,46368.0
+2025,Lugo,Accesos instalados FTTH y FTTN,574276.0
+2025,Lugo,Accesos instalados HFC DOCSIS 3.0,4650.0
+2025,Madrid,Accesos instalados FTTH y FTTN,9918275.0
+2025,Madrid,Accesos instalados HFC DOCSIS 3.0,1369028.0
+2025,Melilla,Accesos instalados FTTH y FTTN,90457.0
+2025,Murcia,Accesos instalados FTTH y FTTN,3421103.0
+2025,Murcia,Accesos instalados HFC DOCSIS 3.0,314562.0
+2025,Málaga,Accesos instalados FTTH y FTTN,3945959.0
+2025,Málaga,Accesos instalados HFC DOCSIS 3.0,153407.0
+2025,Navarra,Accesos instalados FTTH y FTTN,907348.0
+2025,Navarra,Accesos instalados HFC DOCSIS 3.0,166425.0
+2025,Ourense,Accesos instalados FTTH y FTTN,558298.0
+2025,Ourense,Accesos instalados HFC DOCSIS 3.0,1844.0
+2025,Palencia,Accesos instalados FTTH y FTTN,272115.0
+2025,Palencia,Accesos instalados HFC DOCSIS 3.0,48318.0
+2025,"Palmas, Las",Accesos instalados FTTH y FTTN,1357275.0
+2025,"Palmas, Las",Accesos instalados HFC DOCSIS 3.0,130084.0
+2025,Pontevedra,Accesos instalados FTTH y FTTN,1298281.0
+2025,Pontevedra,Accesos instalados HFC DOCSIS 3.0,6301.0
+2025,"Rioja, La",Accesos instalados FTTH y FTTN,619418.0
+2025,"Rioja, La",Accesos instalados HFC DOCSIS 3.0,90139.0
+2025,Salamanca,Accesos instalados FTTH y FTTN,672985.0
+2025,Salamanca,Accesos instalados HFC DOCSIS 3.0,104461.0
+2025,Santa Cruz de Tenerife,Accesos instalados FTTH y FTTN,1265679.0
+2025,Santa Cruz de Tenerife,Accesos instalados HFC DOCSIS 3.0,128679.0
+2025,Segovia,Accesos instalados FTTH y FTTN,337390.0
+2025,Segovia,Accesos instalados HFC DOCSIS 3.0,18542.0
+2025,Sevilla,Accesos instalados FTTH y FTTN,3759067.0
+2025,Sevilla,Accesos instalados HFC DOCSIS 3.0,320365.0
+2025,Soria,Accesos instalados FTTH y FTTN,184109.0
+2025,Soria,Accesos instalados HFC DOCSIS 3.0,19625.0
+2025,Tarragona,Accesos instalados FTTH y FTTN,1346812.0
+2025,Tarragona,Accesos instalados HFC DOCSIS 3.0,55069.0
+2025,Teruel,Accesos instalados FTTH y FTTN,283489.0
+2025,Toledo,Accesos instalados FTTH y FTTN,1379650.0
+2025,Toledo,Accesos instalados HFC DOCSIS 3.0,59805.0
+2025,Valencia/València,Accesos instalados FTTH y FTTN,4952794.0
+2025,Valencia/València,Accesos instalados HFC DOCSIS 3.0,966249.0
+2025,Valladolid,Accesos instalados FTTH y FTTN,822795.0
+2025,Valladolid,Accesos instalados HFC DOCSIS 3.0,174996.0
+2025,Zamora,Accesos instalados FTTH y FTTN,301670.0
+2025,Zamora,Accesos instalados HFC DOCSIS 3.0,56179.0
+2025,Zaragoza,Accesos instalados FTTH y FTTN,1554892.0
+2025,Zaragoza,Accesos instalados HFC DOCSIS 3.0,222571.0
+2025,Ávila,Accesos instalados FTTH y FTTN,358217.0
+2025,Ávila,Accesos instalados HFC DOCSIS 3.0,19243.0

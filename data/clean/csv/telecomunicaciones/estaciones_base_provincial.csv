@@ -1,0 +1,521 @@
+anio,provincia,tipo_estacion_base,estaciones_base
+2021,Albacete,5G,21.0
+2021,Albacete,LTE,703.0
+2021,Alicante/Alacant,5G,512.0
+2021,Alicante/Alacant,LTE,2132.0
+2021,Almería,5G,205.0
+2021,Almería,LTE,1033.0
+2021,Araba/Álava,5G,73.0
+2021,Araba/Álava,LTE,460.0
+2021,Asturias,5G,236.0
+2021,Asturias,LTE,1434.0
+2021,Badajoz,5G,143.0
+2021,Badajoz,LTE,958.0
+2021,"Balears, Illes",5G,449.0
+2021,"Balears, Illes",LTE,1645.0
+2021,Barcelona,5G,837.0
+2021,Barcelona,LTE,4484.0
+2021,Bizkaia,5G,267.0
+2021,Bizkaia,LTE,1189.0
+2021,Burgos,5G,40.0
+2021,Burgos,LTE,810.0
+2021,Cantabria,5G,149.0
+2021,Cantabria,LTE,870.0
+2021,Castellón/Castelló,5G,101.0
+2021,Castellón/Castelló,LTE,941.0
+2021,Ceuta,5G,16.0
+2021,Ceuta,LTE,60.0
+2021,Ciudad Real,5G,29.0
+2021,Ciudad Real,LTE,799.0
+2021,"Coruña, A",5G,313.0
+2021,"Coruña, A",LTE,1699.0
+2021,Cuenca,5G,18.0
+2021,Cuenca,LTE,826.0
+2021,Cáceres,5G,117.0
+2021,Cáceres,LTE,856.0
+2021,Cádiz,5G,344.0
+2021,Cádiz,LTE,1392.0
+2021,Córdoba,5G,178.0
+2021,Córdoba,LTE,1013.0
+2021,Gipuzkoa,5G,92.0
+2021,Gipuzkoa,LTE,696.0
+2021,Girona,5G,167.0
+2021,Girona,LTE,1048.0
+2021,Granada,5G,198.0
+2021,Granada,LTE,1360.0
+2021,Guadalajara,5G,42.0
+2021,Guadalajara,LTE,733.0
+2021,Huelva,5G,191.0
+2021,Huelva,LTE,817.0
+2021,Huesca,5G,31.0
+2021,Huesca,LTE,675.0
+2021,Jaén,5G,113.0
+2021,Jaén,LTE,785.0
+2021,León,5G,83.0
+2021,León,LTE,922.0
+2021,Lleida,5G,60.0
+2021,Lleida,LTE,860.0
+2021,Lugo,5G,84.0
+2021,Lugo,LTE,855.0
+2021,Madrid,5G,1173.0
+2021,Madrid,LTE,5456.0
+2021,Melilla,5G,17.0
+2021,Melilla,LTE,51.0
+2021,Murcia,5G,389.0
+2021,Murcia,LTE,1700.0
+2021,Málaga,5G,392.0
+2021,Málaga,LTE,2082.0
+2021,Navarra,5G,95.0
+2021,Navarra,LTE,896.0
+2021,Ourense,5G,62.0
+2021,Ourense,LTE,613.0
+2021,Palencia,5G,26.0
+2021,Palencia,LTE,356.0
+2021,"Palmas, Las",5G,185.0
+2021,"Palmas, Las",LTE,1265.0
+2021,Pontevedra,5G,291.0
+2021,Pontevedra,LTE,1233.0
+2021,"Rioja, La",5G,65.0
+2021,"Rioja, La",LTE,502.0
+2021,Salamanca,5G,51.0
+2021,Salamanca,LTE,685.0
+2021,Santa Cruz de Tenerife,5G,131.0
+2021,Santa Cruz de Tenerife,LTE,1218.0
+2021,Segovia,5G,30.0
+2021,Segovia,LTE,472.0
+2021,Sevilla,5G,374.0
+2021,Sevilla,LTE,1928.0
+2021,Soria,5G,6.0
+2021,Soria,LTE,368.0
+2021,Tarragona,5G,163.0
+2021,Tarragona,LTE,1166.0
+2021,Teruel,5G,11.0
+2021,Teruel,LTE,441.0
+2021,Toledo,5G,80.0
+2021,Toledo,LTE,1101.0
+2021,Valencia/València,5G,418.0
+2021,Valencia/València,LTE,2851.0
+2021,Valladolid,5G,68.0
+2021,Valladolid,LTE,711.0
+2021,Zamora,5G,23.0
+2021,Zamora,LTE,525.0
+2021,Zaragoza,5G,196.0
+2021,Zaragoza,LTE,1322.0
+2021,Ávila,5G,25.0
+2021,Ávila,LTE,362.0
+2022,Albacete,5G,85.0
+2022,Albacete,LTE,721.0
+2022,Alicante/Alacant,5G,864.0
+2022,Alicante/Alacant,LTE,2187.0
+2022,Almería,5G,376.0
+2022,Almería,LTE,1064.0
+2022,Araba/Álava,5G,120.0
+2022,Araba/Álava,LTE,485.0
+2022,Asturias,5G,473.0
+2022,Asturias,LTE,1490.0
+2022,Badajoz,5G,230.0
+2022,Badajoz,LTE,1003.0
+2022,"Balears, Illes",5G,583.0
+2022,"Balears, Illes",LTE,1677.0
+2022,Barcelona,5G,1407.0
+2022,Barcelona,LTE,4663.0
+2022,Bizkaia,5G,407.0
+2022,Bizkaia,LTE,1224.0
+2022,Burgos,5G,128.0
+2022,Burgos,LTE,925.0
+2022,Cantabria,5G,298.0
+2022,Cantabria,LTE,901.0
+2022,Castellón/Castelló,5G,284.0
+2022,Castellón/Castelló,LTE,994.0
+2022,Ceuta,5G,27.0
+2022,Ceuta,LTE,61.0
+2022,Ciudad Real,5G,110.0
+2022,Ciudad Real,LTE,834.0
+2022,"Coruña, A",5G,539.0
+2022,"Coruña, A",LTE,1767.0
+2022,Cuenca,5G,71.0
+2022,Cuenca,LTE,902.0
+2022,Cáceres,5G,176.0
+2022,Cáceres,LTE,897.0
+2022,Cádiz,5G,583.0
+2022,Cádiz,LTE,1455.0
+2022,Córdoba,5G,227.0
+2022,Córdoba,LTE,1053.0
+2022,Gipuzkoa,5G,245.0
+2022,Gipuzkoa,LTE,709.0
+2022,Girona,5G,391.0
+2022,Girona,LTE,1138.0
+2022,Granada,5G,344.0
+2022,Granada,LTE,1428.0
+2022,Guadalajara,5G,83.0
+2022,Guadalajara,LTE,786.0
+2022,Huelva,5G,260.0
+2022,Huelva,LTE,848.0
+2022,Huesca,5G,70.0
+2022,Huesca,LTE,724.0
+2022,Jaén,5G,182.0
+2022,Jaén,LTE,829.0
+2022,León,5G,173.0
+2022,León,LTE,978.0
+2022,Lleida,5G,159.0
+2022,Lleida,LTE,970.0
+2022,Lugo,5G,195.0
+2022,Lugo,LTE,905.0
+2022,Madrid,5G,1800.0
+2022,Madrid,LTE,5688.0
+2022,Melilla,5G,27.0
+2022,Melilla,LTE,52.0
+2022,Murcia,5G,619.0
+2022,Murcia,LTE,1736.0
+2022,Málaga,5G,674.0
+2022,Málaga,LTE,2171.0
+2022,Navarra,5G,162.0
+2022,Navarra,LTE,948.0
+2022,Ourense,5G,123.0
+2022,Ourense,LTE,633.0
+2022,Palencia,5G,61.0
+2022,Palencia,LTE,376.0
+2022,"Palmas, Las",5G,382.0
+2022,"Palmas, Las",LTE,1306.0
+2022,Pontevedra,5G,469.0
+2022,Pontevedra,LTE,1238.0
+2022,"Rioja, La",5G,121.0
+2022,"Rioja, La",LTE,529.0
+2022,Salamanca,5G,110.0
+2022,Salamanca,LTE,713.0
+2022,Santa Cruz de Tenerife,5G,276.0
+2022,Santa Cruz de Tenerife,LTE,1271.0
+2022,Segovia,5G,120.0
+2022,Segovia,LTE,524.0
+2022,Sevilla,5G,537.0
+2022,Sevilla,LTE,2004.0
+2022,Soria,5G,54.0
+2022,Soria,LTE,427.0
+2022,Tarragona,5G,427.0
+2022,Tarragona,LTE,1207.0
+2022,Teruel,5G,35.0
+2022,Teruel,LTE,497.0
+2022,Toledo,5G,203.0
+2022,Toledo,LTE,1179.0
+2022,Valencia/València,5G,833.0
+2022,Valencia/València,LTE,2934.0
+2022,Valladolid,5G,117.0
+2022,Valladolid,LTE,754.0
+2022,Zamora,5G,60.0
+2022,Zamora,LTE,552.0
+2022,Zaragoza,5G,255.0
+2022,Zaragoza,LTE,1394.0
+2022,Ávila,5G,94.0
+2022,Ávila,LTE,407.0
+2023,Albacete,5G,206.0
+2023,Albacete,LTE,744.0
+2023,Alicante/Alacant,5G,1383.0
+2023,Alicante/Alacant,LTE,2204.0
+2023,Almería,5G,657.0
+2023,Almería,LTE,1097.0
+2023,Araba/Álava,5G,228.0
+2023,Araba/Álava,LTE,495.0
+2023,Asturias,5G,879.0
+2023,Asturias,LTE,1575.0
+2023,Badajoz,5G,462.0
+2023,Badajoz,LTE,1040.0
+2023,"Balears, Illes",5G,1069.0
+2023,"Balears, Illes",LTE,1685.0
+2023,Barcelona,5G,2773.0
+2023,Barcelona,LTE,4808.0
+2023,Bizkaia,5G,691.0
+2023,Bizkaia,LTE,1262.0
+2023,Burgos,5G,263.0
+2023,Burgos,LTE,964.0
+2023,Cantabria,5G,519.0
+2023,Cantabria,LTE,924.0
+2023,Castellón/Castelló,5G,508.0
+2023,Castellón/Castelló,LTE,1036.0
+2023,Ceuta,5G,37.0
+2023,Ceuta,LTE,59.0
+2023,Ciudad Real,5G,239.0
+2023,Ciudad Real,LTE,857.0
+2023,"Coruña, A",5G,1013.0
+2023,"Coruña, A",LTE,1789.0
+2023,Cuenca,5G,179.0
+2023,Cuenca,LTE,961.0
+2023,Cáceres,5G,316.0
+2023,Cáceres,LTE,917.0
+2023,Cádiz,5G,949.0
+2023,Cádiz,LTE,1489.0
+2023,Córdoba,5G,445.0
+2023,Córdoba,LTE,1072.0
+2023,Gipuzkoa,5G,397.0
+2023,Gipuzkoa,LTE,728.0
+2023,Girona,5G,745.0
+2023,Girona,LTE,1206.0
+2023,Granada,5G,610.0
+2023,Granada,LTE,1463.0
+2023,Guadalajara,5G,196.0
+2023,Guadalajara,LTE,881.0
+2023,Huelva,5G,458.0
+2023,Huelva,LTE,859.0
+2023,Huesca,5G,176.0
+2023,Huesca,LTE,795.0
+2023,Jaén,5G,349.0
+2023,Jaén,LTE,847.0
+2023,León,5G,403.0
+2023,León,LTE,996.0
+2023,Lleida,5G,323.0
+2023,Lleida,LTE,1033.0
+2023,Lugo,5G,396.0
+2023,Lugo,LTE,922.0
+2023,Madrid,5G,3948.0
+2023,Madrid,LTE,5850.0
+2023,Melilla,5G,36.0
+2023,Melilla,LTE,65.0
+2023,Murcia,5G,994.0
+2023,Murcia,LTE,1754.0
+2023,Málaga,5G,1329.0
+2023,Málaga,LTE,2240.0
+2023,Navarra,5G,312.0
+2023,Navarra,LTE,994.0
+2023,Ourense,5G,260.0
+2023,Ourense,LTE,648.0
+2023,Palencia,5G,113.0
+2023,Palencia,LTE,386.0
+2023,"Palmas, Las",5G,715.0
+2023,"Palmas, Las",LTE,1335.0
+2023,Pontevedra,5G,811.0
+2023,Pontevedra,LTE,1270.0
+2023,"Rioja, La",5G,218.0
+2023,"Rioja, La",LTE,561.0
+2023,Salamanca,5G,249.0
+2023,Salamanca,LTE,725.0
+2023,Santa Cruz de Tenerife,5G,596.0
+2023,Santa Cruz de Tenerife,LTE,1297.0
+2023,Segovia,5G,209.0
+2023,Segovia,LTE,539.0
+2023,Sevilla,5G,1050.0
+2023,Sevilla,LTE,2036.0
+2023,Soria,5G,101.0
+2023,Soria,LTE,446.0
+2023,Tarragona,5G,812.0
+2023,Tarragona,LTE,1268.0
+2023,Teruel,5G,84.0
+2023,Teruel,LTE,561.0
+2023,Toledo,5G,427.0
+2023,Toledo,LTE,1207.0
+2023,Valencia/València,5G,1572.0
+2023,Valencia/València,LTE,3000.0
+2023,Valladolid,5G,264.0
+2023,Valladolid,LTE,782.0
+2023,Zamora,5G,146.0
+2023,Zamora,LTE,559.0
+2023,Zaragoza,5G,456.0
+2023,Zaragoza,LTE,1487.0
+2023,Ávila,5G,196.0
+2023,Ávila,LTE,421.0
+2024,Albacete,5G,442.0
+2024,Albacete,LTE,748.0
+2024,Alicante/Alacant,5G,2147.0
+2024,Alicante/Alacant,LTE,2132.0
+2024,Almería,5G,1000.0
+2024,Almería,LTE,1079.0
+2024,Araba/Álava,5G,366.0
+2024,Araba/Álava,LTE,508.0
+2024,Asturias,5G,1466.0
+2024,Asturias,LTE,1648.0
+2024,Badajoz,5G,753.0
+2024,Badajoz,LTE,1024.0
+2024,"Balears, Illes",5G,1644.0
+2024,"Balears, Illes",LTE,1654.0
+2024,Barcelona,5G,4248.0
+2024,Barcelona,LTE,4883.0
+2024,Bizkaia,5G,967.0
+2024,Bizkaia,LTE,1269.0
+2024,Burgos,5G,537.0
+2024,Burgos,LTE,1031.0
+2024,Cantabria,5G,865.0
+2024,Cantabria,LTE,922.0
+2024,Castellón/Castelló,5G,771.0
+2024,Castellón/Castelló,LTE,1024.0
+2024,Ceuta,5G,46.0
+2024,Ceuta,LTE,58.0
+2024,Ciudad Real,5G,479.0
+2024,Ciudad Real,LTE,845.0
+2024,"Coruña, A",5G,1716.0
+2024,"Coruña, A",LTE,1802.0
+2024,Cuenca,5G,380.0
+2024,Cuenca,LTE,995.0
+2024,Cáceres,5G,530.0
+2024,Cáceres,LTE,903.0
+2024,Cádiz,5G,1468.0
+2024,Cádiz,LTE,1434.0
+2024,Córdoba,5G,664.0
+2024,Córdoba,LTE,1045.0
+2024,Gipuzkoa,5G,594.0
+2024,Gipuzkoa,LTE,743.0
+2024,Girona,5G,1173.0
+2024,Girona,LTE,1237.0
+2024,Granada,5G,1024.0
+2024,Granada,LTE,1442.0
+2024,Guadalajara,5G,421.0
+2024,Guadalajara,LTE,925.0
+2024,Huelva,5G,743.0
+2024,Huelva,LTE,841.0
+2024,Huesca,5G,438.0
+2024,Huesca,LTE,821.0
+2024,Jaén,5G,534.0
+2024,Jaén,LTE,834.0
+2024,León,5G,841.0
+2024,León,LTE,1000.0
+2024,Lleida,5G,651.0
+2024,Lleida,LTE,1075.0
+2024,Lugo,5G,771.0
+2024,Lugo,LTE,943.0
+2024,Madrid,5G,6076.0
+2024,Madrid,LTE,5653.0
+2024,Melilla,5G,43.0
+2024,Melilla,LTE,69.0
+2024,Murcia,5G,1570.0
+2024,Murcia,LTE,1674.0
+2024,Málaga,5G,1945.0
+2024,Málaga,LTE,2168.0
+2024,Navarra,5G,589.0
+2024,Navarra,LTE,1018.0
+2024,Ourense,5G,521.0
+2024,Ourense,LTE,677.0
+2024,Palencia,5G,237.0
+2024,Palencia,LTE,384.0
+2024,"Palmas, Las",5G,1102.0
+2024,"Palmas, Las",LTE,1340.0
+2024,Pontevedra,5G,1215.0
+2024,Pontevedra,LTE,1240.0
+2024,"Rioja, La",5G,364.0
+2024,"Rioja, La",LTE,577.0
+2024,Salamanca,5G,564.0
+2024,Salamanca,LTE,727.0
+2024,Santa Cruz de Tenerife,5G,920.0
+2024,Santa Cruz de Tenerife,LTE,1305.0
+2024,Segovia,5G,327.0
+2024,Segovia,LTE,536.0
+2024,Sevilla,5G,1551.0
+2024,Sevilla,LTE,1930.0
+2024,Soria,5G,206.0
+2024,Soria,LTE,450.0
+2024,Tarragona,5G,1266.0
+2024,Tarragona,LTE,1287.0
+2024,Teruel,5G,215.0
+2024,Teruel,LTE,611.0
+2024,Toledo,5G,694.0
+2024,Toledo,LTE,1204.0
+2024,Valencia/València,5G,2338.0
+2024,Valencia/València,LTE,2870.0
+2024,Valladolid,5G,497.0
+2024,Valladolid,LTE,776.0
+2024,Zamora,5G,336.0
+2024,Zamora,LTE,565.0
+2024,Zaragoza,5G,920.0
+2024,Zaragoza,LTE,1512.0
+2024,Ávila,5G,333.0
+2024,Ávila,LTE,424.0
+2025,Albacete,5G,706.0
+2025,Albacete,LTE,756.0
+2025,Alicante/Alacant,5G,2733.0
+2025,Alicante/Alacant,LTE,2148.0
+2025,Almería,5G,1347.0
+2025,Almería,LTE,1088.0
+2025,Araba/Álava,5G,430.0
+2025,Araba/Álava,LTE,501.0
+2025,Asturias,5G,1845.0
+2025,Asturias,LTE,1659.0
+2025,Badajoz,5G,1193.0
+2025,Badajoz,LTE,1010.0
+2025,"Balears, Illes",5G,2057.0
+2025,"Balears, Illes",LTE,1638.0
+2025,Barcelona,5G,4543.0
+2025,Barcelona,LTE,4711.0
+2025,Bizkaia,5G,1077.0
+2025,Bizkaia,LTE,1236.0
+2025,Burgos,5G,882.0
+2025,Burgos,LTE,988.0
+2025,Cantabria,5G,1200.0
+2025,Cantabria,LTE,927.0
+2025,Castellón/Castelló,5G,1009.0
+2025,Castellón/Castelló,LTE,1042.0
+2025,Ceuta,5G,59.0
+2025,Ceuta,LTE,55.0
+2025,Ciudad Real,5G,702.0
+2025,Ciudad Real,LTE,846.0
+2025,"Coruña, A",5G,2309.0
+2025,"Coruña, A",LTE,1871.0
+2025,Cuenca,5G,648.0
+2025,Cuenca,LTE,979.0
+2025,Cáceres,5G,1159.0
+2025,Cáceres,LTE,901.0
+2025,Cádiz,5G,1901.0
+2025,Cádiz,LTE,1418.0
+2025,Córdoba,5G,1045.0
+2025,Córdoba,LTE,1038.0
+2025,Gipuzkoa,5G,635.0
+2025,Gipuzkoa,LTE,740.0
+2025,Girona,5G,1283.0
+2025,Girona,LTE,1160.0
+2025,Granada,5G,1667.0
+2025,Granada,LTE,1437.0
+2025,Guadalajara,5G,721.0
+2025,Guadalajara,LTE,949.0
+2025,Huelva,5G,1116.0
+2025,Huelva,LTE,853.0
+2025,Huesca,5G,610.0
+2025,Huesca,LTE,828.0
+2025,Jaén,5G,879.0
+2025,Jaén,LTE,822.0
+2025,León,5G,1428.0
+2025,León,LTE,1032.0
+2025,Lleida,5G,958.0
+2025,Lleida,LTE,1043.0
+2025,Lugo,5G,1340.0
+2025,Lugo,LTE,1007.0
+2025,Madrid,5G,6208.0
+2025,Madrid,LTE,6509.0
+2025,Melilla,5G,57.0
+2025,Melilla,LTE,49.0
+2025,Murcia,5G,1934.0
+2025,Murcia,LTE,1693.0
+2025,Málaga,5G,2607.0
+2025,Málaga,LTE,2112.0
+2025,Navarra,5G,764.0
+2025,Navarra,LTE,1023.0
+2025,Ourense,5G,1016.0
+2025,Ourense,LTE,724.0
+2025,Palencia,5G,574.0
+2025,Palencia,LTE,407.0
+2025,"Palmas, Las",5G,1216.0
+2025,"Palmas, Las",LTE,1320.0
+2025,Pontevedra,5G,1601.0
+2025,Pontevedra,LTE,1257.0
+2025,"Rioja, La",5G,470.0
+2025,"Rioja, La",LTE,578.0
+2025,Salamanca,5G,1028.0
+2025,Salamanca,LTE,760.0
+2025,Santa Cruz de Tenerife,5G,1077.0
+2025,Santa Cruz de Tenerife,LTE,1308.0
+2025,Segovia,5G,470.0
+2025,Segovia,LTE,516.0
+2025,Sevilla,5G,2106.0
+2025,Sevilla,LTE,1906.0
+2025,Soria,5G,400.0
+2025,Soria,LTE,431.0
+2025,Tarragona,5G,1411.0
+2025,Tarragona,LTE,1235.0
+2025,Teruel,5G,413.0
+2025,Teruel,LTE,629.0
+2025,Toledo,5G,917.0
+2025,Toledo,LTE,1200.0
+2025,Valencia/València,5G,2835.0
+2025,Valencia/València,LTE,2878.0
+2025,Valladolid,5G,773.0
+2025,Valladolid,LTE,761.0
+2025,Zamora,5G,756.0
+2025,Zamora,LTE,580.0
+2025,Zaragoza,5G,1136.0
+2025,Zaragoza,LTE,1548.0
+2025,Ávila,5G,430.0
+2025,Ávila,LTE,401.0

@@ -1,0 +1,73 @@
+id,name,city,state,zipcode,latitude,longitude,net_count,ix_count,provincia_cod,provincia
+121,Espanix Datacenter,Madrid,Madrid,28033,40.466022,-3.660963,46,6,28,Madrid
+122,Equinix BA1 - Barcelona,Barcelona,,08038,41.351557,2.137457,74,3,08,Barcelona
+127,Equinix MD2 - Madrid,Alcobendas,Madrid,28108,40.536855,-3.648584,85,6,28,Madrid
+130,Digital Realty Madrid MAD1-2,Madrid,,28037,40.439323,-3.621211,232,10,28,Madrid
+138,CSUC Campus Nord,Barcelona,,E-08034,41.387314,2.111883,9,1,08,Barcelona
+166,Verizon Madrid,Madrid,,,40.447968,-3.574684,4,0,,
+179,Equinix MD1 - Madrid,Madrid,,28050,40.513497,-3.671891,14,1,28,Madrid
+1160,iDataGreen,Barcelona,,08038,,,1,0,08,Barcelona
+1181,Civicos Networking DCLAGUNA,San Cristóbal de La Laguna,Santa Cruz de Tenerife,38205,28.475976,-16.312445,2,0,38,Santa Cruz de Tenerife
+1288,Amune Networks CPD !,San Javier,MU,30730,37.80561,-0.83857,0,0,30,Murcia
+1533,IPCore Datacenter Madrid,Madrid,,28022,40.44598,-3.570053,16,1,28,Madrid
+1864,Andrino Telecom MAD1,Madrid,MA,28037,40.439323,-3.621211,3,0,28,Madrid
+1870,Templus DC Málaga MAL01,Málaga,,29004,36.694764,-4.474589,13,1,29,Málaga
+1993,Ibercom Madrid,Madrid,,28050,40.513898,-3.673567,3,0,28,Madrid
+1994,Ibercom San Sebastian,San Sebastián,Gipuzkoa,20018,43.296669,-2.009168,2,0,20,Gipuzkoa
+2085,Television Torrevieja CPD (TVT-CPD),Torrevieja,AL,03181,37.97929,-0.686973,1,0,03,Alicante
+2393,NIXVAL Datacenter,Paterna,,46988,39.519555,-0.46719,33,2,46,Valencia
+2834,SYS4NET DATACENTER,Alcantarilla,Murcia,30820,37.958679,-1.194223,6,0,30,Murcia
+2890,Templus DC Barcelona BCN01,L'Hospitalet de Llobregat,Barcelona,08908,41.34862,2.129779,54,5,08,Barcelona
+3082,nLighten Madrid MAD1,Madrid,,28034,40.49048,-3.691058,12,1,28,Madrid
+3225,TEDRA LE01,León,,24008,42.58964,-5.557896,0,0,24,León
+3302,Templus DC Sevilla SEV01,Seville,,41007,37.396502,-5.948152,8,1,41,Sevilla
+3744,CONSORCIO DE TELECOMUNICACIONES AVANZADA S.A.,Alcantarilla,Murcia,30820,37.959055,-1.193928,2,0,30,Murcia
+4084,Templus DC Barcelona BCN02,Barcelona,,08038,41.349513,2.13885,4,0,08,Barcelona
+4085,Templus DC Madrid MAD02,Madrid,,28050,40.48699,-3.664977,8,4,28,Madrid
+4192,Espacio Rack,Pozuelo de Alarcón,Madrid,28223,40.395981,-3.795879,0,0,28,Madrid
+4591,KIO Murcia 1 (MUR1),Murcia,España,30100,38.024856,-1.168926,2,0,30,Murcia
+4597,Sevilla Datacenter,Seville,,ES,37.4847,-5.93039,8,0,,
+4710,ParcBit CPD Palma,Palma,Baleares,07121,39.634325,2.631838,1,0,07,Baleares
+4882,Global Switch Madrid,Madrid,,28022,40.447968,-3.574684,19,2,28,Madrid
+5339,Vozelia Telecom Madrid,Madrid,,28050,40.487315,-3.667491,0,0,28,Madrid
+5748,Acens Technologies,Alcobendas,Madrid,28108,40.526407,-3.66113,1,0,28,Madrid
+5963,Plexval Datacenter,Paterna,Valencia,46980,39.523258,-0.466529,1,0,46,Valencia
+6113,IslaLink FSL,Valencia,Valencia,46026,39.440181,-0.370117,3,0,46,Valencia
+7069,TecnoAlcalá,Alcalá de Henares,Madrid,28805,40.519524,-3.341208,0,0,28,Madrid
+7414,Digital Realty Madrid MAD3,Madrid,,28037,40.433899,-3.62408,49,1,28,Madrid
+7666,IUKANET Datacenter,Alfafar,Valencia,46910,39.416592,-0.396344,0,0,46,Valencia
+7686,IXPlay Neutral Acces Point,Benahavis,Malaga,29679,37.97101,-1.15645,0,0,29,Málaga
+8285,Cogent Madrid,Madrid,Madrid,28700,40.565558,-3.605486,11,1,28,Madrid
+8326,Templus DC Valencia VAL01,Paterna,Valencia,46980,39.554075,-0.467377,4,0,46,Valencia
+9088,Telxius Derio DC,Derio,Bizkaia,48160,43.296942,-2.870282,8,0,48,Bizkaia
+9670,Barcelona Cable Landing Station,Sant Adrià de Besòs,Catalonia,08930,41.427287,2.230662,9,7,08,Barcelona
+10645,DATA4 Madrid-Alcobendas - MAD1,Alcobendas,Community of Madrid,28108,40.535051,-3.647835,12,4,28,Madrid
+11297,NTT Madrid 1 Data Center (MAD1),Las Rozas de Madrid,Madrid,28232,40.499827,-3.890363,2,0,28,Madrid
+11568,Civicos Networking DCARRECIFE,Arrecife,Lanzarote,38500,28.963987,-13.550746,1,0,38,Santa Cruz de Tenerife
+11733,EdgeConneX Barcelona (EDCBCN01),Sant Boi de Llobregat,Barcelona,08830,41.324942,2.032896,1,1,08,Barcelona
+11955,EXA Edge DC Basauri,Basauri,,48970,43.229184,-2.881757,0,0,48,Bizkaia
+11956,EXA Edge DC Hereña,Hereña,,1420,,,0,0,01,Álava
+11968,EXA Edge DC Valencia,Valencia,,46190,39.473433,-0.536672,0,0,46,Valencia
+13204,CyrusOne Madrid 1,Madrid,,2-28108,40.53576,-3.659225,0,0,22,Huesca
+13560,Iron Mountain Data Center - Madrid (MAD-1),San Fernando de Henares,Madrid,28830,40.457935,-3.498711,1,0,28,Madrid
+13666,ODC Malaga,Málaga,,29004,36.694725,-4.496181,1,0,29,Málaga
+13938,IaaS Datacenter Madrid,Madrid,Madrid,28037,40.439748,-3.624212,20,1,28,Madrid
+13959,Civicos Networking - IAAS (MADRID),Madrid,Madrid,28037,40.439748,-3.624212,0,0,28,Madrid
+14020,Templus DC Madrid MAD03,Madrid,,28037,40.438822,-3.623048,8,1,28,Madrid
+14096,OASIX ALICANTE AIRENETWORKS,Elche,Alicante,03203,38.291392,-0.611276,0,0,03,Alicante
+14233,Adam - PTV,Cerdanyola del Vallès,Barcelona,08290,41.484761,2.127266,6,0,08,Barcelona
+14234,Adam - MAD,Alcalá de Henares,Madrid,28805,40.514618,-3.338656,4,0,28,Madrid
+14235,Adam - BCN,Barcelona,Barcelona,08025,41.408865,2.170067,1,0,08,Barcelona
+14310,CPD Titan,Murcia,Murcia,30100,38.029681,-1.163561,8,0,30,Murcia
+14854,Digital Realty Madrid MAD4,Madrid,,28037,40.438933,-3.629449,25,0,28,Madrid
+15254,MERLIN Edged MAD01 - Madrid-Getafe,Getafe,Madrid,28906,40.310814,-3.692923,1,0,28,Madrid
+15255,MERLIN Edged BAR01 - Barcelona-PLZ,Barcelona,Barcelona,08040,41.341884,2.129492,2,0,08,Barcelona
+15261,MERLIN Edged BIL03 - Bilbao-Arasur,Rivabellosa,Álava,01213,42.698312,-2.910495,1,0,01,Álava
+15307,EXA Edge DC Barcelona,Cerdanyola del Vallès,,8290,41.500726,2.13558,0,0,08,Barcelona
+15419,Equinix BA2 - Barcelona,Barcelona,Barcelona,8907,41.351324,2.09898,0,0,08,Barcelona
+15524,Equinix MD6,Madrid,,28108,40.533739,-3.661545,5,0,28,Madrid
+15526,Magdalena Datacenter,Madrid,Madrid,28033,40.467654,-3.658841,0,4,28,Madrid
+15527,Cantabria Datacenter,Madrid,Madrid,28033,40.464784,-3.659262,0,4,28,Madrid
+15721,DIVERSITY CLOUD MAD1,Arganda del Rey,Madrid,28500,,,1,0,28,Madrid
+15771,Pozuelo de Alarcon,Pozuelo de Alarcón,Madrid,28223,40.396008,-3.79599,0,0,28,Madrid
+17642,Digital Realty BCN1 - Barcelona,Sant Adrià de Besòs,CT,08918,41.429798,2.23282,1,0,08,Barcelona

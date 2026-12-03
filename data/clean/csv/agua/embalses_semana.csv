@@ -1,0 +1,376 @@
+id_miteco,embalse,cuenca,comunidad,provincia,fecha,capacidad_hm3,volumen_hm3,porcentaje,media_10_anios_porcentaje,variacion_semana_hm3,anomalia_pct
+1,Aceña,Tajo,Castilla y León,Ávila,2026-11-24,24,13,54.2,48.7,0,5.5
+2,Nª Sª de Agavanzal,Duero,Castilla y León,Zamora,2026-11-24,36,32,88.9,78.1,1,10.800000000000011
+3,Agrio (Aznalcollar),Guadalquivir,Andalucía,Sevilla,2026-11-24,20,18,90.0,53.0,1,37.0
+4,Aguascebas,Guadalquivir,Andalucía,Jaén,2026-11-24,6,3,50.0,58.3,0,-8.299999999999997
+6,El Aguijón,Guadiana,Extremadura,Badajoz,2026-11-24,11,10,90.9,81.8,0,9.100000000000009
+7,Aguilar,Duero,Castilla y León,Palencia,2026-11-24,247,100,40.5,40.1,1,0.3999999999999986
+8,Alange,Guadiana,Extremadura,Badajoz,2026-11-24,852,432,50.7,27.3,0,23.400000000000002
+9,Alarcón,Júcar,Castilla-La Mancha,Cuenca,2026-11-24,1118,792,70.8,43.9,3,26.9
+10,Albarellos,Miño - Sil,Galicia,Ourense,2026-11-24,91,43,47.3,38.1,17,9.199999999999996
+11,Albiña,Ebro,País Vasco,Álava,2026-11-24,5,3,60.0,60.0,0,0.0
+13,Alcañiz (Estanca),Ebro,Aragón,Teruel,2026-11-24,7,6,85.7,75.7,0,10.0
+397,Alcollarín,Guadiana,Extremadura,Cáceres,2026-11-24,52,19,36.5,17.3,0,19.2
+14,Alcorlo,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,180,99,55.0,47.2,2,7.799999999999997
+15,Alcántara,Tajo,Extremadura,Cáceres,2026-11-24,3160,1883,59.6,53.9,195,5.700000000000003
+16,Aldeadávila,Duero,Castilla y León,Salamanca,2026-11-24,114,108,94.7,94.3,1,0.4000000000000057
+17,Alfilorios,Cantábrico Occidental,Asturias,Asturias,2026-11-24,8,3,37.5,56.3,0,-18.799999999999997
+18,Alfonso XIII,Segura,Murcia,Murcia,2026-11-24,22,1,4.5,21.8,0,-17.3
+374,Algar,Júcar,Comunitat Valenciana,Valencia,2026-11-24,6,0,0.0,1.7,0,-1.7
+354,Algeciras,Segura,Murcia,Murcia,2026-11-24,45,6,13.3,14.0,-2,-0.6999999999999993
+19,Alloz,Ebro,Navarra,Navarra,2026-11-24,66,19,28.8,37.3,0,-8.499999999999996
+20,Almendra,Duero,Castilla y León,Salamanca,2026-11-24,2649,1075,40.6,51.1,12,-10.5
+21,Almodóvar,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,6,3,50.0,45.0,0,5.0
+22,Almoguera,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,7,6,85.7,85.7,0,0.0
+310,Alsa - Mediajo,Cantábrico Occidental,Cantabria,Cantabria,2026-11-24,22,17,77.3,82.1,0,-4.799999999999997
+23,Amadorio,Júcar,Comunitat Valenciana,Alicante,2026-11-24,16,4,25.0,28.8,0,-3.8000000000000007
+24,Anchuricas,Segura,Andalucía,Jaén,2026-11-24,6,4,66.7,78.3,0,-11.599999999999994
+355,Andévalo,Guadiana,Andalucía,Huelva,2026-11-24,634,537,84.7,53.1,-1,31.6
+25,Aracena,Guadalquivir,Andalucía,Huelva,2026-11-24,129,112,86.8,47.7,1,39.099999999999994
+26,Arbón,Cantábrico Occidental,Asturias,Asturias,2026-11-24,41,36,87.8,90.7,0,-2.9000000000000057
+27,Arcos de la Frontera,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,14,14,100.0,93.6,0,6.400000000000006
+373,Arenoso,Guadalquivir,Andalucía,Córdoba,2026-11-24,167,115,68.9,24.0,0,44.900000000000006
+28,Arenós,Júcar,Comunitat Valenciana,Castellón,2026-11-24,137,53,38.7,36.9,1,1.8000000000000043
+29,Argos,Segura,Murcia,Murcia,2026-11-24,10,6,60.0,62.0,-1,-2.0
+30,Arlanzón,Duero,Castilla y León,Burgos,2026-11-24,22,12,54.5,62.7,4,-8.200000000000003
+31,Arquillo de San Blas,Júcar,Aragón,Teruel,2026-11-24,21,14,66.7,71.9,0,-5.200000000000003
+360,El Atance,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,35,18,51.4,42.3,0,9.100000000000001
+32,El Atazar,Tajo,Madrid,Madrid,2026-11-24,426,271,63.6,65.5,-1,-1.8999999999999986
+33,Azután,Tajo,Castilla-La Mancha,Toledo,2026-11-24,113,68,60.2,66.5,-9,-6.299999999999997
+34,Añarbe,Cantábrico Oriental,Navarra,Navarra,2026-11-24,38,18,47.4,78.2,0,-30.800000000000004
+37,Bao,Miño - Sil,Galicia,Ourense,2026-11-24,238,147,61.8,64.7,-1,-2.9000000000000057
+38,Barasona,Ebro,Aragón,Huesca,2026-11-24,85,59,69.4,60.7,15,8.700000000000003
+39,Barbate,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,228,156,68.4,29.6,1,38.800000000000004
+40,La Barca,Cantábrico Occidental,Asturias,Asturias,2026-11-24,29,22,75.9,62.1,-2,13.800000000000004
+41,Barrie de la Maza,Galicia Costa,Galicia,A Coruña,2026-11-24,31,12,38.7,50.0,5,-11.299999999999997
+42,Barrios de Luna,Duero,Castilla y León,León,2026-11-24,311,74,23.8,32.2,5,-8.400000000000002
+43,Baserca,Ebro,Aragón,Huesca,2026-11-24,22,9,40.9,64.5,-6,-23.6
+44,Baños,Tajo,Extremadura,Cáceres,2026-11-24,41,25,61.0,56.8,0,4.200000000000003
+45,Belesar,Miño - Sil,Galicia,Lugo,2026-11-24,655,166,25.3,41.1,10,-15.8
+46,Beleña,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,53,21,39.6,49.6,3,-10.0
+47,Bellús,Júcar,Comunitat Valenciana,Valencia,2026-11-24,69,14,20.3,17.4,0,2.900000000000002
+48,Bembézar,Guadalquivir,Andalucía,Córdoba,2026-11-24,328,251,76.5,42.8,1,33.7
+49,Benagéber,Júcar,Comunitat Valenciana,Valencia,2026-11-24,221,82,37.1,58.1,1,-21.0
+50,Beniarrés,Júcar,Comunitat Valenciana,Alicante,2026-11-24,27,7,25.9,37.8,0,-11.899999999999999
+51,Benínar,Cuenca Mediterránea Andaluza,Andalucía,Almería,2026-11-24,63,10,15.9,10.5,0,5.4
+52,Bermejales,Guadalquivir,Andalucía,Granada,2026-11-24,91,62,68.1,31.8,1,36.3
+53,Boadella,Cuencas Internas de Cataluña,Cataluña,Girona,2026-11-24,61,38,62.3,44.4,0,17.9
+54,Bolarque,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,31,27,87.1,89.4,0,-2.3000000000000114
+55,La Bolera,Guadalquivir,Andalucía,Jaén,2026-11-24,54,21,38.9,23.8,0,15.099999999999998
+56,Boquerón,Guadiana,Extremadura,Badajoz,2026-11-24,6,3,50.0,68.3,0,-18.299999999999997
+57,Borbollon,Tajo,Extremadura,Cáceres,2026-11-24,88,73,83.0,41.7,18,41.3
+58,Bornos,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,200,131,65.5,30.6,1,34.9
+376,La Breña II,Guadalquivir,Andalucía,Córdoba,2026-11-24,823,637,77.4,23.1,1,54.300000000000004
+61,Brovales,Guadiana,Extremadura,Badajoz,2026-11-24,7,5,71.4,58.6,0,12.800000000000004
+63,Buendía,Tajo,Castilla-La Mancha,Cuenca,2026-11-24,1705,805,47.2,20.5,6,26.700000000000003
+64,Burgomillodo,Duero,Castilla y León,Segovia,2026-11-24,14,6,42.9,59.3,-1,-16.4
+65,Burguillo - Puente Nuevo,Tajo,Castilla y León,Ávila,2026-11-24,201,95,47.3,42.5,-1,4.799999999999997
+66,Buseo,Júcar,Comunitat Valenciana,Valencia,2026-11-24,8,1,12.5,26.3,0,-13.8
+67,Bárcena,Miño - Sil,Castilla y León,León,2026-11-24,341,165,48.4,36.8,-2,11.600000000000001
+68,Béznar,Cuenca Mediterránea Andaluza,Andalucía,Granada,2026-11-24,53,35,66.0,65.5,0,0.5
+62,Búbal,Ebro,Aragón,Huesca,2026-11-24,63,16,25.4,42.0,6,-16.6
+398,Búrdalo,Guadiana,Extremadura,Cáceres,2026-11-24,79,23,29.1,15.4,0,13.700000000000001
+69,Cala,Guadalquivir,Andalucía,Sevilla,2026-11-24,59,28,47.5,38.5,0,9.0
+70,Calanda,Ebro,Aragón,Teruel,2026-11-24,54,25,46.3,53.3,0,-7.0
+71,Camarasa,Ebro,Cataluña,Lleida,2026-11-24,163,85,52.1,61.3,-1,-9.199999999999996
+72,Camarillas,Segura,Castilla-La Mancha,Albacete,2026-11-24,36,11,30.6,42.5,0,-11.899999999999999
+73,La Campañana,Miño - Sil,Castilla y León,León,2026-11-24,14,9,64.3,67.9,-1,-3.6000000000000085
+74,Camporredondo,Duero,Castilla y León,Palencia,2026-11-24,69,21,30.4,36.8,6,-6.399999999999999
+75,Canales,Guadalquivir,Andalucía,Granada,2026-11-24,70,56,80.0,54.1,0,25.9
+76,Canchales,Guadiana,Extremadura,Badajoz,2026-11-24,26,20,76.9,56.9,0,20.000000000000007
+77,Cancho del Fresno,Guadiana,Extremadura,Cáceres,2026-11-24,15,11,73.3,68.7,0,4.599999999999994
+78,Canelles,Ebro,Aragón,Huesca,2026-11-24,679,320,47.1,54.6,7,-7.5
+81,Casares de Arbas,Duero,Castilla y León,León,2026-11-24,37,10,27.0,37.8,-1,-10.799999999999997
+380,Casasola,Cuenca Mediterránea Andaluza,Andalucía,Málaga,2026-11-24,22,7,31.8,47.3,0,-15.499999999999996
+82,Caspe,Ebro,Aragón,Zaragoza,2026-11-24,82,52,63.4,55.6,0,7.799999999999997
+84,Castrejón,Tajo,Castilla-La Mancha,Toledo,2026-11-24,44,40,90.9,79.5,-1,11.400000000000006
+85,Castrelo,Miño - Sil,Galicia,Ourense,2026-11-24,60,46,76.7,86.2,-3,-9.5
+87,Castro,Duero,Castilla y León,Zamora,2026-11-24,27,26,96.3,89.6,0,6.700000000000003
+86,Castro de las Cogotas,Duero,Castilla y León,Ávila,2026-11-24,58,21,36.2,41.8,0,-5.599999999999994
+88,El Castro,Tajo,Castilla-La Mancha,Toledo,2026-11-24,8,3,37.5,26.3,0,11.2
+89,Cavallers,Ebro,Cataluña,Lleida,2026-11-24,16,15,93.8,60.6,1,33.199999999999996
+90,Cazalegas,Tajo,Castilla-La Mancha,Toledo,2026-11-24,7,6,85.7,100.0,0,-14.299999999999997
+400,Cañón de Santolea,Ebro,Aragón,Teruel,2026-11-24,82,15,18.3,25.6,0,-7.300000000000001
+91,Cecebre,Galicia Costa,Galicia,A Coruña,2026-11-24,22,8,36.4,55.9,0,-19.5
+92,Cedillo,Tajo,Extremadura,Cáceres,2026-11-24,260,237,91.2,92.8,-4,-1.5999999999999943
+93,Celemín,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,45,33,73.3,29.8,0,43.5
+94,Cenajo,Segura,Murcia,Murcia,2026-11-24,437,228,52.2,23.3,-2,28.900000000000002
+95,Cenza,Miño - Sil,Galicia,Ourense,2026-11-24,40,19,47.5,43.8,6,3.700000000000003
+96,Cernadilla,Duero,Castilla y León,Zamora,2026-11-24,255,74,29.0,30.2,30,-1.1999999999999993
+97,Certescáns,Ebro,Cataluña,Lleida,2026-11-24,16,8,50.0,61.3,0,-11.299999999999997
+98,Cervera,Duero,Castilla y León,Palencia,2026-11-24,10,4,40.0,34.0,2,6.0
+99,Chandrexa,Miño - Sil,Galicia,Ourense,2026-11-24,61,29,47.5,47.9,10,-0.3999999999999986
+100,Chanza,Guadiana,Andalucía,Huelva,2026-11-24,338,189,55.9,44.7,0,11.199999999999996
+101,Charco Redondo,Cuenca Mediterránea Andaluza,Andalucía,Cádiz,2026-11-24,82,46,56.1,36.1,-1,20.0
+177,La Cierva,Segura,Murcia,Murcia,2026-11-24,7,4,57.1,57.1,0,0.0
+120,Cijara,Guadiana,Extremadura,Badajoz,2026-11-24,1505,1176,78.1,35.1,21,42.99999999999999
+102,Ciurana,Ebro,Cataluña,Tarragona,2026-11-24,12,9,75.0,30.0,0,45.0
+103,La Cohilla,Cantábrico Occidental,Cantabria,Cantabria,2026-11-24,12,2,16.7,36.7,0,-20.000000000000004
+104,Colomera,Guadalquivir,Andalucía,Granada,2026-11-24,40,31,77.5,23.5,0,54.0
+105,Compuerto,Duero,Castilla y León,Palencia,2026-11-24,95,24,25.3,41.3,2,-15.999999999999996
+106,Concepción,Cuenca Mediterránea Andaluza,Andalucía,Málaga,2026-11-24,62,27,43.5,51.5,0,-8.0
+107,Las Conchas,Miño - Sil,Galicia,Ourense,2026-11-24,80,27,33.8,35.4,4,-1.6000000000000014
+108,Conde Guadalhorce,Cuenca Mediterránea Andaluza,Andalucía,Málaga,2026-11-24,66,38,57.6,41.4,0,16.200000000000003
+109,Contreras,Júcar,Comunitat Valenciana,Valencia,2026-11-24,361,248,68.7,49.9,1,18.800000000000004
+111,Cornalbo,Guadiana,Extremadura,Badajoz,2026-11-24,3,2,66.7,17.0,0,49.7
+112,Cortes II,Júcar,Comunitat Valenciana,Valencia,2026-11-24,118,97,82.2,89.6,-3,-7.3999999999999915
+113,Corumbel Bajo,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,19,13,68.4,40.5,0,27.900000000000006
+114,Crevillente,Segura,Comunitat Valenciana,Alicante,2026-11-24,13,7,53.8,52.3,-1,1.5
+356,Cubilar,Guadiana,Extremadura,Cáceres,2026-11-24,6,2,33.3,38.3,0,-5.0
+115,Cubillas,Guadalquivir,Andalucía,Granada,2026-11-24,14,8,57.1,40.6,0,16.5
+116,Cuerda del Pozo,Duero,Castilla y León,Soria,2026-11-24,249,144,57.8,52.2,16,5.599999999999994
+117,Cueva Foradada,Ebro,Aragón,Teruel,2026-11-24,22,16,72.7,72.7,0,0.0
+118,Cuevas de Almanzora,Cuenca Mediterránea Andaluza,Andalucía,Almería,2026-11-24,161,14,8.7,9.8,-1,-1.1000000000000014
+119,Cáceres - Guadiloba,Tajo,Extremadura,Cáceres,2026-11-24,20,9,45.0,51.0,0,-6.0
+121,Doiras,Cantábrico Occidental,Asturias,Asturias,2026-11-24,97,67,69.1,80.4,1,-11.300000000000011
+123,Ebro,Ebro,Cantabria,Cantabria,2026-11-24,541,270,49.9,43.3,1,6.600000000000001
+124,Edrada-Mao,Miño - Sil,Galicia,Ourense,2026-11-24,14,8,57.1,45.7,4,11.399999999999999
+125,Eiras,Galicia Costa,Galicia,Pontevedra,2026-11-24,22,17,77.3,75.9,2,1.3999999999999915
+126,El Naranjero,Júcar,Comunitat Valenciana,Valencia,2026-11-24,29,19,65.5,74.1,-3,-8.599999999999994
+235,El Portillo,Guadalquivir,Andalucía,Granada,2026-11-24,31,28,90.3,61.3,0,29.0
+338,El Vicario,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,32,19,59.4,21.3,0,38.099999999999994
+390,Enciso,Ebro,La Rioja,La Rioja,2026-11-24,46,17,37.0,43.5,0,-6.5
+128,Entrepeñas,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,813,488,60.0,35.2,5,24.799999999999997
+129,Escales,Ebro,Aragón,Huesca,2026-11-24,152,114,75.0,71.6,2,3.4000000000000057
+130,Escalona,Júcar,Comunitat Valenciana,Valencia,2026-11-24,99,5,5.1,5.1,0,0.0
+133,Eume,Galicia Costa,Galicia,A Coruña,2026-11-24,123,81,65.9,77.0,1,-11.099999999999994
+132,Eúgui,Ebro,Navarra,Navarra,2026-11-24,21,8,38.1,64.8,0,-26.699999999999996
+135,La Fernandina,Guadalquivir,Andalucía,Jaén,2026-11-24,247,176,71.3,33.6,0,37.699999999999996
+136,Fervenza,Galicia Costa,Galicia,A Coruña,2026-11-24,103,54,52.4,55.8,17,-3.3999999999999986
+137,Finisterre,Tajo,Castilla-La Mancha,Toledo,2026-11-24,133,23,17.3,5.3,-1,12.0
+403,Flix,Ebro,Cataluña,Tarragona,2026-11-24,11,11,100.0,,1,
+139,Forata,Júcar,Comunitat Valenciana,Valencia,2026-11-24,37,16,43.2,35.9,0,7.300000000000004
+140,As Forcadas,Galicia Costa,Galicia,A Coruña,2026-11-24,11,3,27.3,70.0,1,-42.7
+134,Francisco Abellán,Guadalquivir,Andalucía,Granada,2026-11-24,58,26,44.8,28.1,1,16.699999999999996
+141,Fresneda,Guadalquivir,Castilla-La Mancha,Ciudad Real,2026-11-24,19,15,78.9,58.8,0,20.10000000000001
+142,Frieira,Miño - Sil,Galicia,Ourense,2026-11-24,44,37,84.1,87.0,-2,-2.9000000000000057
+143,Fuensanta,Segura,Castilla-La Mancha,Albacete,2026-11-24,210,138,65.7,16.5,-2,49.2
+150,Gabriel y Galán,Tajo,Extremadura,Cáceres,2026-11-24,911,494,54.2,39.2,51,15.0
+145,García de Sola,Guadiana,Extremadura,Badajoz,2026-11-24,554,287,51.8,47.1,13,4.699999999999996
+357,Gargáligas,Guadiana,Extremadura,Badajoz,2026-11-24,21,10,47.6,65.2,-3,-17.6
+146,Gasset,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,39,24,61.5,37.5,0,24.0
+147,Gergal,Guadalquivir,Andalucía,Sevilla,2026-11-24,35,25,71.4,78.0,0,-6.599999999999994
+148,Giribaile,Guadalquivir,Andalucía,Jaén,2026-11-24,491,351,71.5,23.1,2,48.4
+149,González Lacasa,Ebro,La Rioja,La Rioja,2026-11-24,33,10,30.3,28.5,2,1.8000000000000007
+151,El Grado,Ebro,Aragón,Huesca,2026-11-24,400,187,46.8,70.9,7,-24.10000000000001
+152,Guadalcacín II,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,800,669,83.6,38.8,0,44.8
+153,Guadalest,Júcar,Comunitat Valenciana,Alicante,2026-11-24,13,3,23.1,42.3,0,-19.199999999999996
+154,Guadalhorce-Guadalteba,Cuenca Mediterránea Andaluza,Andalucía,Málaga,2026-11-24,279,247,88.5,47.5,1,41.0
+155,Guadalmellato,Guadalquivir,Andalucía,Córdoba,2026-11-24,145,88,60.7,54.7,0,6.0
+156,Guadalmena,Guadalquivir,Andalucía,Jaén,2026-11-24,345,254,73.6,31.4,-1,42.199999999999996
+157,Guadalén,Guadalquivir,Andalucía,Jaén,2026-11-24,163,71,43.6,21.8,0,21.8
+158,Guadarranque,Cuenca Mediterránea Andaluza,Andalucía,Cádiz,2026-11-24,88,65,73.9,42.8,0,31.10000000000001
+159,Guajaraz,Tajo,Castilla-La Mancha,Toledo,2026-11-24,18,15,83.3,67.2,0,16.099999999999994
+160,Guiamets,Ebro,Cataluña,Tarragona,2026-11-24,10,7,70.0,27.0,0,43.0
+161,Guijo de Granadilla,Tajo,Extremadura,Cáceres,2026-11-24,13,12,92.3,84.6,0,7.700000000000003
+163,Guístolas,Miño - Sil,Galicia,Ourense,2026-11-24,5,4,80.0,64.0,1,16.0
+165,Horno Tejero,Guadiana,Extremadura,Badajoz,2026-11-24,24,13,54.2,85.0,0,-30.799999999999997
+166,Huesna,Guadalquivir,Andalucía,Sevilla,2026-11-24,135,93,68.9,58.7,0,10.200000000000003
+167,Los Hurones,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,135,81,60.0,48.8,1,11.200000000000003
+168,Ibai-Eder,Cuencas Internas del País Vasco,País Vasco,Gipuzkoa,2026-11-24,11,6,54.5,70.0,0,-15.5
+377,Ibiur,Cantábrico Oriental,País Vasco,Gipuzkoa,2026-11-24,8,5,62.5,71.3,0,-8.799999999999997
+169,Ip,Ebro,Aragón,Huesca,2026-11-24,5,4,80.0,56.0,2,24.0
+170,Irabia,Ebro,Navarra,Navarra,2026-11-24,14,4,28.6,51.4,0,-22.799999999999997
+402,Irueña,Duero,Castilla y León,Salamanca,2026-11-24,110,71,64.5,58.2,7,6.299999999999997
+361,Itoiz,Ebro,Navarra,Navarra,2026-11-24,417,125,30.0,44.7,1,-14.700000000000003
+171,Iznájar,Guadalquivir,Andalucía,Córdoba,2026-11-24,920,697,75.8,27.0,5,48.8
+172,La Jarosa,Tajo,Madrid,Madrid,2026-11-24,7,3,42.9,51.4,0,-8.5
+358,Jarrama,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,43,26,60.5,67.4,0,-6.900000000000006
+173,Jerte - Plasencia,Tajo,Extremadura,Cáceres,2026-11-24,59,49,83.1,62.4,5,20.699999999999996
+174,José Torán,Guadalquivir,Andalucía,Sevilla,2026-11-24,101,61,60.4,37.3,0,23.1
+175,Jándula,Guadalquivir,Andalucía,Jaén,2026-11-24,325,182,56.0,27.9,1,28.1
+36,La Baells,Cuencas Internas de Cataluña,Cataluña,Barcelona,2026-11-24,109,95,87.2,63.5,3,23.700000000000003
+176,La Cabezuela,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,43,22,51.2,20.7,0,30.500000000000004
+401,La Colada,Guadiana,Andalucía,Córdoba,2026-11-24,58,48,82.8,76.4,0,6.3999999999999915
+178,La Llosa del Cavall,Cuencas Internas de Cataluña,Cataluña,Lleida,2026-11-24,80,62,77.5,57.4,1,20.1
+179,La Muela,Júcar,Comunitat Valenciana,Valencia,2026-11-24,20,18,90.0,62.5,5,27.5
+180,La Pedrera,Segura,Comunitat Valenciana,Alicante,2026-11-24,246,86,35.0,25.0,0,10.0
+181,La Serena,Guadiana,Extremadura,Badajoz,2026-11-24,3219,2633,81.8,32.0,14,49.8
+182,La Toba,Júcar,Castilla-La Mancha,Cuenca,2026-11-24,10,5,50.0,43.0,1,7.0
+183,Lanuza,Ebro,Aragón,Huesca,2026-11-24,17,8,47.1,44.7,3,2.3999999999999986
+387,Las Fitas,Ebro,Aragón,Huesca,2026-11-24,9,5,55.6,66.7,0,-11.100000000000001
+388,Laverné,Ebro,Aragón,Zaragoza,2026-11-24,38,8,21.1,47.1,-1,-26.0
+389,Lechago,Ebro,Aragón,Teruel,2026-11-24,18,11,61.1,48.1,0,13.0
+184,Limonero,Cuenca Mediterránea Andaluza,Andalucía,Málaga,2026-11-24,22,13,59.1,43.2,0,15.899999999999999
+185,Linares del Arroyo,Duero,Castilla y León,Segovia,2026-11-24,54,20,37.0,47.2,0,-10.200000000000003
+186,Llauset,Ebro,Aragón,Huesca,2026-11-24,17,14,82.4,59.4,7,23.000000000000007
+187,Llerena,Guadiana,Extremadura,Badajoz,2026-11-24,8,7,87.5,66.9,0,20.599999999999994
+188,Loriguilla,Júcar,Comunitat Valenciana,Valencia,2026-11-24,73,19,26.0,31.1,-1,-5.100000000000001
+189,Los Machos,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,12,3,25.0,58.3,0,-33.3
+190,Los Molinos,Guadiana,Extremadura,Badajoz,2026-11-24,34,30,88.2,64.7,0,23.5
+378,La Loteta,Ebro,Aragón,Zaragoza,2026-11-24,104,6,5.8,47.2,-1,-41.400000000000006
+191,Maidevera,Ebro,Aragón,Zaragoza,2026-11-24,20,14,70.0,45.0,1,25.0
+193,Mansilla,Ebro,La Rioja,La Rioja,2026-11-24,68,30,44.1,40.0,11,4.100000000000001
+196,Martín Gonzalo,Guadalquivir,Andalucía,Córdoba,2026-11-24,20,12,60.0,47.8,0,12.200000000000003
+197,María Cristina,Júcar,Comunitat Valenciana,Castellón,2026-11-24,18,4,22.2,35.6,0,-13.400000000000002
+198,Matalavilla,Miño - Sil,Castilla y León,León,2026-11-24,65,22,33.8,37.7,2,-3.9000000000000057
+199,Mediano,Ebro,Aragón,Huesca,2026-11-24,435,173,39.8,51.3,40,-11.5
+382,Los Melonares,Guadalquivir,Andalucía,Sevilla,2026-11-24,186,155,83.3,78.0,-2,5.299999999999997
+200,Mequinenza,Ebro,Aragón,Zaragoza,2026-11-24,1373,676,49.2,57.5,1,-8.299999999999997
+201,La Minilla,Guadalquivir,Andalucía,Sevilla,2026-11-24,58,30,51.7,71.7,0,-20.0
+202,Molino de Chincha,Tajo,Castilla-La Mancha,Cuenca,2026-11-24,6,6,100.0,95.0,1,5.0
+203,Moneva,Ebro,Aragón,Zaragoza,2026-11-24,8,4,50.0,45.0,0,5.0
+204,Monteagudo,Ebro,Castilla y León,Soria,2026-11-24,10,7,70.0,52.0,0,18.0
+391,Montearagón,Ebro,Aragón,Huesca,2026-11-24,52,24,46.2,32.7,0,13.5
+205,Montefurado,Miño - Sil,Galicia,Lugo,2026-11-24,10,10,100.0,96.0,0,4.0
+206,Montijo,Guadiana,Extremadura,Badajoz,2026-11-24,11,11,100.0,67.3,0,32.7
+207,Montoro,Guadalquivir,Castilla-La Mancha,Ciudad Real,2026-11-24,105,91,86.7,59.7,0,27.0
+395,Nagore,Ebro,Navarra,Navarra,2026-11-24,5,2,40.0,80.0,0,-40.0
+208,Navacerrada,Tajo,Madrid,Madrid,2026-11-24,11,4,36.4,41.8,0,-5.399999999999999
+209,Navalcán,Tajo,Castilla-La Mancha,Toledo,2026-11-24,34,22,64.7,71.2,1,-6.5
+210,Navamuño,Tajo,Castilla y León,Salamanca,2026-11-24,14,7,50.0,45.7,1,4.299999999999997
+211,Negratín,Guadalquivir,Andalucía,Granada,2026-11-24,571,329,57.6,31.3,0,26.3
+213,Nogales,Guadiana,Extremadura,Badajoz,2026-11-24,18,12,66.7,72.0,1,-5.299999999999997
+214,Odiel,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,8,7,87.5,87.5,0,0.0
+215,Oliana,Ebro,Cataluña,Lleida,2026-11-24,84,55,65.5,57.0,4,8.5
+216,Olivargas,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,29,23,79.3,93.1,0,-13.799999999999997
+217,Ordunte,Cantábrico Oriental,Castilla y León,Burgos,2026-11-24,22,9,40.9,62.7,0,-21.800000000000004
+218,Orellana,Guadiana,Extremadura,Badajoz,2026-11-24,808,602,74.5,64.2,8,10.299999999999997
+362,Pajares,Ebro,La Rioja,La Rioja,2026-11-24,35,12,34.3,33.7,0,0.5999999999999943
+220,El Pardo,Tajo,Madrid,Madrid,2026-11-24,43,13,30.2,20.0,0,10.2
+396,Las Parras,Ebro,Aragón,Teruel,2026-11-24,5,3,60.0,73.3,0,-13.299999999999997
+221,Os Peares,Miño - Sil,Galicia,Lugo,2026-11-24,182,153,84.1,91.6,1,-7.5
+224,Pena,Ebro,Aragón,Teruel,2026-11-24,18,11,61.1,67.2,0,-6.100000000000001
+223,La Peña,Ebro,Aragón,Huesca,2026-11-24,15,11,73.3,69.3,1,4.0
+225,Peñarroya,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,51,50,98.0,62.5,0,35.5
+226,Peñarrubia,Miño - Sil,Galicia,Ourense,2026-11-24,13,12,92.3,86.9,1,5.3999999999999915
+227,Picadas,Tajo,Madrid,Madrid,2026-11-24,15,10,66.7,94.0,0,-27.299999999999997
+228,Piedra Aguda,Guadiana,Extremadura,Badajoz,2026-11-24,16,13,81.3,55.6,1,25.699999999999996
+229,Piedras,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,60,23,38.3,58.5,-1,-20.200000000000003
+230,Pinilla,Tajo,Madrid,Madrid,2026-11-24,38,20,52.6,58.9,3,-6.299999999999997
+231,El Pintado,Guadalquivir,Andalucía,Sevilla,2026-11-24,215,173,80.5,50.5,0,30.0
+375,El Pontón Alto,Duero,Castilla y León,Segovia,2026-11-24,7,6,85.7,81.4,1,4.299999999999997
+232,Porma (Juan Benet),Duero,Castilla y León,León,2026-11-24,318,125,39.3,41.6,4,-2.3000000000000043
+233,Portaje,Tajo,Extremadura,Cáceres,2026-11-24,23,18,78.3,54.3,1,24.0
+234,Las Portas,Miño - Sil,Galicia,Ourense,2026-11-24,536,256,47.8,56.8,27,-9.0
+236,La Portiña,Tajo,Castilla-La Mancha,Toledo,2026-11-24,5,2,40.0,34.0,0,6.0
+237,Portodemouros,Galicia Costa,Galicia,A Coruña,2026-11-24,297,102,34.3,60.6,0,-26.300000000000004
+238,Prada,Miño - Sil,Galicia,Ourense,2026-11-24,122,64,52.5,63.2,1,-10.700000000000003
+239,Proserpina,Guadiana,Extremadura,Badajoz,2026-11-24,5,4,80.0,74.0,0,6.0
+240,Pto. Vallehermoso,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,7,6,85.7,64.3,0,21.400000000000006
+241,Puebla de Cazalla,Guadalquivir,Andalucía,Sevilla,2026-11-24,63,37,58.7,16.3,0,42.400000000000006
+384,Puente de Santolea,Ebro,Aragón,Teruel,2026-11-24,18,18,100.0,77.8,0,22.200000000000003
+242,Puente Nuevo,Guadalquivir,Andalucía,Córdoba,2026-11-24,281,202,71.9,33.5,-1,38.400000000000006
+243,Puente Porto,Duero,Castilla y León,Zamora,2026-11-24,23,6,26.1,22.2,3,3.900000000000002
+245,Puentes,Segura,Murcia,Murcia,2026-11-24,26,11,42.3,40.8,-1,1.5
+244,Puentes Viejas,Tajo,Madrid,Madrid,2026-11-24,53,34,64.2,68.9,1,-4.700000000000003
+219,Pálmaces,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,31,19,61.3,50.0,0,11.299999999999997
+246,Pías (San Agustín),Miño - Sil,Castilla y León,Zamora,2026-11-24,10,6,60.0,58.0,1,2.0
+248,Quiebrajano,Guadalquivir,Andalucía,Jaén,2026-11-24,33,26,78.8,34.3,0,44.5
+247,Quéntar,Guadalquivir,Andalucía,Granada,2026-11-24,14,1,7.1,52.9,0,-45.8
+249,Regajo,Júcar,Comunitat Valenciana,Castellón,2026-11-24,6,3,50.0,46.7,0,3.299999999999997
+250,Requejada,Duero,Castilla y León,Palencia,2026-11-24,59,33,55.9,20.9,1,35.0
+253,Retortillo,Guadalquivir,Andalucía,Córdoba,2026-11-24,61,47,77.0,48.5,1,28.5
+363,Rialb,Ebro,Cataluña,Lleida,2026-11-24,404,224,55.4,52.3,-1,3.1000000000000014
+254,Riaño,Duero,Castilla y León,León,2026-11-24,641,255,39.8,44.7,10,-4.900000000000006
+255,Ribarroja,Ebro,Cataluña,Tarragona,2026-11-24,210,204,97.1,95.0,4,2.0999999999999943
+256,A Ribeira,Galicia Costa,Galicia,A Coruña,2026-11-24,33,22,66.7,66.1,4,0.6000000000000085
+257,Ricobayo,Duero,Castilla y León,Zamora,2026-11-24,1145,323,28.2,35.7,37,-7.5000000000000036
+258,Riocobo,Galicia Costa,Galicia,Lugo,2026-11-24,6,3,50.0,63.3,1,-13.299999999999997
+385,Rioseco,Cantábrico Occidental,Asturias,Asturias,2026-11-24,4,3,75.0,72.2,0,2.799999999999997
+266,Riosequillo,Tajo,Madrid,Madrid,2026-11-24,50,31,62.0,68.8,1,-6.799999999999997
+259,Riudecanyes,Cuencas Internas de Cataluña,Cataluña,Tarragona,2026-11-24,5,1,20.0,26.0,0,-6.0
+260,Rivera de Gata,Tajo,Extremadura,Cáceres,2026-11-24,49,23,46.9,41.8,9,5.100000000000001
+261,Rosarito,Tajo,Castilla-La Mancha,Toledo,2026-11-24,82,44,53.7,40.1,-16,13.600000000000001
+262,Las Rozas,Miño - Sil,Castilla y León,León,2026-11-24,28,3,10.7,26.1,1,-15.400000000000002
+263,Ruecas,Guadiana,Extremadura,Cáceres,2026-11-24,42,28,66.7,62.0,0,4.700000000000003
+379,Rules,Cuenca Mediterránea Andaluza,Andalucía,Granada,2026-11-24,111,91,82.0,59.3,-1,22.700000000000003
+264,Rumblar,Guadalquivir,Andalucía,Jaén,2026-11-24,140,79,56.4,36.0,0,20.4
+265,Rábanos,Duero,Castilla y León,Soria,2026-11-24,8,5,62.5,100.0,-1,-37.5
+269,Salas,Miño - Sil,Galicia,Ourense,2026-11-24,87,23,26.4,31.5,3,-5.100000000000001
+270,Salime,Cantábrico Occidental,Asturias,Asturias,2026-11-24,238,73,30.7,54.7,9,-24.000000000000004
+364,Sallente,Ebro,Cataluña,Lleida,2026-11-24,6,2,33.3,45.0,0,-11.700000000000003
+271,Salor,Tajo,Extremadura,Cáceres,2026-11-24,14,7,50.0,39.3,0,10.700000000000003
+272,San Antón,Cantábrico Oriental,Navarra,Navarra,2026-11-24,5,3,60.0,94.0,0,-34.0
+273,San Bartolomé,Ebro,Aragón,Zaragoza,2026-11-24,6,2,33.3,48.3,0,-15.0
+274,San Clemente,Guadalquivir,Andalucía,Granada,2026-11-24,117,20,17.1,10.3,0,6.800000000000001
+276,San José,Duero,Castilla y León,Valladolid,2026-11-24,6,6,100.0,100.0,0,0.0
+277,San Juan,Tajo,Madrid,Madrid,2026-11-24,138,82,59.4,42.1,9,17.299999999999997
+386,San Lorenzo,Ebro,Cataluña,Lleida,2026-11-24,10,9,90.0,90.0,0,0.0
+278,San Martiño,Miño - Sil,Galicia,Lugo,2026-11-24,10,9,90.0,89.0,0,1.0
+279,San Pedro,Miño - Sil,Galicia,Lugo,2026-11-24,6,5,83.3,83.3,0,0.0
+267,San Rafael de Navallana,Guadalquivir,Andalucía,Córdoba,2026-11-24,160,100,62.5,35.6,0,26.9
+394,San Salvador,Ebro,Aragón,Huesca,2026-11-24,137,50,36.5,65.9,0,-29.400000000000006
+281,San Sebastián,Miño - Sil,Galicia,Ourense,2026-11-24,46,21,45.7,47.0,4,-1.2999999999999972
+275,San. Estevo,Miño - Sil,Galicia,Lugo,2026-11-24,213,185,86.9,81.2,14,5.700000000000003
+282,Sancho,"Tinto, Odiel y Piedras",Andalucía,Huelva,2026-11-24,58,48,82.8,82.6,0,0.20000000000000284
+280,Sant Pons,Cuencas Internas de Cataluña,Cataluña,Lleida,2026-11-24,24,22,91.7,76.7,0,15.0
+283,Santa Ana,Ebro,Aragón,Huesca,2026-11-24,237,137,57.8,56.8,0,1.0
+285,Santa Eulalia,Miño - Sil,Galicia,Ourense,2026-11-24,10,8,80.0,78.0,-1,2.0
+300,Santa María de Belsué,Ebro,Aragón,Huesca,2026-11-24,14,1,7.1,9.3,0,-2.200000000000001
+286,Santa Teresa,Duero,Castilla y León,Salamanca,2026-11-24,496,364,73.4,60.3,25,13.100000000000009
+287,Santillana,Tajo,Madrid,Madrid,2026-11-24,91,55,60.4,60.2,2,0.19999999999999574
+288,Santolea,Ebro,Aragón,Teruel,2026-11-24,5,3,60.0,26.5,0,33.5
+289,Santomera,Segura,Murcia,Murcia,2026-11-24,26,3,11.5,10.8,0,0.6999999999999993
+290,Sau,Cuencas Internas de Cataluña,Cataluña,Barcelona,2026-11-24,165,122,73.9,47.2,3,26.700000000000003
+291,Saucelle,Duero,Castilla y León,Salamanca,2026-11-24,181,178,98.3,97.3,-2,1.0
+292,Sequeiros,Miño - Sil,Galicia,Lugo,2026-11-24,11,10,90.9,91.8,0,-0.8999999999999915
+293,Serones,Duero,Castilla y León,Ávila,2026-11-24,6,6,100.0,65.0,0,35.0
+294,Sichar,Júcar,Comunitat Valenciana,Castellón,2026-11-24,49,18,36.7,60.8,-1,-24.099999999999994
+295,Sierra Boyera,Guadalquivir,Andalucía,Córdoba,2026-11-24,39,28,71.8,43.9,0,27.9
+296,Sierra Brava,Guadiana,Extremadura,Cáceres,2026-11-24,233,97,41.6,42.9,8,-1.2999999999999972
+383,Siles,Guadalquivir,Andalucía,Jaén,2026-11-24,30,23,76.7,49.3,0,27.400000000000006
+367,Sistema Aguas Limpias,Ebro,Aragón,Huesca,2026-11-24,18,6,33.3,48.3,0,-15.0
+368,Sistema Alto Caldarés,Ebro,Aragón,Huesca,2026-11-24,18,4,22.2,36.7,0,-14.500000000000004
+369,Sistema Capdella,Ebro,Cataluña,Lleida,2026-11-24,50,30,60.0,60.0,0,0.0
+370,Sistema Escarra,Ebro,Aragón,Huesca,2026-11-24,5,1,20.0,38.0,0,-18.0
+371,Sistema Lagos Espot,Ebro,Cataluña,Lleida,2026-11-24,10,9,90.0,90.0,0,0.0
+372,Sistema Valle de Arán,Ebro,Cataluña,Lleida,2026-11-24,22,8,36.4,48.9,0,-12.5
+297,Sobrón,Ebro,País Vasco,Álava,2026-11-24,20,16,80.0,86.0,0,-6.0
+299,Sotonera,Ebro,Aragón,Huesca,2026-11-24,189,48,25.4,47.5,8,-22.1
+284,Sta Uxia,Galicia Costa,Galicia,A Coruña,2026-11-24,18,13,72.2,70.0,1,2.200000000000003
+301,Susqueda,Cuencas Internas de Cataluña,Cataluña,Girona,2026-11-24,233,189,81.1,59.4,-2,21.699999999999996
+302,Taibilla,Segura,Castilla-La Mancha,Albacete,2026-11-24,9,8,88.9,48.9,0,40.00000000000001
+303,La Tajera,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,64,31,48.4,39.7,0,8.699999999999996
+304,Talave,Segura,Castilla-La Mancha,Albacete,2026-11-24,35,9,25.7,45.1,1,-19.400000000000002
+305,Tanes,Cantábrico Occidental,Asturias,Asturias,2026-11-24,34,18,52.9,75.6,0,-22.699999999999996
+306,Tentudia,Guadiana,Extremadura,Badajoz,2026-11-24,5,4,80.0,42.0,0,38.0
+307,Terradets,Ebro,Cataluña,Lleida,2026-11-24,33,32,97.0,94.7,0,2.299999999999997
+392,Terroba,Ebro,La Rioja,La Rioja,2026-11-24,8,1,12.5,12.5,0,0.0
+308,Las Torcas,Ebro,Aragón,Zaragoza,2026-11-24,7,1,14.3,45.7,0,-31.400000000000002
+309,Torcón,Tajo,Castilla-La Mancha,Toledo,2026-11-24,7,3,42.9,30.0,0,12.899999999999999
+311,Torre de Abrahán,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,183,133,72.7,23.7,0,49.0
+312,Torre del Águila,Guadalquivir,Andalucía,Sevilla,2026-11-24,48,7,14.6,21.0,-1,-6.4
+313,Torrejón (Tajo - Tietar),Tajo,Extremadura,Cáceres,2026-11-24,188,169,89.9,84.4,-4,5.5
+315,Tous - La Ribera,Júcar,Comunitat Valenciana,Valencia,2026-11-24,379,66,17.4,19.7,2,-2.3000000000000007
+316,Tranco de Beas,Guadalquivir,Andalucía,Jaén,2026-11-24,506,363,71.7,33.4,1,38.300000000000004
+317,La Tranquera,Ebro,Aragón,Zaragoza,2026-11-24,82,46,56.1,55.6,1,0.5
+318,Tremp ó Talárn,Ebro,Cataluña,Lleida,2026-11-24,227,114,50.2,61.6,11,-11.399999999999999
+320,Ulldecona,Júcar,Comunitat Valenciana,Castellón,2026-11-24,11,7,63.6,52.7,0,10.899999999999999
+319,Ullivarri,Ebro,País Vasco,Álava,2026-11-24,146,80,54.8,64.9,-2,-10.100000000000009
+365,Urdalur,Ebro,Navarra,Navarra,2026-11-24,6,3,50.0,55.0,0,-5.0
+321,Urdiceto,Ebro,Aragón,Huesca,2026-11-24,5,2,40.0,40.0,0,0.0
+322,Urkulu,Cuencas Internas del País Vasco,País Vasco,Gipuzkoa,2026-11-24,10,7,70.0,73.0,0,-3.0
+323,Urrunaga,Ebro,País Vasco,Álava,2026-11-24,72,37,51.4,61.1,0,-9.700000000000003
+325,Vadiello,Ebro,Aragón,Huesca,2026-11-24,16,7,43.8,48.8,0,-5.0
+326,El Vado,Tajo,Castilla-La Mancha,Guadalajara,2026-11-24,56,17,30.4,30.4,3,0.0
+327,Vadomojón,Guadalquivir,Andalucía,Córdoba,2026-11-24,146,109,74.7,23.2,0,51.5
+366,El Val,Ebro,Aragón,Zaragoza,2026-11-24,24,13,54.2,61.3,1,-7.099999999999994
+328,Valdecañas,Tajo,Extremadura,Cáceres,2026-11-24,1446,836,57.8,53.7,53,4.099999999999994
+329,Valdeinfierno,Segura,Murcia,Murcia,2026-11-24,12,0,0.0,3.3,0,-3.3
+330,Valdeobispo,Tajo,Extremadura,Cáceres,2026-11-24,53,48,90.6,89.2,-2,1.3999999999999915
+393,Valdepatao,Ebro,Aragón,Huesca,2026-11-24,6,1,16.7,16.7,0,0.0
+331,Valmayor,Tajo,Madrid,Madrid,2026-11-24,124,87,70.2,67.1,-1,3.1000000000000085
+332,Valparaíso,Duero,Castilla y León,Zamora,2026-11-24,169,154,91.1,81.8,1,9.299999999999997
+333,Valuengo,Guadiana,Extremadura,Badajoz,2026-11-24,20,9,45.0,51.5,1,-6.5
+334,Vega del Jabalón,Guadiana,Castilla-La Mancha,Ciudad Real,2026-11-24,34,12,35.3,12.4,0,22.9
+335,Velle,Miño - Sil,Galicia,Ourense,2026-11-24,17,13,76.5,75.9,0,0.5999999999999943
+336,El Vellón (Pedrezuela),Tajo,Madrid,Madrid,2026-11-24,41,34,82.9,74.9,0,8.0
+337,Las Vencías,Duero,Castilla y León,Segovia,2026-11-24,5,4,80.0,90.0,0,-10.0
+339,Vilasouto,Miño - Sil,Galicia,Lugo,2026-11-24,21,6,28.6,35.7,0,-7.100000000000001
+341,Villagonzalo,Duero,Castilla y León,Salamanca,2026-11-24,6,6,100.0,100.0,0,0.0
+342,Villagudín,Galicia Costa,Galicia,A Coruña,2026-11-24,18,17,94.4,81.7,1,12.700000000000003
+399,Villalba de los Barros,Guadiana,Extremadura,Badajoz,2026-11-24,106,94,88.7,55.1,0,33.6
+343,Villalcampo,Duero,Castilla y León,Zamora,2026-11-24,66,63,95.5,92.3,2,3.200000000000003
+344,Villameca,Duero,Castilla y León,León,2026-11-24,19,3,15.8,28.8,1,-13.0
+345,Villar del Rey,Guadiana,Extremadura,Badajoz,2026-11-24,131,96,73.3,63.9,2,9.399999999999999
+346,El Villar,Tajo,Madrid,Madrid,2026-11-24,23,12,52.2,79.1,0,-26.89999999999999
+347,La Viñuela,Cuenca Mediterránea Andaluza,Andalucía,Málaga,2026-11-24,165,136,82.4,25.5,-1,56.900000000000006
+359,Víboras,Guadalquivir,Andalucía,Jaén,2026-11-24,17,8,47.1,39.8,0,7.300000000000004
+348,Yeguas,Guadalquivir,Andalucía,Córdoba,2026-11-24,229,173,75.5,29.7,0,45.8
+349,Yesa,Ebro,Navarra,Navarra,2026-11-24,447,95,21.3,40.2,28,-18.900000000000002
+350,Zahara-El Gastor,Guadalete-Barbate,Andalucía,Cádiz,2026-11-24,223,143,64.1,38.0,1,26.099999999999994
+351,Zufre,Guadalquivir,Andalucía,Huelva,2026-11-24,175,134,76.6,53.9,0,22.699999999999996
+352,Zújar,Guadiana,Extremadura,Badajoz,2026-11-24,302,271,89.7,56.3,0,33.400000000000006
+5,Águeda,Duero,Castilla y León,Salamanca,2026-11-24,15,14,93.3,62.4,2,30.9
+324,Úzquiza,Duero,Castilla y León,Burgos,2026-11-24,75,42,56.0,51.2,-1,4.799999999999997
