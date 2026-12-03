@@ -1,0 +1,26 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.claude/settings.local.json
+
+# Legacy chatbot template (separate project, has its own git repository)
+chatbot_template/
+dashboard_red_electrica.bat
+
+# Raw layer is regenerated from the shared Drive; only small reference files are versioned
+data/raw/*
+!data/raw/energia/
+data/raw/energia/*
+!data/raw/energia/coeficientes/
+!data/raw/territorio/
+
+# Large regenerable CSVs (the Parquet versions are versioned; run the ETL to recreate the CSVs)
+data/clean/csv/clima/clima_diario_estaciones.csv
+data/clean/csv/demografia/nivel_educativo.csv
+data/clean/csv/demografia/poblacion_15mas_edad_estudios.csv
+data/warehouse/cpd_dwh.duckdb
