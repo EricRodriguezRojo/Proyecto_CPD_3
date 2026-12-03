@@ -1,0 +1,73 @@
+cpd_id,nombre,ciudad,latitud,longitud,redes_conectadas,ixp_conectados,provincia_key
+121,Espanix Datacenter,Madrid,40.466022,-3.660963,46,6,28
+122,Equinix BA1 - Barcelona,Barcelona,41.351557,2.137457,74,3,8
+127,Equinix MD2 - Madrid,Alcobendas,40.536855,-3.648584,85,6,28
+130,Digital Realty Madrid MAD1-2,Madrid,40.439323,-3.621211,232,10,28
+138,CSUC Campus Nord,Barcelona,41.387314,2.111883,9,1,8
+166,Verizon Madrid,Madrid,40.447968,-3.574684,4,0,
+179,Equinix MD1 - Madrid,Madrid,40.513497,-3.671891,14,1,28
+1160,iDataGreen,Barcelona,,,1,0,8
+1181,Civicos Networking DCLAGUNA,San Cristóbal de La Laguna,28.475976,-16.312445,2,0,38
+1288,Amune Networks CPD !,San Javier,37.80561,-0.83857,0,0,30
+1533,IPCore Datacenter Madrid,Madrid,40.44598,-3.570053,16,1,28
+1864,Andrino Telecom MAD1,Madrid,40.439323,-3.621211,3,0,28
+1870,Templus DC Málaga MAL01,Málaga,36.694764,-4.474589,13,1,29
+1993,Ibercom Madrid,Madrid,40.513898,-3.673567,3,0,28
+1994,Ibercom San Sebastian,San Sebastián,43.296669,-2.009168,2,0,20
+2085,Television Torrevieja CPD (TVT-CPD),Torrevieja,37.97929,-0.686973,1,0,3
+2393,NIXVAL Datacenter,Paterna,39.519555,-0.46719,33,2,46
+2834,SYS4NET DATACENTER,Alcantarilla,37.958679,-1.194223,6,0,30
+2890,Templus DC Barcelona BCN01,L'Hospitalet de Llobregat,41.34862,2.129779,54,5,8
+3082,nLighten Madrid MAD1,Madrid,40.49048,-3.691058,12,1,28
+3225,TEDRA LE01,León,42.58964,-5.557896,0,0,24
+3302,Templus DC Sevilla SEV01,Seville,37.396502,-5.948152,8,1,41
+3744,CONSORCIO DE TELECOMUNICACIONES AVANZADA S.A.,Alcantarilla,37.959055,-1.193928,2,0,30
+4084,Templus DC Barcelona BCN02,Barcelona,41.349513,2.13885,4,0,8
+4085,Templus DC Madrid MAD02,Madrid,40.48699,-3.664977,8,4,28
+4192,Espacio Rack,Pozuelo de Alarcón,40.395981,-3.795879,0,0,28
+4591,KIO Murcia 1 (MUR1),Murcia,38.024856,-1.168926,2,0,30
+4597,Sevilla Datacenter,Seville,37.4847,-5.93039,8,0,
+4710,ParcBit CPD Palma,Palma,39.634325,2.631838,1,0,7
+4882,Global Switch Madrid,Madrid,40.447968,-3.574684,19,2,28
+5339,Vozelia Telecom Madrid,Madrid,40.487315,-3.667491,0,0,28
+5748,Acens Technologies,Alcobendas,40.526407,-3.66113,1,0,28
+5963,Plexval Datacenter,Paterna,39.523258,-0.466529,1,0,46
+6113,IslaLink FSL,Valencia,39.440181,-0.370117,3,0,46
+7069,TecnoAlcalá,Alcalá de Henares,40.519524,-3.341208,0,0,28
+7414,Digital Realty Madrid MAD3,Madrid,40.433899,-3.62408,49,1,28
+7666,IUKANET Datacenter,Alfafar,39.416592,-0.396344,0,0,46
+7686,IXPlay Neutral Acces Point,Benahavis,37.97101,-1.15645,0,0,29
+8285,Cogent Madrid,Madrid,40.565558,-3.605486,11,1,28
+8326,Templus DC Valencia VAL01,Paterna,39.554075,-0.467377,4,0,46
+9088,Telxius Derio DC,Derio,43.296942,-2.870282,8,0,48
+9670,Barcelona Cable Landing Station,Sant Adrià de Besòs,41.427287,2.230662,9,7,8
+10645,DATA4 Madrid-Alcobendas - MAD1,Alcobendas,40.535051,-3.647835,12,4,28
+11297,NTT Madrid 1 Data Center (MAD1),Las Rozas de Madrid,40.499827,-3.890363,2,0,28
+11568,Civicos Networking DCARRECIFE,Arrecife,28.963987,-13.550746,1,0,38
+11733,EdgeConneX Barcelona (EDCBCN01),Sant Boi de Llobregat,41.324942,2.032896,1,1,8
+11955,EXA Edge DC Basauri,Basauri,43.229184,-2.881757,0,0,48
+11956,EXA Edge DC Hereña,Hereña,,,0,0,1
+11968,EXA Edge DC Valencia,Valencia,39.473433,-0.536672,0,0,46
+13204,CyrusOne Madrid 1,Madrid,40.53576,-3.659225,0,0,22
+13560,Iron Mountain Data Center - Madrid (MAD-1),San Fernando de Henares,40.457935,-3.498711,1,0,28
+13666,ODC Malaga,Málaga,36.694725,-4.496181,1,0,29
+13938,IaaS Datacenter Madrid,Madrid,40.439748,-3.624212,20,1,28
+13959,Civicos Networking - IAAS (MADRID),Madrid,40.439748,-3.624212,0,0,28
+14020,Templus DC Madrid MAD03,Madrid,40.438822,-3.623048,8,1,28
+14096,OASIX ALICANTE AIRENETWORKS,Elche,38.291392,-0.611276,0,0,3
+14233,Adam - PTV,Cerdanyola del Vallès,41.484761,2.127266,6,0,8
+14234,Adam - MAD,Alcalá de Henares,40.514618,-3.338656,4,0,28
+14235,Adam - BCN,Barcelona,41.408865,2.170067,1,0,8
+14310,CPD Titan,Murcia,38.029681,-1.163561,8,0,30
+14854,Digital Realty Madrid MAD4,Madrid,40.438933,-3.629449,25,0,28
+15254,MERLIN Edged MAD01 - Madrid-Getafe,Getafe,40.310814,-3.692923,1,0,28
+15255,MERLIN Edged BAR01 - Barcelona-PLZ,Barcelona,41.341884,2.129492,2,0,8
+15261,MERLIN Edged BIL03 - Bilbao-Arasur,Rivabellosa,42.698312,-2.910495,1,0,1
+15307,EXA Edge DC Barcelona,Cerdanyola del Vallès,41.500726,2.13558,0,0,8
+15419,Equinix BA2 - Barcelona,Barcelona,41.351324,2.09898,0,0,8
+15524,Equinix MD6,Madrid,40.533739,-3.661545,5,0,28
+15526,Magdalena Datacenter,Madrid,40.467654,-3.658841,0,4,28
+15527,Cantabria Datacenter,Madrid,40.464784,-3.659262,0,4,28
+15721,DIVERSITY CLOUD MAD1,Arganda del Rey,,,1,0,28
+15771,Pozuelo de Alarcon,Pozuelo de Alarcón,40.396008,-3.79599,0,0,28
+17642,Digital Realty BCN1 - Barcelona,Sant Adrià de Besòs,41.429798,2.23282,1,0,8

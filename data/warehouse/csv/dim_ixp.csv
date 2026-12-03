@@ -1,0 +1,19 @@
+ixp_id,nombre,ciudad,net_count,fac_count
+62,CATNIX,Barcelona,53,4
+63,ESpanix Madrid Lower LAN,Madrid,162,8
+1146,ESpanix Madrid Upper LAN,Madrid,57,8
+1160,NIXVAL-IX,Valencia,11,1
+1277,DE-CIX Madrid,Madrid,189,4
+2130,Equinix Madrid,Madrid,12,1
+2633,Equinix Barcelona,Barcelona,11,1
+3149,IXPlay Global Peers,Madrid,63,7
+3446,DE-CIX Barcelona,Barcelona,41,4
+3832,ixFabric - Barcelona,Barcelona,51,1
+4002,Mario IX,Elche,0,0
+4064,ELX-IX,Elche,0,0
+4322,Barcelona-IX,Barcelona,26,1
+4511,AxiusIX EIR,Eirenia,1,0
+4583,ESpanix Barcelona Lower LAN,Barcelona,2,8
+4584,ESpanix Barcelona Upper LAN,Barcelona,2,8
+4993,1-ES FREE,Madrid,19,1
+5063,MegaIX Madrid,Madrid,3,0

@@ -1,0 +1,53 @@
+provincia_key,cod_provincia,provincia,cod_ccaa,ccaa,n_municipios
+1,01,Álava,16,País Vasco,51
+2,02,Albacete,08,Castilla-La Mancha,87
+3,03,Alicante,10,Comunitat Valenciana,141
+4,04,Almería,01,Andalucía,103
+5,05,Ávila,07,Castilla y León,248
+6,06,Badajoz,11,Extremadura,165
+7,07,Baleares,04,Illes Balears,67
+8,08,Barcelona,09,Cataluña,311
+9,09,Burgos,07,Castilla y León,371
+10,10,Cáceres,11,Extremadura,223
+11,11,Cádiz,01,Andalucía,45
+12,12,Castellón,10,Comunitat Valenciana,135
+13,13,Ciudad Real,08,Castilla-La Mancha,102
+14,14,Córdoba,01,Andalucía,77
+15,15,A Coruña,12,Galicia,93
+16,16,Cuenca,08,Castilla-La Mancha,238
+17,17,Girona,09,Cataluña,221
+18,18,Granada,01,Andalucía,174
+19,19,Guadalajara,08,Castilla-La Mancha,288
+20,20,Gipuzkoa,16,País Vasco,88
+21,21,Huelva,01,Andalucía,80
+22,22,Huesca,02,Aragón,202
+23,23,Jaén,01,Andalucía,97
+24,24,León,07,Castilla y León,211
+25,25,Lleida,09,Cataluña,231
+26,26,La Rioja,17,La Rioja,174
+27,27,Lugo,12,Galicia,67
+28,28,Madrid,13,Madrid,179
+29,29,Málaga,01,Andalucía,103
+30,30,Murcia,14,Murcia,45
+31,31,Navarra,15,Navarra,272
+32,32,Ourense,12,Galicia,92
+33,33,Asturias,03,Asturias,78
+34,34,Palencia,07,Castilla y León,191
+35,35,Las Palmas,05,Canarias,34
+36,36,Pontevedra,12,Galicia,61
+37,37,Salamanca,07,Castilla y León,362
+38,38,Santa Cruz de Tenerife,05,Canarias,54
+39,39,Cantabria,06,Cantabria,102
+40,40,Segovia,07,Castilla y León,209
+41,41,Sevilla,01,Andalucía,106
+42,42,Soria,07,Castilla y León,183
+43,43,Tarragona,09,Cataluña,184
+44,44,Teruel,02,Aragón,236
+45,45,Toledo,08,Castilla-La Mancha,204
+46,46,Valencia,10,Comunitat Valenciana,266
+47,47,Valladolid,07,Castilla y León,225
+48,48,Bizkaia,16,País Vasco,113
+49,49,Zamora,07,Castilla y León,248
+50,50,Zaragoza,02,Aragón,293
+51,51,Ceuta,18,Ceuta,1
+52,52,Melilla,19,Melilla,1

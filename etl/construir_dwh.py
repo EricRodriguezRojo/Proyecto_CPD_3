@@ -1,0 +1,280 @@
+"""
+Construcción del Data Warehouse (esquema en estrella) a partir de las capas clean + tabla maestra.
+
+Entrada  : data/clean/parquet/<tema>/*.parquet y data/clean/parquet/territorio/*.parquet
+Salida   : data/warehouse/cpd_dwh.duckdb            (base de datos DuckDB, consultable con SQL)
+           data/warehouse/{csv,parquet}/<tabla>.*   (las mismas tablas para pandas / Streamlit)
+
+Modelo (resumen):
+  Dimensiones : dim_tiempo, dim_provincia, dim_municipio, dim_cpd_existente, dim_ixp
+  Hechos      : fact_energia_horaria, fact_clima_provincia_mes, fact_suelo_provincia_anio,
+                fact_telecom_provincia_anio, fact_agua_provincia, fact_demografia_municipio_anio
+  Vista final : analytic_municipio_features  (1 fila por municipio, lista para EDA/ML/simulador)
+
+Convención de claves de tiempo: tiempo_key = AAAAMMDD de la fecha; los hechos anuales usan el 1 de enero
+(AAAA0101) y los mensuales el día 1 del mes (AAAAMM01).
+Los municipios con nombre homónimo en el INE no se pueden asignar sin ambigüedad y no entran en los hechos.
+
+Ejecutar desde la raíz:   python etl/construir_dwh.py
+Requiere: pandas, pyarrow, duckdb  (y haber ejecutado antes limpieza_datasets.py y territorio.py)
+"""
+import sys
+from pathlib import Path
+
+import duckdb
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from limpieza_datasets import ESTACIONES, DIAS  # noqa: E402
+from territorio import cod_provincia            # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+P = ROOT / "data" / "clean" / "parquet"
+WH = ROOT / "data" / "warehouse"
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+         "octubre", "noviembre", "diciembre"]
+
+
+def leer(ruta: str) -> pd.DataFrame:
+    return pd.read_parquet(P / ruta)
+
+
+def con_provincia(df: pd.DataFrame, col: str) -> pd.DataFrame:
+    """Añade provincia_key (código INE de provincia como entero) y avisa de nombres sin reconocer."""
+    cod = cod_provincia(df[col])
+    sin = df.loc[cod.isna(), col].unique().tolist()
+    if sin:
+        print(f"   (aviso) '{col}' sin provincia reconocida, se descartan: {sin}")
+    df = df.assign(provincia_key=cod).dropna(subset=["provincia_key"])
+    df["provincia_key"] = df["provincia_key"].astype(int)
+    return df
+
+
+# ----------------------------------------------------------------------------- dimensiones
+def dim_tiempo() -> pd.DataFrame:
+    """Una fila por día 2020-2026 con año, trimestre, mes, día de la semana, fin de semana y estación."""
+    f = pd.DataFrame({"fecha": pd.date_range("2020-01-01", "2026-12-31", freq="D")})
+    f["tiempo_key"] = f["fecha"].dt.strftime("%Y%m%d").astype(int)
+    f["anio"], f["trimestre"], f["mes"], f["dia"] = f.fecha.dt.year, f.fecha.dt.quarter, f.fecha.dt.month, f.fecha.dt.day
+    f["nombre_mes"] = f["mes"].map(lambda m: MESES[m - 1])
+    f["dia_semana"] = f.fecha.dt.dayofweek.map(dict(enumerate(DIAS)))
+    f["fin_de_semana"] = f.fecha.dt.dayofweek >= 5
+    f["estacion"] = f["mes"].map(ESTACIONES)
+    return f[["tiempo_key", "fecha", "anio", "trimestre", "mes", "nombre_mes", "dia", "dia_semana",
+              "fin_de_semana", "estacion"]]
+
+
+def dim_provincia() -> pd.DataFrame:
+    p = leer("territorio/provincias_maestra.parquet")
+    p.insert(0, "provincia_key", p["cod_provincia"].astype(int))
+    return p
+
+
+def dim_municipio() -> pd.DataFrame:
+    m = leer("territorio/municipios_maestra.parquet")
+    m.insert(0, "municipio_key", np.arange(1, len(m) + 1))
+    m["provincia_key"] = m["cod_provincia"].astype(int)
+    return m[["municipio_key", "cod_ine", "municipio", "provincia_key", "homonimo", "en_demografia_ine"]]
+
+
+# ----------------------------------------------------------------------------- hechos
+def fact_energia_horaria() -> pd.DataFrame:
+    """Une demanda, eólica, solar y precio por instante UTC (52.608 horas)."""
+    base = None
+    for tema, col in [("demanda_electrica", "demanda_electrica_mw"), ("generacion_eolica", "generacion_eolica_mw"),
+                      ("generacion_solar", "generacion_solar_mw"), ("precio_energia", "precio_energia_eur_mwh")]:
+        d = leer(f"energia/{tema}/{tema}.parquet")
+        d = d[["fecha_utc", "fecha_local", col, "outlier"]].rename(columns={"outlier": f"outlier_{tema}"})
+        base = d if base is None else base.merge(d.drop(columns="fecha_local"), on="fecha_utc", how="outer")
+    base["tiempo_key"] = base["fecha_local"].dt.strftime("%Y%m%d").astype(int)
+    base["hora"] = base["fecha_local"].dt.hour
+    base["fecha_utc"] = base["fecha_utc"].dt.tz_convert("UTC").dt.tz_localize(None)
+    return base.drop(columns="fecha_local")
+
+
+def fact_demanda_provincia_dia() -> pd.DataFrame:
+    """Demanda diaria por provincia = demanda peninsular x coeficiente de consumo provincial (nota del equipo)."""
+    d = leer("energia/demanda_electrica/demanda_provincial_diaria.parquet")
+    d = con_provincia(d, "provincia")
+    d["tiempo_key"] = d["fecha"].dt.strftime("%Y%m%d").astype(int)
+    return d[["provincia_key", "tiempo_key", "coeficiente", "demanda_provincia_mwh"]]
+
+
+def fact_clima_provincia_mes() -> pd.DataFrame:
+    c = con_provincia(leer("clima/clima_provincia_mensual.parquet"), "provincia")
+    # varios nombres para la misma provincia (BALEARES / ILLES BALEARS, STA. CRUZ...) -> se fusionan
+    w = c["n_estaciones"]
+    for col in ["temp_media", "temp_max", "temp_min", "hum_media", "viento_medio"]:
+        c[col] = c[col] * w
+    g = c.groupby(["provincia_key", "anio", "mes"], as_index=False).agg(
+        temp_media=("temp_media", "sum"), temp_max=("temp_max", "sum"), temp_min=("temp_min", "sum"),
+        hum_media=("hum_media", "sum"), viento_medio=("viento_medio", "sum"),
+        temp_max_abs=("temp_max_abs", "max"), precip_suma_estaciones_mm=("precip_suma_estaciones_mm", "sum"),
+        dias_calor_extremo_estaciones=("dias_calor_extremo_estaciones", "sum"), n_estaciones=("n_estaciones", "sum"))
+    for col in ["temp_media", "temp_max", "temp_min", "hum_media", "viento_medio"]:
+        g[col] = (g[col] / g["n_estaciones"]).round(2)
+    g["tiempo_key"] = g["anio"] * 10000 + g["mes"] * 100 + 1
+    return g.drop(columns=["anio", "mes"])
+
+
+def fact_suelo_provincia_anio() -> pd.DataFrame:
+    s = leer("suelo/precio_suelo_anual_2021_2025.parquet")
+    u = leer("suelo/precio_suelo_trimestral.parquet")[["territorio", "uniprovincial"]].drop_duplicates()
+    s = s.merge(u, on="territorio")
+    s = s[(s["nivel"] == "provincia") | s["uniprovincial"]]     # CCAA multiprovincia y total nacional fuera
+    s = con_provincia(s, "territorio")
+    s["tiempo_key"] = s["anio"] * 10000 + 101
+    return s[["provincia_key", "tiempo_key", "precio_eur_m2", "trimestres_validos"]]
+
+
+def fact_telecom_provincia_anio() -> pd.DataFrame:
+    f = con_provincia(leer("telecomunicaciones/fibra_ftth_provincial.parquet"), "provincia")
+    e = con_provincia(leer("telecomunicaciones/estaciones_base_provincial.parquet"), "provincia")
+    e = e.pivot_table(index=["provincia_key", "anio"], columns="tipo_estacion_base", values="estaciones_base",
+                      aggfunc="sum").reset_index()
+    e.columns = ["provincia_key", "anio"] + ["estaciones_" + str(c).lower().replace(" ", "_") for c in e.columns[2:]]
+    a = con_provincia(leer("telecomunicaciones/accesos_instalados_provincial.parquet"), "provincia")
+    a["tecnologia_acceso"] = a["tecnologia_acceso"].fillna("otros").str.replace("Accesos instalados ", "", regex=False)
+    a = a.pivot_table(index=["provincia_key", "anio"], columns="tecnologia_acceso", values="lineas_accesos",
+                      aggfunc="sum").reset_index()
+    a.columns = ["provincia_key", "anio"] + ["accesos_" + str(c).lower().replace(" ", "_").replace(".", "") for c in a.columns[2:]]
+    t = f.merge(e, on=["provincia_key", "anio"], how="outer").merge(a, on=["provincia_key", "anio"], how="outer")
+    t["tiempo_key"] = t["anio"] * 10000 + 101
+    return t.drop(columns=["anio", "provincia"])
+
+
+def fact_agua_provincia() -> pd.DataFrame:
+    """Embalses MITECO (foto de la última semana) agregados por provincia, ponderando por capacidad."""
+    e = con_provincia(leer("agua/embalses_semana.parquet"), "provincia")
+    g = e.groupby("provincia_key").apply(lambda d: pd.Series({
+        "tiempo_key": int(d["fecha"].max().strftime("%Y%m%d")), "n_embalses": len(d),
+        "capacidad_hm3": d["capacidad_hm3"].sum(), "volumen_hm3": d["volumen_hm3"].sum(),
+        "media10_pct": np.average(d["media_10_anios_porcentaje"], weights=d["capacidad_hm3"])}), include_groups=False)
+    g["pct_llenado"] = (g["volumen_hm3"] / g["capacidad_hm3"] * 100).round(2)
+    g["anomalia_pct"] = (g["pct_llenado"] - g["media10_pct"]).round(2)
+    return g.reset_index()
+
+
+def fact_demografia_municipio_anio(enlace: pd.DataFrame) -> pd.DataFrame:
+    """Población (total, hombres, mujeres) por municipio y año + % con estudios superiores (2024)."""
+    enlace = enlace.dropna(subset=["cod_ine"])[["nombre_ine", "cod_ine"]]
+    p = leer("demografia/poblacion_municipio.parquet")
+    p = p[p["n_homonimo"] == 0].merge(enlace, left_on="municipio", right_on="nombre_ine")
+    w = p.pivot_table(index=["cod_ine", "anio"], columns="sexo", values="poblacion", aggfunc="first").reset_index()
+    w = w.rename(columns={"Total": "poblacion_total", "Hombres": "poblacion_hombres", "Mujeres": "poblacion_mujeres"})
+    w["pct_mujeres"] = (w["poblacion_mujeres"] / w["poblacion_total"] * 100).round(2)
+    # nivel educativo: % de población 15+ con formación superior (FP superior, grado, máster, doctorado)
+    n = leer("demografia/nivel_educativo.parquet")
+    n = n[(n["n_homonimo"] == 0) & (n["sexo"] == "Total") & (n["nacionalidad"] == "Total")]
+    n = n.merge(enlace, left_on="municipio", right_on="nombre_ine")
+    sup = n["nivel_estudios"].str.contains("Grados universitarios|Másteres|Doctorado|grado superior", regex=True)
+    tot = n[n["nivel_estudios"] == "Total"].groupby(["cod_ine", "anio"])["poblacion"].first()
+    superior = n[sup].groupby(["cod_ine", "anio"])["poblacion"].sum()
+    edu = (superior / tot * 100).round(2).rename("pct_estudios_superiores").reset_index()
+    w = w.merge(edu, on=["cod_ine", "anio"], how="left")
+    w["tiempo_key"] = w["anio"] * 10000 + 101
+    return w.drop(columns="anio")
+
+
+# ----------------------------------------------------------------------------- DuckDB
+DDL = """
+CREATE TABLE dim_tiempo(tiempo_key INTEGER PRIMARY KEY, fecha DATE, anio INT, trimestre INT, mes INT,
+    nombre_mes VARCHAR, dia INT, dia_semana VARCHAR, fin_de_semana BOOLEAN, estacion VARCHAR);
+CREATE TABLE dim_provincia(provincia_key INTEGER PRIMARY KEY, cod_provincia VARCHAR, provincia VARCHAR,
+    cod_ccaa VARCHAR, ccaa VARCHAR, n_municipios INT);
+CREATE TABLE dim_municipio(municipio_key INTEGER PRIMARY KEY, cod_ine VARCHAR UNIQUE, municipio VARCHAR,
+    provincia_key INTEGER REFERENCES dim_provincia(provincia_key), homonimo BOOLEAN, en_demografia_ine BOOLEAN);
+"""
+
+# Tabla analítica: 1 fila por municipio con sus variables propias + las de su provincia (último dato disponible)
+VISTA = """
+CREATE TABLE analytic_municipio_features AS
+WITH clima AS (   -- medias 2024-2025 por provincia
+    SELECT provincia_key, AVG(temp_media) temp_media_c, AVG(temp_max) temp_max_c, AVG(hum_media) hum_media_pct,
+           AVG(viento_medio) viento_medio_ms, SUM(dias_calor_extremo_estaciones)/NULLIF(SUM(n_estaciones),0)*12
+               AS dias_calor_extremo_por_estacion_anio
+    FROM fact_clima_provincia_mes WHERE tiempo_key >= 20240101 GROUP BY 1),
+suelo AS (SELECT provincia_key, precio_eur_m2 FROM fact_suelo_provincia_anio WHERE tiempo_key = 20250101),
+tel AS (SELECT * FROM fact_telecom_provincia_anio WHERE tiempo_key = 20250101),
+dem_prov AS (SELECT provincia_key, SUM(demanda_provincia_mwh) AS demanda_provincia_2025_mwh
+             FROM fact_demanda_provincia_dia WHERE tiempo_key BETWEEN 20250101 AND 20251231 GROUP BY 1),
+cpd AS (SELECT provincia_key, COUNT(*) n_cpds_existentes FROM dim_cpd_existente GROUP BY 1),
+dem AS (SELECT * FROM fact_demografia_municipio_anio WHERE tiempo_key = 20250101),
+edu AS (SELECT cod_ine, pct_estudios_superiores FROM fact_demografia_municipio_anio
+        WHERE tiempo_key = 20240101)
+SELECT m.municipio_key, m.cod_ine, m.municipio, p.provincia, p.ccaa,
+       dem.poblacion_total, dem.pct_mujeres, edu.pct_estudios_superiores,
+       c.temp_media_c, c.temp_max_c, c.hum_media_pct, c.viento_medio_ms, c.dias_calor_extremo_por_estacion_anio,
+       s.precio_eur_m2 AS precio_suelo_eur_m2, t.lineas_ftth, t.penetracion_ftth_pct,
+       a.pct_llenado AS embalses_pct_llenado, a.anomalia_pct AS embalses_anomalia_pct,
+       t.estaciones_5g, dp.demanda_provincia_2025_mwh,
+       COALESCE(k.n_cpds_existentes, 0) AS n_cpds_existentes_provincia
+FROM dim_municipio m
+JOIN dim_provincia p USING (provincia_key)
+LEFT JOIN dem ON dem.cod_ine = m.cod_ine
+LEFT JOIN edu ON edu.cod_ine = m.cod_ine
+LEFT JOIN clima c USING (provincia_key)
+LEFT JOIN suelo s USING (provincia_key)
+LEFT JOIN tel t USING (provincia_key)
+LEFT JOIN fact_agua_provincia a USING (provincia_key)
+LEFT JOIN cpd k USING (provincia_key)
+LEFT JOIN dem_prov dp USING (provincia_key);
+"""
+
+
+def main() -> None:
+    WH.mkdir(parents=True, exist_ok=True)
+    for sub in ("csv", "parquet"):
+        (WH / sub).mkdir(exist_ok=True)
+    db = WH / "cpd_dwh.duckdb"
+    db.unlink(missing_ok=True)
+    con = duckdb.connect(str(db))
+    con.execute(DDL)
+
+    enlace = leer("territorio/demografia_enlace_municipio.parquet")
+    cpd = leer("telecomunicaciones/cpds_existentes.parquet")
+    cpd["provincia_key"] = pd.to_numeric(cpd["provincia_cod"]).astype("Int64")   # 2 CPDs sin código postal válido
+    cpd = cpd[["id", "name", "city", "latitude", "longitude", "net_count", "ix_count", "provincia_key"]]
+    cpd.columns = ["cpd_id", "nombre", "ciudad", "latitud", "longitud", "redes_conectadas", "ixp_conectados", "provincia_key"]
+    ixp = leer("telecomunicaciones/nodos_ixp.parquet").rename(columns={"id": "ixp_id", "name": "nombre", "city": "ciudad"})
+
+    tablas = {"dim_tiempo": dim_tiempo(), "dim_provincia": dim_provincia(), "dim_municipio": dim_municipio(),
+              "dim_cpd_existente": cpd, "dim_ixp": ixp}
+    hechos = {"fact_energia_horaria": fact_energia_horaria,
+              "fact_demanda_provincia_dia": fact_demanda_provincia_dia, "fact_clima_provincia_mes": fact_clima_provincia_mes,
+              "fact_suelo_provincia_anio": fact_suelo_provincia_anio,
+              "fact_telecom_provincia_anio": fact_telecom_provincia_anio, "fact_agua_provincia": fact_agua_provincia,
+              "fact_demografia_municipio_anio": lambda: fact_demografia_municipio_anio(enlace)}
+    for nombre, df in tablas.items():
+        cargar(con, nombre, df)
+    for nombre, fn in hechos.items():
+        print("==", nombre)
+        cargar(con, nombre, fn())
+    con.execute(VISTA)
+    df = con.execute("SELECT * FROM analytic_municipio_features").df()
+    exportar(df, "analytic_municipio_features")
+    print(f"analytic_municipio_features: {len(df):,} filas, {df.shape[1]} columnas")
+    con.close()
+
+
+def cargar(con, nombre: str, df: pd.DataFrame) -> None:
+    """Crea (o rellena si existe por DDL) la tabla en DuckDB y exporta CSV + Parquet."""
+    existe = con.execute("SELECT COUNT(*) FROM information_schema.tables WHERE table_name = ?", [nombre]).fetchall()[0][0]
+    con.register("tmp_df", df)
+    if existe:
+        con.execute(f"INSERT INTO {nombre} SELECT * FROM tmp_df")
+    else:
+        con.execute(f"CREATE TABLE {nombre} AS SELECT * FROM tmp_df")
+    con.unregister("tmp_df")
+    exportar(df, nombre)
+    print(f"   {nombre}: {len(df):,} filas")
+
+
+def exportar(df: pd.DataFrame, nombre: str) -> None:
+    df.to_csv(WH / "csv" / f"{nombre}.csv", index=False, encoding="utf-8")
+    df.to_parquet(WH / "parquet" / f"{nombre}.parquet", index=False, compression="snappy")
+
+
+if __name__ == "__main__":
+    main()
