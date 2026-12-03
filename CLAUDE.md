@@ -84,7 +84,9 @@ organizado con buenas prácticas y un vídeo con variedad de casos de uso.
 - Fase 3 hecha. Limitaciones: 17 nombres homónimos sin asignar, estudios solo en ~4.100 municipios, clima/suelo/
   telecom/agua a nivel provincia, sin coordenadas de municipio, `Tasa_Desempleo_ine` no es desempleo.
 - App Streamlit: `streamlit run app/streamlit_app.py` (o lanzar_app.bat). Repo y issues en GitHub (EricRodriguezRojo/Proyecto_CPD_3, issues 1-14).
-- Siguiente: Fase 4 (EDA y correlaciones), issue 9.
+- Fase 4 hecha: `etl/analisis_eda.py` -> `data/analysis/` (+ sección Análisis en Streamlit, `docs/doc_fase4.py`). Hallazgo: los coeficientes provinciales de consumo ≈ cuota de población (r=0,9999).
+- Idea del equipo: la IA final es un **chatbot** que pregunta los mínimos necesarios (potencia, refrigeración, PUE, inversión...) antes de recomendar ubicación (Fases 5-6).
+- Siguiente: Fase 5 (modelos ML y series temporales), issue 10.
 - Capas `data/clean/` y `data/clean/{csv,parquet}`: capas del Data Lake.
 - `chatbot_template/`: plantilla heredada de otro proyecto (chatbot con Telegram y WhatsApp, `uv`).
   Contiene el dashboard Streamlit de Red Eléctrica:

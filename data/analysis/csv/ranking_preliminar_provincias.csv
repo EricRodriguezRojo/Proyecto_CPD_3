@@ -1,0 +1,53 @@
+posicion,provincia,ccaa,f_clima,f_suelo,f_conectividad,f_agua,factores_disponibles,indice_exploratorio
+1,Valladolid,Castilla y León,0.788,0.844,0.646,1.0,4,0.82
+2,Segovia,Castilla y León,0.926,0.908,0.912,0.384,4,0.783
+3,Ávila,Castilla y León,0.765,0.995,0.863,0.403,4,0.757
+4,Asturias,Asturias,0.789,0.771,1.0,0.431,4,0.748
+5,Guadalajara,Castilla-La Mancha,0.814,0.904,0.72,0.52,4,0.739
+6,Soria,Castilla y León,0.963,0.868,0.565,0.534,4,0.733
+7,Burgos,Castilla y León,0.914,0.95,0.584,0.473,4,0.73
+8,León,Castilla y León,1.0,1.0,0.615,0.3,4,0.729
+9,Álava,País Vasco,0.834,0.613,0.897,0.507,4,0.713
+10,Salamanca,Castilla y León,0.83,0.971,0.579,0.45,4,0.707
+11,Cantabria,Cantabria,0.844,0.872,0.658,0.443,4,0.704
+12,Palencia,Castilla y León,0.996,0.977,0.537,0.305,4,0.704
+13,Tarragona,Cataluña,0.386,0.791,0.672,0.928,4,0.694
+14,Gipuzkoa,País Vasco,0.61,0.636,0.936,0.575,4,0.69
+15,A Coruña,Galicia,0.652,0.879,0.782,0.413,4,0.681
+16,Ourense,Galicia,0.743,0.994,0.524,0.459,4,0.68
+17,Pontevedra,Galicia,0.608,0.728,0.604,0.745,4,0.671
+18,Barcelona,Cataluña,0.523,0.539,0.838,0.767,4,0.667
+19,Lleida,Cataluña,0.918,0.762,0.414,0.54,4,0.659
+20,Cuenca,Castilla-La Mancha,0.65,0.872,0.56,0.514,4,0.649
+21,Zaragoza,Aragón,0.554,0.796,0.81,0.408,4,0.642
+22,Girona,Cataluña,0.562,0.641,0.604,0.745,4,0.638
+23,Huesca,Aragón,0.892,0.854,0.39,0.398,4,0.634
+24,Lugo,Galicia,0.771,0.983,0.335,0.43,4,0.63
+25,Bizkaia,País Vasco,0.622,0.3,0.964,,3,0.629
+26,Granada,Andalucía,0.644,0.771,0.531,0.538,4,0.621
+27,Zamora,Castilla y León,0.811,0.946,0.387,0.323,4,0.617
+28,Teruel,Aragón,0.748,0.888,0.393,0.427,4,0.614
+29,Toledo,Castilla-La Mancha,0.456,0.823,0.705,0.441,4,0.606
+30,La Rioja,La Rioja,0.817,0.754,0.543,0.293,4,0.602
+31,Badajoz,Extremadura,0.339,0.804,0.516,0.716,4,0.594
+32,Castellón,Comunitat Valenciana,0.587,0.755,0.671,0.311,4,0.581
+33,Madrid,Madrid,0.673,0.148,0.853,0.573,4,0.562
+34,Cáceres,Extremadura,0.407,0.836,0.405,0.554,4,0.551
+35,Ciudad Real,Castilla-La Mancha,0.414,0.791,0.283,0.692,4,0.545
+36,Navarra,Navarra,0.749,0.785,0.418,0.184,4,0.534
+37,Córdoba,Andalucía,0.257,0.699,0.402,0.712,4,0.517
+38,Huelva,Andalucía,0.224,0.862,0.27,0.71,4,0.516
+39,Sevilla,Andalucía,0.159,0.668,0.558,0.643,4,0.507
+40,Santa Cruz de Tenerife,Canarias,0.174,0.504,0.815,,3,0.498
+41,Jaén,Andalucía,0.258,0.768,0.344,0.62,4,0.498
+42,Málaga,Andalucía,0.103,0.217,0.912,0.731,4,0.491
+43,Albacete,Castilla-La Mancha,0.506,0.809,0.0,0.521,4,0.459
+44,Alicante,Comunitat Valenciana,0.142,0.449,0.885,0.26,4,0.434
+45,Valencia,Comunitat Valenciana,0.263,0.544,0.501,0.341,4,0.412
+46,Cádiz,Andalucía,0.178,0.578,0.177,0.705,4,0.41
+47,Las Palmas,Canarias,0.0,0.348,0.849,,3,0.399
+48,Murcia,Murcia,0.156,0.675,0.14,0.376,4,0.337
+49,Almería,Andalucía,0.236,0.585,0.421,0.0,4,0.31
+50,Baleares,Illes Balears,0.239,0.0,0.558,,3,0.266
+51,Ceuta,Ceuta,0.08,,0.318,,2,0.199
+52,Melilla,Melilla,0.0,,0.186,,2,0.093

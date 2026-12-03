@@ -55,7 +55,7 @@ def metricas(items: list[tuple]) -> None:
 # ----------------------------------------------------------------------------- secciones
 def inicio() -> None:
     st.title("🗄️ Plataforma de viabilidad para instalar un CPD")
-    st.write("Explorador de los datos recopilados, limpiados y organizados en las **Fases 1-3**. "
+    st.write("Explorador de los datos recopilados, limpiados y organizados en las **Fases 1-4**. "
              "Usa el menú de la izquierda para ver cada sección. En cada pantalla encontrarás una caja azul "
              "que explica qué estás viendo, y puedes descargar cualquier tabla en CSV.")
     inf = pd.read_csv(ROOT / "data" / "clean" / "informe_calidad.csv")
@@ -67,7 +67,7 @@ def inicio() -> None:
         "Qué es": ["Búsqueda de datasets", "Descarga, limpieza y transformación (CSV + Parquet)",
                    "Tabla maestra de municipios y Data Warehouse", "Análisis exploratorio y correlaciones",
                    "Modelos de Machine Learning y series temporales", "Simulador de escenarios y dashboards"],
-        "Estado": ["✅ Hecha", "✅ Hecha", "✅ Hecha", "⏳ Pendiente", "⏳ Pendiente", "⏳ Pendiente"]}))
+        "Estado": ["✅ Hecha", "✅ Hecha", "✅ Hecha", "✅ Hecha", "⏳ Pendiente", "⏳ Pendiente"]}))
     st.subheader("Qué datos hay")
     st.table(pd.DataFrame({
         "Sección": ["⚡ Energía", "🌡️ Clima", "💧 Agua", "👥 Demografía", "🏗️ Suelo", "📡 Telecomunicaciones"],
@@ -338,6 +338,97 @@ def municipios() -> None:
             st.dataframe(r.to_frame("valor").astype(str), width="stretch")
 
 
+def analisis() -> None:
+    st.header("🔬 Análisis exploratorio (Fase 4)")
+    explica("El **EDA** (análisis exploratorio) consiste en mirar los datos con calma antes de modelar: ver cómo se reparten, "
+            "qué variables se parecen entre sí y si hay sorpresas. **Ojo:** que dos variables se muevan juntas (correlación) "
+            "no significa que una cause la otra. Las correlaciones se calculan por **provincia (52)**, no por municipio, "
+            "porque clima, suelo, fibra y agua solo existen a ese nivel y contarlos 8.000 veces falsearía los resultados.")
+    prov = leer("warehouse/parquet/analytic_provincia_features.parquet")
+    etiquetas = {"Población": "poblacion_2025", "Temperatura media (°C)": "temp_media_c", "Temperatura máx. (°C)": "temp_max_c",
+                 "Humedad media (%)": "hum_media_pct", "Viento medio (m/s)": "viento_medio_ms",
+                 "Días calor extremo": "dias_calor_extremo_por_estacion_anio", "Suelo (€/m²)": "precio_suelo_eur_m2",
+                 "Líneas FTTH": "lineas_ftth", "FTTH por 1.000 hab.": "ftth_por_1000_hab", "Estaciones 5G": "estaciones_5g",
+                 "Embalses % llenado": "embalses_pct_llenado", "CPDs existentes": "n_cpds_existentes"}
+    etiquetas = {k: v for k, v in etiquetas.items() if v in prov.columns}
+    t1, t2, t3, t4, t5, t6 = st.tabs(["Hallazgos clave", "Distribuciones", "Correlaciones", "Energía y clima",
+                                       "CPDs existentes", "Ranking exploratorio"])
+    with t1:
+        explica("Resumen en frases de lo que dicen los datos, generado con los números reales cada vez que se ejecuta el análisis.")
+        h = pd.read_csv(ROOT / "data" / "analysis" / "hallazgos_clave.csv")
+        for tema, g in h.groupby("tema", sort=False):
+            st.subheader(str(tema))
+            for t in g["hallazgo"]:
+                st.markdown("- " + str(t))
+    with t2:
+        explica("Cómo se reparte cada variable: dónde se concentran los valores y si hay casos extremos. Una variable muy "
+                "sesgada (como la población, con unos pocos municipios enormes) necesita tratamiento especial en los modelos.")
+        nivel = st.radio("Nivel", ["provincia", "municipio"], horizontal=True)
+        df = prov if nivel == "provincia" else leer("warehouse/parquet/analytic_municipio_features.parquet")
+        cols = [c for c in df.columns if df[c].dtype.kind in "fi" and not c.endswith("_key")]
+        v = st.selectbox("Variable", cols)
+        logx = st.checkbox("Escala logarítmica (útil para variables muy sesgadas)")
+        st.plotly_chart(px.histogram(df, x=v, nbins=40, log_x=logx, marginal="box"), width="stretch")
+        d = leer("analysis/parquet/estadisticos_descriptivos.parquet")
+        if "nivel" in d.columns:
+            d = d[d["nivel"] == nivel]
+        st.dataframe(d[d["variable"] == v], hide_index=True, width="stretch")
+        st.caption("Una asimetría mayor que 1 indica una cola larga a la derecha (pocos valores muy grandes).")
+    with t3:
+        explica("Cada celda dice cuánto se parecen dos variables en las 52 provincias (correlación de Spearman): "
+                "1 = suben juntas, -1 = una sube y la otra baja, 0 = sin relación.")
+        c = leer("analysis/parquet/correlaciones_provincia.parquet")
+        if "variable" in c.columns:
+            c = c.set_index("variable")
+        st.plotly_chart(px.imshow(c, color_continuous_scale="RdBu_r", zmin=-1, zmax=1, text_auto=".2f", aspect="auto",
+                                  height=700), width="stretch")
+        st.subheader("Pares ordenados por fuerza de la relación")
+        st.caption("Con muchos pares, algunos saldrán 'significativos' por azar; interprétalos con cautela.")
+        tabla_descarga(leer("analysis/parquet/correlaciones_pares.parquet"), "correlaciones_pares", 300)
+        st.subheader("Compara dos variables")
+        a = st.selectbox("Eje X", list(etiquetas), index=1 if len(etiquetas) > 1 else 0)
+        b = st.selectbox("Eje Y", list(etiquetas), index=6 if len(etiquetas) > 6 else 0)
+        st.plotly_chart(px.scatter(prov, x=etiquetas[a], y=etiquetas[b], hover_name="provincia",
+                                   labels={etiquetas[a]: a, etiquetas[b]: b}), width="stretch")
+    with t4:
+        explica("Relación entre el clima y el sistema eléctrico a nivel nacional, día a día.")
+        e = leer("analysis/parquet/energia_clima_diario.parquet")
+        tr = leer("analysis/parquet/demanda_por_tramo_temperatura.parquet")
+        st.subheader("La demanda tiene forma de U frente a la temperatura")
+        st.caption("Días laborables: se gasta más con frío (calefacción) y con calor (refrigeración). Un CPD en zona cálida "
+                   "añade demanda justo en los meses más tensos.")
+        st.dataframe(tr, hide_index=True, width="stretch")
+        numericas = [c for c in e.columns if e[c].dtype.kind in "fi"]
+        x = st.selectbox("Eje X", numericas, index=0)
+        y = st.selectbox("Eje Y", numericas, index=min(1, len(numericas) - 1))
+        st.plotly_chart(px.scatter(e, x=x, y=y, opacity=0.5), width="stretch")
+        tabla_descarga(leer("analysis/parquet/energia_clima_resumen.parquet"), "energia_clima_resumen", 280)
+    with t5:
+        explica("Compara las provincias que ya tienen algún centro de datos con las que no, para ver qué ha pesado hasta ahora.")
+        tabla_descarga(leer("analysis/parquet/cpds_vs_variables.parquet"), "cpds_vs_variables", 300)
+        n = st.selectbox("Variable", list(etiquetas), index=1 if len(etiquetas) > 1 else 0, key="cpdvar")
+        p2 = prov.assign(grupo=prov["n_cpds_existentes"].gt(0).map({True: "Con CPD", False: "Sin CPD"}))
+        st.plotly_chart(px.box(p2, x="grupo", y=etiquetas[n], points="all", hover_name="provincia"), width="stretch")
+        st.caption("Pocas provincias tienen CPD, así que es un indicio y no una prueba.")
+    with t6:
+        explica("Ranking **de ejemplo** con cuatro factores (0 = peor, 1 = mejor): clima, suelo, conectividad y agua. Mueve los "
+                "pesos para ver cómo cambia. **No es el modelo final**: faltan la energía, el riesgo regulatorio y los pesos "
+                "reales (Fase 5).")
+        r = leer("analysis/parquet/ranking_preliminar_provincias.parquet")
+        factores = [c for c in ["f_clima", "f_suelo", "f_conectividad", "f_agua"] if c in r.columns]
+        cols = st.columns(len(factores))
+        w = {f: cols[i].slider(f[2:].capitalize(), 0, 10, 5) for i, f in enumerate(factores)}
+        if sum(w.values()) == 0:
+            st.warning("Pon algún peso mayor que 0.")
+        else:
+            num = sum(r[k].fillna(0) * v for k, v in w.items())
+            den = sum(r[k].notna() * v for k, v in w.items())
+            r = r.assign(indice=(num / den.where(den > 0)).round(3)).sort_values("indice", ascending=False).reset_index(drop=True)
+            st.plotly_chart(px.bar(r.head(20), x="indice", y="provincia", orientation="h", height=600)
+                            .update_yaxes(autorange="reversed"), width="stretch")
+            tabla_descarga(r, "ranking_exploratorio")
+
+
 def warehouse() -> None:
     st.header("🏛️ Data Warehouse")
     explica("El Data Warehouse es el 'archivador ordenado' donde están todos los datos unidos. Usa un esquema en "
@@ -390,7 +481,7 @@ def calidad() -> None:
 
 SECCIONES = {"🏠 Inicio": inicio, "⚡ Energía": energia, "🌡️ Clima": clima, "💧 Agua": agua, "👥 Demografía": demografia,
              "🏗️ Suelo": suelo, "📡 Telecomunicaciones": telecom, "🗺️ Municipios": municipios,
-             "🏛️ Data Warehouse": warehouse, "✅ Calidad de datos": calidad}
+             "🔬 Análisis (Fase 4)": analisis, "🏛️ Data Warehouse": warehouse, "✅ Calidad de datos": calidad}
 
 if __name__ == "__main__":
     st.sidebar.title("🗄️ CPD - Datos")

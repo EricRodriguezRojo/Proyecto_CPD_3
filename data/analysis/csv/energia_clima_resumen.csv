@@ -1,0 +1,8 @@
+variable_a,variable_b,rho,p_valor,n_dias
+demanda_electrica_mw,temp_media_nacional_c,-0.066,0.002,2192
+demanda_electrica_mw,grados_dia_calefaccion,0.146,6.7e-12,2192
+demanda_electrica_mw,grados_dia_refrigeracion,0.253,2.1e-33,2192
+precio_energia_eur_mwh,generacion_eolica_mw,-0.209,3.8e-23,2192
+precio_energia_eur_mwh,generacion_solar_mw,0.056,0.0084,2192
+precio_energia_eur_mwh,demanda_electrica_mw,0.263,5.7e-36,2192
+generacion_solar_mw,temp_media_nacional_c,0.525,2.1e-155,2192

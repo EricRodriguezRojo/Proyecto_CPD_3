@@ -16,6 +16,7 @@ from docx.shared import Pt
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from doc_fase3 import fase_3, notas_equipo, explorador, repositorio  # noqa: E402
+from doc_fase4 import fase_4  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -59,7 +60,7 @@ def portada(doc):
         ["1", "Identification and collection of data sources", "Done"],
         ["2", "Ingestion into the Data Lake (raw) and cleaning/transformation (clean, CSV + Parquet)", "Done"],
         ["3", "Municipality master table (INE code) and Data Warehouse (star schema)", "Done"],
-        ["4", "Exploratory data analysis and correlations", "Pending"],
+        ["4", "Exploratory data analysis and correlations", "Done"],
         ["5", "Machine Learning models and time-series forecasting", "Pending"],
         ["6", "Scenario simulator and interactive dashboards", "Pending"],
     ])
@@ -200,6 +201,7 @@ def main():
     notas_equipo(doc, tabla, bullets)
     explorador(doc, tabla, bullets)
     repositorio(doc, tabla, bullets)
+    fase_4(doc, tabla, bullets)
     out = ROOT / "docs" / "Proyecto3-CPD.docx"
     doc.save(out)
     print("Documento generado:", out)

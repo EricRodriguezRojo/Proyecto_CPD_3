@@ -279,6 +279,7 @@ def explorador(doc, tabla, bullets):
         ["Land price", "Ranking per province and quarterly history since 2004"],
         ["Telecom", "Fibre and 5G by province, map of existing data centers, IXP nodes"],
         ["Municipalities", "Filterable table of all 8,132 municipalities, scatter plots, correlation matrix, municipality profile"],
+        ["Analysis (Phase 4)", "Hallazgos, distributions, Spearman correlations, energy vs climate, existing data centers, provisional ranking with adjustable weights"],
         ["Data Warehouse", "Star-schema diagram, preview of every table and a read-only SQL box"],
         ["Data quality", "Rows in/out and nulls per dataset, plus the known limitations"],
     ])

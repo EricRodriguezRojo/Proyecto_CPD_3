@@ -9,7 +9,7 @@ Modelo (resumen):
   Dimensiones : dim_tiempo, dim_provincia, dim_municipio, dim_cpd_existente, dim_ixp
   Hechos      : fact_energia_horaria, fact_clima_provincia_mes, fact_suelo_provincia_anio,
                 fact_telecom_provincia_anio, fact_agua_provincia, fact_demografia_municipio_anio
-  Vista final : analytic_municipio_features  (1 fila por municipio, lista para EDA/ML/simulador)
+  Vistas finales: analytic_municipio_features (1 fila/municipio) y analytic_provincia_features (1 fila/provincia)
 
 Convención de claves de tiempo: tiempo_key = AAAAMMDD de la fecha; los hechos anuales usan el 1 de enero
 (AAAA0101) y los mensuales el día 1 del mes (AAAAMM01).
@@ -222,6 +222,40 @@ LEFT JOIN cpd k USING (provincia_key)
 LEFT JOIN dem_prov dp USING (provincia_key);
 """
 
+# Tabla analítica por provincia (52 filas): evita que las variables provinciales se cuenten muchas veces
+# (una por municipio) al calcular correlaciones. Base de la Fase 4 (EDA).
+VISTA_PROVINCIA = """
+CREATE TABLE analytic_provincia_features AS
+WITH pob AS (SELECT m.provincia_key, SUM(d.poblacion_total) AS poblacion_2025, COUNT(*) AS n_municipios_con_dato
+             FROM dim_municipio m JOIN fact_demografia_municipio_anio d ON d.cod_ine = m.cod_ine
+             WHERE d.tiempo_key = 20250101 GROUP BY 1),
+clima AS (SELECT provincia_key, AVG(temp_media) temp_media_c, AVG(temp_max) temp_max_c, AVG(hum_media) hum_media_pct,
+                 AVG(viento_medio) viento_medio_ms,
+                 SUM(dias_calor_extremo_estaciones) / NULLIF(SUM(n_estaciones), 0) * 12 AS dias_calor_extremo_por_estacion_anio
+          FROM fact_clima_provincia_mes WHERE tiempo_key >= 20240101 GROUP BY 1),
+suelo AS (SELECT provincia_key, precio_eur_m2 AS precio_suelo_eur_m2 FROM fact_suelo_provincia_anio WHERE tiempo_key = 20250101),
+tel AS (SELECT provincia_key, lineas_ftth, penetracion_ftth_pct, estaciones_5g FROM fact_telecom_provincia_anio WHERE tiempo_key = 20250101),
+dem AS (SELECT provincia_key, SUM(demanda_provincia_mwh) AS demanda_2025_mwh FROM fact_demanda_provincia_dia
+        WHERE tiempo_key BETWEEN 20250101 AND 20251231 GROUP BY 1),
+cpd AS (SELECT provincia_key, COUNT(*) AS n_cpds_existentes, SUM(redes_conectadas) AS redes_cpds FROM dim_cpd_existente
+        WHERE provincia_key IS NOT NULL GROUP BY 1)
+SELECT p.provincia_key, p.provincia, p.ccaa, pob.poblacion_2025, c.temp_media_c, c.temp_max_c, c.hum_media_pct,
+       c.viento_medio_ms, c.dias_calor_extremo_por_estacion_anio, s.precio_suelo_eur_m2, t.lineas_ftth,
+       t.penetracion_ftth_pct, t.estaciones_5g, a.pct_llenado AS embalses_pct_llenado,
+       a.anomalia_pct AS embalses_anomalia_pct, d.demanda_2025_mwh,
+       d.demanda_2025_mwh / NULLIF(pob.poblacion_2025, 0) AS demanda_mwh_por_habitante,
+       t.lineas_ftth / NULLIF(pob.poblacion_2025, 0) * 1000 AS ftth_por_1000_hab,
+       COALESCE(k.n_cpds_existentes, 0) AS n_cpds_existentes, COALESCE(k.redes_cpds, 0) AS redes_cpds
+FROM dim_provincia p
+LEFT JOIN pob ON pob.provincia_key = p.provincia_key
+LEFT JOIN clima c ON c.provincia_key = p.provincia_key
+LEFT JOIN suelo s ON s.provincia_key = p.provincia_key
+LEFT JOIN tel t ON t.provincia_key = p.provincia_key
+LEFT JOIN fact_agua_provincia a ON a.provincia_key = p.provincia_key
+LEFT JOIN dem d ON d.provincia_key = p.provincia_key
+LEFT JOIN cpd k ON k.provincia_key = p.provincia_key;
+"""
+
 
 def main() -> None:
     WH.mkdir(parents=True, exist_ok=True)
@@ -252,6 +286,8 @@ def main() -> None:
         print("==", nombre)
         cargar(con, nombre, fn())
     con.execute(VISTA)
+    con.execute(VISTA_PROVINCIA)
+    exportar(con.execute("SELECT * FROM analytic_provincia_features").df(), "analytic_provincia_features")
     df = con.execute("SELECT * FROM analytic_municipio_features").df()
     exportar(df, "analytic_municipio_features")
     print(f"analytic_municipio_features: {len(df):,} filas, {df.shape[1]} columnas")

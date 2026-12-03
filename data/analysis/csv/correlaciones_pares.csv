@@ -1,0 +1,79 @@
+variable_a,variable_b,rho,p_valor,n
+Población,Líneas FTTH,0.99,0.0,52
+Temperatura media (°C),Temperatura máx. (°C),0.919,0.0,52
+Población,Estaciones 5G,0.864,0.0,52
+Líneas FTTH,Estaciones 5G,0.848,0.0,52
+Población,Suelo (€/m²),0.797,0.0,50
+Humedad media (%),Días calor extremo,-0.795,0.0,52
+Suelo (€/m²),Líneas FTTH,0.791,0.0,50
+Temperatura máx. (°C),Embalses anomalía (pts),0.705,0.0,45
+Temperatura media (°C),Suelo (€/m²),0.642,0.0,50
+Temperatura media (°C),Embalses anomalía (pts),0.607,0.0,45
+Humedad media (%),Embalses anomalía (pts),-0.605,0.0,45
+Días calor extremo,Embalses anomalía (pts),0.602,0.0,45
+Suelo (€/m²),CPDs existentes,0.58,0.0,50
+Temperatura máx. (°C),Humedad media (%),-0.575,0.0,52
+Líneas FTTH,CPDs existentes,0.572,0.0,52
+Embalses % llenado,Embalses anomalía (pts),0.563,0.0001,45
+Población,CPDs existentes,0.546,0.0,52
+Temperatura máx. (°C),Días calor extremo,0.542,0.0,52
+Población,Temperatura media (°C),0.514,0.0001,52
+Temperatura máx. (°C),Suelo (€/m²),0.51,0.0002,50
+Suelo (€/m²),Estaciones 5G,0.497,0.0002,50
+Temperatura media (°C),Líneas FTTH,0.474,0.0004,52
+Población,Temperatura máx. (°C),0.451,0.0008,52
+Estaciones 5G,CPDs existentes,0.431,0.0014,52
+Líneas FTTH,FTTH por 1.000 hab.,0.412,0.0024,52
+Temperatura máx. (°C),Líneas FTTH,0.399,0.0034,52
+Temperatura media (°C),Estaciones 5G,0.373,0.0065,52
+Días calor extremo,FTTH por 1.000 hab.,-0.364,0.0079,52
+Temperatura máx. (°C),Embalses % llenado,0.358,0.0146,46
+Suelo (€/m²),Embalses anomalía (pts),0.329,0.0274,45
+Temperatura media (°C),Embalses % llenado,0.327,0.0268,46
+Temperatura máx. (°C),Estaciones 5G,0.326,0.0185,52
+Temperatura media (°C),Humedad media (%),-0.322,0.0198,52
+FTTH por 1.000 hab.,CPDs existentes,0.322,0.0198,52
+FTTH por 1.000 hab.,Embalses anomalía (pts),-0.315,0.0351,45
+Población,FTTH por 1.000 hab.,0.312,0.0243,52
+Viento medio (m/s),Embalses % llenado,-0.293,0.0481,46
+Temperatura máx. (°C),FTTH por 1.000 hab.,-0.285,0.0403,52
+Suelo (€/m²),Embalses % llenado,0.271,0.0682,46
+Población,Embalses % llenado,0.262,0.0784,46
+Población,Embalses anomalía (pts),0.262,0.082,45
+Días calor extremo,Embalses % llenado,0.259,0.0816,46
+Líneas FTTH,Embalses % llenado,0.248,0.0961,46
+Viento medio (m/s),CPDs existentes,-0.236,0.0916,52
+Suelo (€/m²),FTTH por 1.000 hab.,0.228,0.1111,50
+Humedad media (%),FTTH por 1.000 hab.,0.219,0.1185,52
+Temperatura media (°C),Días calor extremo,0.216,0.1244,52
+Estaciones 5G,Embalses anomalía (pts),0.209,0.1678,45
+Temperatura media (°C),CPDs existentes,0.203,0.1481,52
+Líneas FTTH,Embalses anomalía (pts),0.201,0.1848,45
+Temperatura media (°C),FTTH por 1.000 hab.,-0.201,0.1526,52
+FTTH por 1.000 hab.,Estaciones 5G,0.192,0.173,52
+Estaciones 5G,Embalses % llenado,0.19,0.2053,46
+Viento medio (m/s),Días calor extremo,-0.179,0.2037,52
+Viento medio (m/s),Embalses anomalía (pts),-0.17,0.2634,45
+Temperatura máx. (°C),CPDs existentes,0.163,0.2473,52
+Viento medio (m/s),Líneas FTTH,-0.115,0.4185,52
+Población,Viento medio (m/s),-0.109,0.4411,52
+Viento medio (m/s),Estaciones 5G,-0.107,0.45,52
+Viento medio (m/s),Suelo (€/m²),-0.091,0.5312,50
+Población,Días calor extremo,0.075,0.5961,52
+Humedad media (%),Embalses % llenado,-0.073,0.6317,46
+Población,Humedad media (%),-0.065,0.6455,52
+Humedad media (%),Suelo (€/m²),-0.064,0.6612,50
+Días calor extremo,CPDs existentes,-0.059,0.6787,52
+Días calor extremo,Suelo (€/m²),-0.052,0.7213,50
+Temperatura máx. (°C),Viento medio (m/s),-0.043,0.7604,52
+Humedad media (%),CPDs existentes,0.036,0.8,52
+Días calor extremo,Estaciones 5G,0.036,0.8021,52
+Humedad media (%),Viento medio (m/s),-0.028,0.8433,52
+Humedad media (%),Líneas FTTH,-0.025,0.8579,52
+Viento medio (m/s),FTTH por 1.000 hab.,0.022,0.8792,52
+Embalses % llenado,CPDs existentes,-0.021,0.8888,46
+Días calor extremo,Líneas FTTH,0.014,0.9191,52
+Embalses anomalía (pts),CPDs existentes,0.013,0.9314,45
+Temperatura media (°C),Viento medio (m/s),0.005,0.9715,52
+FTTH por 1.000 hab.,Embalses % llenado,0.005,0.9718,46
+Humedad media (%),Estaciones 5G,0.001,0.9966,52
