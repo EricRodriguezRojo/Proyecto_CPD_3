@@ -4,8 +4,28 @@
     {
       "name": "explorador-cpd",
       "runtimeExecutable": ".venv/Scripts/streamlit.exe",
-      "runtimeArgs": ["run", "app/streamlit_app.py", "--server.headless", "true", "--server.port", "8765"],
+      "runtimeArgs": [
+        "run",
+        "app/streamlit_app.py",
+        "--server.headless",
+        "true",
+        "--server.port",
+        "8765"
+      ],
       "port": 8765
+    },
+    {
+      "name": "chat-estudios",
+      "runtimeExecutable": ".venv/Scripts/streamlit.exe",
+      "runtimeArgs": [
+        "run",
+        "app/chat_estudios.py",
+        "--server.headless",
+        "true",
+        "--server.port",
+        "8767"
+      ],
+      "port": 8767
     }
   ]
 }

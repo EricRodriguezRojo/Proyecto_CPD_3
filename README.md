@@ -43,6 +43,9 @@ python -m venv .venv
 .venv\Scripts\python.exe etl/analisis_eda.py           # EDA and correlations -> data/analysis
 .venv\Scripts\python.exe docs/generar_documentacion.py # Word documentation
 
+# Chat prototype (higher-education yes/no, reuses chatbot_template rules)
+.venv\Scripts\streamlit.exe run app/chat_estudios.py   # or lanzar_chat.bat
+
 # Data explorer
 .venv\Scripts\streamlit.exe run app/streamlit_app.py   # or double-click lanzar_app.bat
 ```

@@ -91,3 +91,43 @@ def cobertura_temporal(doc, tabla, bullets):
         "If a series cannot be obtained, the brief allows justified synthetic data; any such use will be "
         "documented with its assumption and origin.",
     ])
+
+
+def chat_estudios(doc, tabla, bullets):
+    """Sección 10: primer prototipo conversacional (regla sí/no sobre estudios superiores)."""
+    doc.add_heading("10. First conversational prototype: higher-education yes/no assistant", 1)
+    doc.add_heading("What was done", 2)
+    bullets(doc, [
+        "A deliberately simple rule-based model (app/modelo_estudios.py) answers one question: does this "
+        "municipality have a high share of people with higher education? The answer is yes, no or no data.",
+        "A basic ChatGPT-style chat window (app/chat_estudios.py, Streamlit) keeps asking the same question - "
+        "which municipality? - and shows the answer with the figures behind it.",
+        "The chat reuses the ChatbotService already present in chatbot_template for greetings, goodbyes and help, "
+        "without modifying it; everything else is interpreted as a municipality name.",
+    ])
+    doc.add_heading("How the rule works and why", 2)
+    bullets(doc, [
+        "Rule: 'yes' if the municipality's percentage of population with higher education is above the national "
+        "MEDIAN (about 25.0 %, computed over the ~4,100 municipalities with data).",
+        "Median instead of mean: the median is the middle value, so 'above it' means 'in the upper half of "
+        "municipalities'. It is not pulled by a few extreme cases (the maximum is 64.6 %), is easy to explain, "
+        "and stays valid if the data change. (Mean 26.7 % versus median 25.0 %: close here, but the median is the safe choice.)",
+        "No training is involved: it is a transparent rule, so every answer can be justified with the municipality "
+        "value, the threshold and its percentile.",
+        "Three outcomes, not two: 'no data' is returned for municipalities without INE education figures, and "
+        "homonymous names (for example Cabanes in Castellon and Girona) trigger a question asking for the province.",
+        "Names are matched ignoring accents and case, in either language of bilingual names (Alicante / Alacant), "
+        "with close-match suggestions for typos.",
+    ])
+    doc.add_heading("Why reuse chatbot_template", 2)
+    bullets(doc, [
+        "It already defines the conversation contract (message in, reply plus intent out) that the team's chatbot "
+        "will use, so the new function plugs in without changing how the bot is called.",
+        "The query logic is a pure Python function returning a dictionary, so it can be called from the "
+        "Streamlit chat, from the template's FastAPI endpoint or from a Telegram/WhatsApp hook.",
+        "This is the pattern for Phase 6: one small function per question (water risk, fibre, energy) that the "
+        "chatbot calls once it has gathered the inputs it needs.",
+    ])
+    doc.add_paragraph("Limitations: the rule says nothing about whether a municipality is suitable for a data center; "
+                      "it only describes talent availability, a secondary criterion. Education data exist for about "
+                      "half of the municipalities.")
