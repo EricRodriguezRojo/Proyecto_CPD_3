@@ -41,7 +41,12 @@ VARS = {"poblacion_2025": "Población", "temp_media_c": "Temperatura media (°C)
         "dias_calor_extremo_por_estacion_anio": "Días calor extremo", "precio_suelo_eur_m2": "Suelo (€/m²)",
         "lineas_ftth": "Líneas FTTH", "ftth_por_1000_hab": "FTTH por 1.000 hab.", "estaciones_5g": "Estaciones 5G",
         "embalses_pct_llenado": "Embalses % llenado", "embalses_anomalia_pct": "Embalses anomalía (pts)",
-        "n_cpds_existentes": "CPDs existentes"}
+        "n_cpds_existentes": "CPDs existentes",
+        # demografía provincial (2ª descarga de Drive)
+        "tasa_paro_pct_2025": "Tasa de paro 2025 (%)", "tasa_actividad_pct_2025": "Tasa de actividad 2025 (%)",
+        "indice_envejecimiento_2025": "Índice de envejecimiento 2025",
+        "crecimiento_poblacion_2021_2025_pct": "Crecimiento población 2021-25 (%)",
+        "pct_estudios_superiores_prov_2024": "% estudios superiores 2024"}
 
 
 def guardar(df: pd.DataFrame, nombre: str) -> None:
@@ -117,6 +122,14 @@ def correlaciones(prov: pd.DataFrame) -> pd.DataFrame:
           "La fibra instalada decrece con la población")
     frase("poblacion_2025", "n_cpds_existentes", "Las provincias más pobladas tienen más CPDs",
           "Las provincias más pobladas tienen menos CPDs")
+    frase("pct_estudios_superiores_prov_2024", "n_cpds_existentes", "Las provincias con más estudios superiores tienen más CPDs",
+          "Las provincias con más estudios superiores tienen menos CPDs")
+    frase("tasa_paro_pct_2025", "temp_media_c", "Las provincias más cálidas tienen más paro",
+          "Las provincias más cálidas tienen menos paro")
+    frase("crecimiento_poblacion_2021_2025_pct", "poblacion_2025", "Las provincias más pobladas han crecido más desde 2021",
+          "Las provincias más pobladas han crecido menos desde 2021")
+    frase("indice_envejecimiento_2025", "poblacion_2025", "Las provincias más pobladas están más envejecidas",
+          "Las provincias más pobladas están menos envejecidas")
     frase("embalses_pct_llenado", "temp_media_c", "Las provincias más cálidas tienen los embalses más llenos",
           "Las provincias más cálidas tienen los embalses más vacíos")
     return pares

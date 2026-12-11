@@ -87,6 +87,7 @@ organizado con buenas prácticas y un vídeo con variedad de casos de uso.
 - Fase 4 hecha: `etl/analisis_eda.py` -> `data/analysis/` (+ sección Análisis en Streamlit, `docs/doc_fase4.py`). Hallazgo: los coeficientes provinciales de consumo ≈ cuota de población (r=0,9999).
 - Idea del equipo: la IA final es un **chatbot** que pregunta los mínimos necesarios (potencia, refrigeración, PUE, inversión...) antes de recomendar ubicación (Fases 5-6).
 - Prototipo de chat: `app/modelo_estudios.py` (regla sí/no por mediana de estudios superiores) + `app/chat_estudios.py` (Streamlit, reutiliza `ChatbotService` de chatbot_template sin tocarlo); `lanzar_chat.bat`.
+- 2ª descarga de Drive (dic-2026): 4 datasets INE provinciales en `data/raw/demografia/provincial/` (población trimestral 2020-26, paro real, estudios 2021-24, envejecimiento) -> `etl_demografia_provincial` en limpieza_datasets.py, 4 hechos nuevos en el DWH y 5 columnas nuevas en `analytic_provincia_features`. Se marcan (no se borran) las provincias no peninsulares (columna `peninsular`).
 - Siguiente: Fase 5 (modelos ML y series temporales), issue 10.
 - Capas `data/clean/` y `data/clean/{csv,parquet}`: capas del Data Lake.
 - `chatbot_template/`: plantilla heredada de otro proyecto (chatbot con Telegram y WhatsApp, `uv`).

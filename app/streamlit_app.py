@@ -207,7 +207,7 @@ def demografia() -> None:
     st.header("👥 Demografía")
     explica("Datos del INE por municipio: población, estudios y envejecimiento. Indican la disponibilidad de "
             "personal cualificado y el tamaño del entorno.")
-    t1, t2, t3 = st.tabs(["Población", "Nivel de estudios", "Envejecimiento"])
+    t1, t2, t3, t4 = st.tabs(["Población", "Nivel de estudios", "Envejecimiento", "Provincias (paro, estudios, serie)"])
     with t1:
         explica("Población por municipio y sexo. Busca un municipio o mira los más grandes.")
         p = leer("clean/parquet/demografia/poblacion_municipio.parquet")
@@ -238,6 +238,42 @@ def demografia() -> None:
         st.plotly_chart(px.scatter(e, x="poblacion_total", y="pct_mayores_65", hover_name="municipio", log_x=True),
                         width="stretch")
         tabla_descarga(e.sort_values("pct_mayores_65", ascending=False), "envejecimiento")
+    with t4:
+        explica("Datos del INE por **provincia** con varios años: población trimestral 2020-2026, paro real, nivel de estudios "
+                "2021-2024 y envejecimiento 2020-2026. Resuelven en parte la falta de historia del dato municipal.")
+        prov = leer("warehouse/parquet/analytic_provincia_features.parquet")
+        c1, c2 = st.columns(2)
+        with c1:
+            st.subheader("Tasa de paro 2025 (%)")
+            st.plotly_chart(px.bar(prov.sort_values("tasa_paro_pct_2025").dropna(subset=["tasa_paro_pct_2025"]),
+                                   x="tasa_paro_pct_2025", y="provincia", orientation="h", height=900)
+                            .update_layout(yaxis_title=None), width="stretch")
+        with c2:
+            st.subheader("Índice de envejecimiento 2025")
+            st.plotly_chart(px.bar(prov.sort_values("indice_envejecimiento_2025").dropna(subset=["indice_envejecimiento_2025"]),
+                                   x="indice_envejecimiento_2025", y="provincia", orientation="h", height=900)
+                            .update_layout(yaxis_title=None), width="stretch")
+        st.caption("Paro: media de los cuatro trimestres de 2025 (ambos sexos). Envejecimiento: indicador del INE de estructura "
+                   "de la población (valores más altos = más mayores por cada joven).")
+        st.subheader("Evolución en el tiempo")
+        nombre = st.selectbox("Provincia", sorted(prov["provincia"]), index=sorted(prov["provincia"]).index("Madrid"))
+        cod = str(int(prov.loc[prov["provincia"] == nombre, "provincia_key"].iloc[0])).zfill(2)
+        pob = leer("clean/parquet/demografia/poblacion_provincia_trimestral.parquet")
+        pob = pob[(pob["cod_provincia"] == cod) & (pob["sexo"] == "Total") & (pob["nacionalidad"] == "Total")
+                  & (pob["lugar_nacimiento"] == "Total")]
+        paro = leer("clean/parquet/demografia/paro_provincia_trimestral.parquet")
+        paro = paro[(paro["cod_provincia"] == cod) & (paro["sexo"] == "Ambos sexos")]
+        paro = paro.assign(periodo=paro["anio"].astype(str) + " " + paro["trimestre"])
+        g1, g2 = st.columns(2)
+        g1.plotly_chart(px.line(pob.sort_values("fecha"), x="fecha", y="poblacion", markers=True,
+                                title=f"Población de {nombre}"), width="stretch")
+        g2.plotly_chart(px.line(paro.sort_values(["anio", "trimestre"]), x="periodo", y="valor_pct", color="indicador",
+                                title=f"Actividad, empleo y paro en {nombre} (%)"), width="stretch")
+        tabla_descarga(prov[["provincia", "poblacion_2025", "crecimiento_poblacion_2021_2025_pct", "tasa_paro_pct_2025",
+                             "tasa_actividad_pct_2025", "indice_envejecimiento_2025", "pct_estudios_superiores_prov_2024"]],
+                       "demografia_provincial")
+        st.caption("Aviso: Baleares, Canarias, Ceuta y Melilla están incluidas; la columna 'peninsular' de las tablas clean "
+                   "permite quedarse solo con las 47 peninsulares, como sugiere la nota del equipo.")
 
 
 def suelo() -> None:
@@ -349,7 +385,11 @@ def analisis() -> None:
                  "Humedad media (%)": "hum_media_pct", "Viento medio (m/s)": "viento_medio_ms",
                  "Días calor extremo": "dias_calor_extremo_por_estacion_anio", "Suelo (€/m²)": "precio_suelo_eur_m2",
                  "Líneas FTTH": "lineas_ftth", "FTTH por 1.000 hab.": "ftth_por_1000_hab", "Estaciones 5G": "estaciones_5g",
-                 "Embalses % llenado": "embalses_pct_llenado", "CPDs existentes": "n_cpds_existentes"}
+                 "Embalses % llenado": "embalses_pct_llenado", "CPDs existentes": "n_cpds_existentes",
+                 "Tasa de paro 2025 (%)": "tasa_paro_pct_2025", "Tasa de actividad 2025 (%)": "tasa_actividad_pct_2025",
+                 "Envejecimiento 2025": "indice_envejecimiento_2025",
+                 "Crecimiento población 2021-25 (%)": "crecimiento_poblacion_2021_2025_pct",
+                 "% estudios superiores 2024": "pct_estudios_superiores_prov_2024"}
     etiquetas = {k: v for k, v in etiquetas.items() if v in prov.columns}
     t1, t2, t3, t4, t5, t6 = st.tabs(["Hallazgos clave", "Distribuciones", "Correlaciones", "Energía y clima",
                                        "CPDs existentes", "Ranking exploratorio"])

@@ -177,6 +177,43 @@ def fact_demografia_municipio_anio(enlace: pd.DataFrame) -> pd.DataFrame:
     return w.drop(columns="anio")
 
 
+# --- demografía provincial (ficheros INE por provincia de la 2ª descarga de Drive). Solo filas de ambito = provincia:
+# el total nacional y las CCAA se quedan en la capa clean para no mezclar niveles en una misma tabla de hechos.
+def _provincias_demo(nombre: str) -> pd.DataFrame:
+    d = leer(f"demografia/{nombre}.parquet")
+    d = d[d["ambito"] == "provincia"].copy()
+    d["provincia_key"] = d["cod_provincia"].astype(int)
+    return d
+
+
+def fact_poblacion_provincia_trim() -> pd.DataFrame:
+    """Población por provincia, sexo, nacionalidad y lugar de nacimiento; un dato por trimestre (2020-2026)."""
+    d = _provincias_demo("poblacion_provincia_trimestral")
+    d["tiempo_key"] = d["fecha"].dt.strftime("%Y%m%d").astype(int)
+    return d[["provincia_key", "tiempo_key", "sexo", "nacionalidad", "lugar_nacimiento", "poblacion"]]
+
+
+def fact_paro_provincia_trim() -> pd.DataFrame:
+    """Tasas de actividad, empleo y paro (%) por provincia y sexo, trimestrales (2020 T4 - 2026 T3)."""
+    d = _provincias_demo("paro_provincia_trimestral")
+    d["tiempo_key"] = d["anio"] * 10000 + (d["trimestre"].str[1].astype(int) - 1) * 300 + 101
+    return d[["provincia_key", "tiempo_key", "indicador", "sexo", "valor_pct"]]
+
+
+def fact_estudios_provincia_anio() -> pd.DataFrame:
+    """Personas de 15+ años por provincia, sexo, nivel de estudios y país de nacimiento (2021-2024)."""
+    d = _provincias_demo("nivel_estudios_provincia")
+    d["tiempo_key"] = d["anio"] * 10000 + 101
+    return d[["provincia_key", "tiempo_key", "sexo", "nivel_estudios", "pais_nacimiento", "personas_15mas"]]
+
+
+def fact_envejecimiento_provincia_anio() -> pd.DataFrame:
+    """Índice de envejecimiento por provincia y año (2020-2026)."""
+    d = _provincias_demo("envejecimiento_provincia")
+    d["tiempo_key"] = d["anio"] * 10000 + 101
+    return d[["provincia_key", "tiempo_key", "indice_envejecimiento"]]
+
+
 # ----------------------------------------------------------------------------- DuckDB
 DDL = """
 CREATE TABLE dim_tiempo(tiempo_key INTEGER PRIMARY KEY, fecha DATE, anio INT, trimestre INT, mes INT,
@@ -238,14 +275,31 @@ tel AS (SELECT provincia_key, lineas_ftth, penetracion_ftth_pct, estaciones_5g F
 dem AS (SELECT provincia_key, SUM(demanda_provincia_mwh) AS demanda_2025_mwh FROM fact_demanda_provincia_dia
         WHERE tiempo_key BETWEEN 20250101 AND 20251231 GROUP BY 1),
 cpd AS (SELECT provincia_key, COUNT(*) AS n_cpds_existentes, SUM(redes_conectadas) AS redes_cpds FROM dim_cpd_existente
-        WHERE provincia_key IS NOT NULL GROUP BY 1)
+        WHERE provincia_key IS NOT NULL GROUP BY 1),
+pop AS (SELECT provincia_key,
+               MAX(poblacion) FILTER (WHERE tiempo_key = 20250101) / NULLIF(MAX(poblacion) FILTER (WHERE tiempo_key = 20210101), 0) * 100 - 100
+                 AS crecimiento_poblacion_2021_2025_pct
+        FROM fact_poblacion_provincia_trim WHERE sexo = 'Total' AND nacionalidad = 'Total' AND lugar_nacimiento = 'Total'
+        GROUP BY 1),
+paro AS (SELECT provincia_key,
+                AVG(valor_pct) FILTER (WHERE indicador = 'tasa_paro') AS tasa_paro_pct_2025,
+                AVG(valor_pct) FILTER (WHERE indicador = 'tasa_actividad') AS tasa_actividad_pct_2025
+         FROM fact_paro_provincia_trim WHERE sexo = 'Ambos sexos' AND tiempo_key BETWEEN 20250101 AND 20251231 GROUP BY 1),
+env AS (SELECT provincia_key, indice_envejecimiento AS indice_envejecimiento_2025
+        FROM fact_envejecimiento_provincia_anio WHERE tiempo_key = 20250101),
+est AS (SELECT provincia_key,
+               SUM(personas_15mas) FILTER (WHERE nivel_estudios LIKE '%superior') / NULLIF(SUM(personas_15mas) FILTER (WHERE nivel_estudios = 'Total'), 0) * 100
+                 AS pct_estudios_superiores_prov_2024
+        FROM fact_estudios_provincia_anio WHERE tiempo_key = 20240101 AND sexo = 'Total' AND pais_nacimiento = 'Total' GROUP BY 1)
 SELECT p.provincia_key, p.provincia, p.ccaa, pob.poblacion_2025, c.temp_media_c, c.temp_max_c, c.hum_media_pct,
        c.viento_medio_ms, c.dias_calor_extremo_por_estacion_anio, s.precio_suelo_eur_m2, t.lineas_ftth,
        t.penetracion_ftth_pct, t.estaciones_5g, a.pct_llenado AS embalses_pct_llenado,
        a.anomalia_pct AS embalses_anomalia_pct, d.demanda_2025_mwh,
        d.demanda_2025_mwh / NULLIF(pob.poblacion_2025, 0) AS demanda_mwh_por_habitante,
        t.lineas_ftth / NULLIF(pob.poblacion_2025, 0) * 1000 AS ftth_por_1000_hab,
-       COALESCE(k.n_cpds_existentes, 0) AS n_cpds_existentes, COALESCE(k.redes_cpds, 0) AS redes_cpds
+       COALESCE(k.n_cpds_existentes, 0) AS n_cpds_existentes, COALESCE(k.redes_cpds, 0) AS redes_cpds,
+       po.crecimiento_poblacion_2021_2025_pct, pa.tasa_paro_pct_2025, pa.tasa_actividad_pct_2025,
+       e.indice_envejecimiento_2025, es.pct_estudios_superiores_prov_2024
 FROM dim_provincia p
 LEFT JOIN pob ON pob.provincia_key = p.provincia_key
 LEFT JOIN clima c ON c.provincia_key = p.provincia_key
@@ -253,7 +307,11 @@ LEFT JOIN suelo s ON s.provincia_key = p.provincia_key
 LEFT JOIN tel t ON t.provincia_key = p.provincia_key
 LEFT JOIN fact_agua_provincia a ON a.provincia_key = p.provincia_key
 LEFT JOIN dem d ON d.provincia_key = p.provincia_key
-LEFT JOIN cpd k ON k.provincia_key = p.provincia_key;
+LEFT JOIN cpd k ON k.provincia_key = p.provincia_key
+LEFT JOIN pop po ON po.provincia_key = p.provincia_key
+LEFT JOIN paro pa ON pa.provincia_key = p.provincia_key
+LEFT JOIN env e ON e.provincia_key = p.provincia_key
+LEFT JOIN est es ON es.provincia_key = p.provincia_key;
 """
 
 
@@ -279,7 +337,11 @@ def main() -> None:
               "fact_demanda_provincia_dia": fact_demanda_provincia_dia, "fact_clima_provincia_mes": fact_clima_provincia_mes,
               "fact_suelo_provincia_anio": fact_suelo_provincia_anio,
               "fact_telecom_provincia_anio": fact_telecom_provincia_anio, "fact_agua_provincia": fact_agua_provincia,
-              "fact_demografia_municipio_anio": lambda: fact_demografia_municipio_anio(enlace)}
+              "fact_demografia_municipio_anio": lambda: fact_demografia_municipio_anio(enlace),
+              "fact_poblacion_provincia_trim": fact_poblacion_provincia_trim,
+              "fact_paro_provincia_trim": fact_paro_provincia_trim,
+              "fact_estudios_provincia_anio": fact_estudios_provincia_anio,
+              "fact_envejecimiento_provincia_anio": fact_envejecimiento_provincia_anio}
     for nombre, df in tablas.items():
         cargar(con, nombre, df)
     for nombre, fn in hechos.items():

@@ -324,6 +324,103 @@ def etl_demografia() -> None:
     t["anio"], t["poblacion"] = d["Año"], d["Valor"]
     guardar(marcar_homonimos(t, ["municipio", "sexo", "grupo_edad", "nivel_estudios", "anio"]),
             "demografia", "poblacion_15mas_edad_estudios", n)
+    etl_demografia_provincial()
+
+
+# ----------------------------------------------------------------------------- DEMOGRAFÍA PROVINCIAL
+NO_PENINSULARES = {"07", "35", "38", "51", "52"}      # Baleares, Las Palmas, Tenerife, Ceuta, Melilla
+TRIMESTRE_POR_FECHA = {"1 de enero de": "T1", "1 de abril de": "T2", "1 de julio de": "T3", "1 de octubre de": "T4"}
+
+
+def _territorio(nombres: pd.Series) -> pd.DataFrame:
+    """Clasifica un nombre de territorio del INE: provincia (con código de 2 dígitos), total nacional o CCAA.
+
+    Reutiliza la tabla de alias de territorio.py (Coruña, A / Rioja, La / Alicante/Alacant ...).
+    """
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from territorio import cod_provincia          # import tardío: territorio.py importa este módulo
+    n = nombres.str.strip().str.rstrip(".").str.strip()
+    cod = cod_provincia(n)
+    ambito = np.where(n.eq("Total Nacional"), "nacional", np.where(cod.notna(), "provincia", "ccaa"))
+    return pd.DataFrame({"territorio": n, "cod_provincia": cod,
+                         "provincia": cod.map(PROVINCIAS), "ambito": ambito,
+                         # la nota del equipo propone quedarse con las 47 peninsulares: se deja como marca
+                         # (peninsular) en lugar de borrar islas y ciudades autónomas
+                         "peninsular": cod.notna() & ~cod.isin(NO_PENINSULARES)})
+
+
+def etl_demografia_provincial() -> None:
+    """Cuatro ficheros INE por PROVINCIA (carpeta data/raw/demografia/provincial/): población 2020-2026,
+    paro real (actividad/empleo/paro), nivel de estudios 2021-2024 y envejecimiento 2020-2026.
+
+    Reglas de la nota del equipo (Drive, 'Nota de los datasets de demografia') aplicadas:
+      * Municipio_Detalle se separa en columnas; el INE cambia el orden de sexo/provincia/nivel según la fila,
+        así que cada trozo se clasifica por su CONTENIDO, no por su posición.
+      * Nombres de provincia homogeneizados a código INE de 2 dígitos.
+      * Duplicados exactos eliminados (Cantabria y La Rioja salían como CCAA y como provincia).
+      * Las filas de Total Nacional y de CCAA se conservan pero marcadas en 'ambito' (no se mezclan con provincias).
+      * Las 47 provincias peninsulares quedan marcadas en 'peninsular' (se pueden filtrar sin perder el resto).
+    """
+    b = RAW / "demografia" / "provincial"
+    SEX = {"Total", "Hombres", "Mujeres"}
+    sep = r"\.\s"
+
+    # --- 1. población trimestral (sexo . provincia . nacionalidad . lugar nacimiento . Población . Número)
+    d = leer_csv(b / "dataset_poblacion_provincias_ine.csv")
+    n = len(d)
+    s = d["Municipio_Detalle"].str.split(sep, regex=True, expand=True)
+    t = _territorio(s[1])
+    t["sexo"], t["nacionalidad"], t["lugar_nacimiento"] = s[0].str.strip(), s[2].str.strip(), s[3].str.strip()
+    t["anio"] = d["Año"]
+    # la columna Periodo trae 'T1' o la fecha en texto ('1 de enero de'): se unifica a trimestre
+    t["trimestre"] = d["Periodo"].str.strip().replace(TRIMESTRE_POR_FECHA)
+    t["fecha"] = pd.to_datetime(t["anio"].astype(str) + "-" + ((t["trimestre"].str[1].astype(int) - 1) * 3 + 1)
+                                .astype(str).str.zfill(2) + "-01")
+    t["poblacion"] = d["Valor"]
+    t = t.drop_duplicates()
+    guardar(t, "demografia", "poblacion_provincia_trimestral", n)
+
+    # --- 2. paro: indicador . sexo/provincia (orden variable) . provincia/sexo . Total
+    d = leer_csv(b / "dataset_tasa_paro_provincias_ine.csv")
+    n = len(d)
+    s = d["Municipio_Detalle"].str.split(sep, regex=True, expand=True)
+    a, c = s[1].str.strip().str.rstrip("."), s[2].str.strip().str.rstrip(".")
+    a_es_sexo = a.isin({"Ambos sexos", "Hombres", "Mujeres"})
+    t = _territorio(c.where(a_es_sexo, a))
+    t["sexo"] = a.where(a_es_sexo, c)
+    t["indicador"] = s[0].str.strip().map(lambda x: "tasa_paro" if "paro" in x else
+                                          ("tasa_empleo" if "empleo" in x else "tasa_actividad"))
+    t["anio"], t["trimestre"], t["valor_pct"] = d["Año"], d["Periodo"].str.strip(), d["Valor"]
+    t = t.drop_duplicates()
+    guardar(t, "demografia", "paro_provincia_trimestral", n)
+
+    # --- 3. nivel de estudios: territorio . edad . {sexo, nivel} . país nacimiento . {nivel, sexo} . Dato base
+    d = leer_csv(b / "dataset_nivel_estudios_ine.csv")
+    n = len(d)
+    s = d["Municipio_Detalle"].str.split(sep, regex=True, expand=True)
+    huecos = s[[1, 2, 4]].apply(lambda col: col.str.strip().str.rstrip("."))     # edad, sexo y nivel en orden variable
+    es_sexo = huecos.isin(SEX)
+    es_nivel = ~es_sexo & ~huecos.eq("15 y más años")
+    # una columna es 'sexo' si vale Hombres/Mujeres; si vale 'Total' en las dos, da igual cuál sea cuál
+    sexo = pd.Series("Total", index=d.index)
+    nivel = pd.Series("Total", index=d.index)
+    for col in (1, 2, 4):
+        sexo = sexo.mask(huecos[col].isin({"Hombres", "Mujeres"}), huecos[col])
+        nivel = nivel.mask(es_nivel[col], huecos[col])
+    t = _territorio(s[0])
+    t["sexo"], t["nivel_estudios"] = sexo, nivel
+    t["pais_nacimiento"] = s[3].str.strip()
+    t["anio"], t["personas_15mas"] = d["Año"], d["Valor"]
+    t = t.drop_duplicates()
+    guardar(t, "demografia", "nivel_estudios_provincia", n)
+
+    # --- 4. envejecimiento (indicador . territorio)
+    d = leer_csv(b / "dataset_envejecimiento_provincias_ine.csv")
+    n = len(d)
+    s = d["Municipio_Detalle"].str.split(sep, regex=True, expand=True)
+    t = _territorio(s[1])
+    t["anio"], t["indice_envejecimiento"] = d["Año"], d["Valor"]
+    guardar(t.drop_duplicates(), "demografia", "envejecimiento_provincia", n)
 
 
 # ----------------------------------------------------------------------------- SUELO

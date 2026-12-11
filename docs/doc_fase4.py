@@ -65,6 +65,8 @@ def cobertura_temporal(doc, tabla, bullets):
         ["Electricity (demand, wind, solar, price)", "2020-2025 (52,608 hourly records)", "National, hourly",
          "Six years: enough for seasonality and a 10-year forecast, but few years to learn long-term trends."],
         ["Climate (AEMET)", "2020-2025", "Province, monthly (daily by station)", "Short for climate-change trends."],
+        ["Population by province (added later)", "2020-2026, quarterly", "Province",
+         "Real series: provincial growth can be measured. Also unemployment (2020-2026) and education (2021-2024) by province."],
         ["Population by municipality", "2024-2025 only", "Municipality, yearly",
          "Only two points: population growth by municipality cannot be measured reliably."],
         ["Educational attainment / population 15+", "2024 only", "Municipality (~4,100)", "A snapshot; no evolution."],
@@ -131,3 +133,60 @@ def chat_estudios(doc, tabla, bullets):
     doc.add_paragraph("Limitations: the rule says nothing about whether a municipality is suitable for a data center; "
                       "it only describes talent availability, a secondary criterion. Education data exist for about "
                       "half of the municipalities.")
+
+
+def segunda_descarga(doc, tabla, bullets):
+    """Sección 11: nuevos datasets provinciales de demografía añadidos al Drive después de la Fase 3."""
+    doc.add_heading("11. Second data drop: provincial demography (INE)", 1)
+    doc.add_heading("What was added", 2)
+    doc.add_paragraph(
+        "After Phase 3 the team added four new raw datasets to the shared Drive folder, all from the INE and all at "
+        "province level. They were downloaded to data/raw/demografia/provincial/, cleaned and saved as CSV (readable) "
+        "and Parquet (compact), exactly like the rest of the data lake, and loaded into the data warehouse.")
+    tabla(doc, ["Dataset", "Period", "Clean table", "Why it matters"], [
+        ["Population by province, sex, nationality and birthplace", "2020-2026, quarterly",
+         "poblacion_provincia_trimestral", "A real time series (the municipal file only had 2024-2025): growth of each province."],
+        ["Activity, employment and unemployment rates", "2020 Q4 - 2026 Q3, quarterly", "paro_provincia_trimestral",
+         "First REAL unemployment data (the earlier 'Tasa_Desempleo' file was not unemployment). Closes issue #13."],
+        ["Educational attainment (15+)", "2021-2024, yearly", "nivel_estudios_provincia",
+         "Four years of history and a complete province coverage, unlike the municipal file (~4,100 municipalities)."],
+        ["Ageing indicator", "2020-2026, yearly", "envejecimiento_provincia",
+         "Ageing for all of Spain, not only Valencia province."],
+    ])
+    doc.add_heading("How it was cleaned", 2)
+    bullets(doc, [
+        "Script: etl/limpieza_datasets.py, function etl_demografia_provincial (run: limpieza_datasets.py demografia).",
+        "The text field Municipio_Detalle is split into columns, but each piece is classified by its CONTENT and not by "
+        "its position, because the INE swaps the order of sex, province and education level between rows "
+        "(exactly the trap warned about in the team note).",
+        "Province names are mapped to the 2-digit INE code with the same alias table used for the municipality master "
+        "(for example 'Coruna, A', 'Rioja, La', 'Alicante/Alacant', 'Palmas, Las').",
+        "Exact duplicates were removed (Cantabria and La Rioja appear both as region and as province): 90,720 education "
+        "rows became 84,420. Checks: no duplicate keys remain; education levels add up to the total (Madrid 2024: "
+        "6,053,698 people); every province has the same number of rows per sex and level.",
+        "The population file stores the period either as 'T1' or as a text date ('1 de enero de'); both were unified "
+        "into a quarter and a real date.",
+        "Team note rule 'keep only the 47 peninsular provinces': instead of deleting Baleares, Canarias, Ceuta and "
+        "Melilla, they are kept and flagged with a boolean column 'peninsular'. This keeps the project valid for "
+        "every Spanish municipality (the brief asks for any municipality) and still lets anyone reproduce the "
+        "47-province view with one filter. National totals and autonomous-community rows are kept but labelled in "
+        "the 'ambito' column and left out of the warehouse fact tables so that levels are never mixed.",
+    ])
+    doc.add_heading("What changed in the warehouse", 2)
+    bullets(doc, [
+        "Four new fact tables: fact_poblacion_provincia_trim, fact_paro_provincia_trim, fact_estudios_provincia_anio "
+        "and fact_envejecimiento_provincia_anio, linked to dim_provincia and dim_tiempo like every other fact.",
+        "analytic_provincia_features gained five columns: population growth 2021-2025, unemployment rate 2025, activity "
+        "rate 2025, ageing index 2025 and % of people with higher education 2024 (provincial).",
+        "The exploratory analysis was re-run with the new variables (18 key findings) and the Streamlit app has a new "
+        "'Provinces' tab in the Demography section with unemployment, ageing and time-series charts.",
+    ])
+    doc.add_heading("Limitations and next steps", 2)
+    bullets(doc, [
+        "These files are provincial, not municipal: they enrich the province ranking but cannot say anything new about "
+        "an individual municipality.",
+        "The ageing file carries a generic INE label ('indicators of population growth and structure'); its magnitude "
+        "(about 60-340) is consistent with an ageing index, and it is documented as such.",
+        "The municipal education figure used by the yes/no chat (about 4,100 municipalities) is unchanged. "
+        "Provincial education could be used as a fallback for municipalities without data; that is a team decision.",
+    ])

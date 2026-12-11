@@ -22,3 +22,7 @@ demografia,poblacion_por_edad,17622,17622,6,0,0.0
 demografia,indice_envejecimiento,17622,267,4,0,0.0
 demografia,nivel_educativo,410256,410256,7,0,0.0
 demografia,poblacion_15mas_edad_estudios,994560,994560,7,0,0.0
+demografia,poblacion_provincia_trimestral,31482,31482,12,1188,0.31
+demografia,paro_provincia_trimestral,11448,11448,10,432,0.38
+demografia,nivel_estudios_provincia,90720,84420,10,37800,4.48
+demografia,envejecimiento_provincia,371,371,7,14,0.54
