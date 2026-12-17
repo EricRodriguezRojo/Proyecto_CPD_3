@@ -1,0 +1,10 @@
+﻿medida,auc_vs_cpds
+Nota final TOPSIS,0.6898395721925134
+Nota suma ponderada,0.6764705882352942
+Solo criterio: energia,0.7994652406417112
+Solo criterio: clima,0.44385026737967914
+Solo criterio: conectividad,0.6764705882352942
+Solo criterio: agua,0.4946524064171123
+Solo criterio: suelo,0.16042780748663102
+Solo criterio: talento,0.7005347593582888
+Spearman TOPSIS vs suma ponderada,0.9436100131752305

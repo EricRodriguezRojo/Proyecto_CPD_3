@@ -1,0 +1,119 @@
+# Supuestos y parámetros del simulador de CPD (Fase 5).
+# Todo lo que NO sale de nuestros datos vive aquí, con su justificación, para que sea visible y editable.
+# Se lee con tomllib (incluido en Python >= 3.11, no requiere instalar nada).
+# Los valores marcados [SUPUESTO] son orientativos y hay que citar una fuente o justificarlos en el informe.
+
+[energia]
+horas_anio = 8760                  # horas de un año
+factor_carga = 0.80                # [SUPUESTO] % medio de la potencia TI que se usa realmente
+temp_referencia_c = 15.0           # [SUPUESTO] por debajo de esta temperatura media hay free cooling
+pue_penalizacion_por_grado = 0.02  # [SUPUESTO] el PUE sube 0,02 por cada °C de temperatura media sobre la referencia
+umbral_cuota_viable_pct = 2.0      # [SUPUESTO] cuota del CPD sobre la demanda provincial: < 2 % = viable
+umbral_cuota_alto_pct = 5.0        # [SUPUESTO] > 5 % = alto impacto (entre ambos: atención)
+
+[agua]
+# WUE por defecto (litros de agua por kWh de energía TI). [SUPUESTO] valores orientativos de la literatura del sector.
+wue_aire = 0.2
+wue_adiabatica = 0.8
+wue_evaporativa = 1.8
+wue_inmersion = 0.1
+presion_baja_pct = 0.1             # [SUPUESTO] agua anual del CPD / volumen embalsado de la provincia: < 0,1 % = baja
+presion_alta_pct = 1.0             # [SUPUESTO] > 1 % = alta
+llenado_critico_pct = 40.0         # [SUPUESTO] embalses por debajo de este llenado agravan el riesgo
+anomalia_critica_pct = -15.0       # [SUPUESTO] anomalía frente a la media de 10 años que agrava el riesgo
+
+[economico]
+tarifa_agua_eur_m3 = 1.5           # [SUPUESTO] tarifa industrial del agua
+coste_personal_eur_anio = 45000.0  # [SUPUESTO] coste medio por empleado
+mantenimiento_pct_capex = 0.02     # [SUPUESTO] mantenimiento anual como % de la inversión inicial
+tasa_descuento = 0.08              # [SUPUESTO] para el VAN
+tarifa_eur_kw_mes = 250.0          # [SUPUESTO] ingreso 'todo incluido' (energía incluida) por kW TI contratado y mes
+ocupacion_objetivo = 0.70          # [SUPUESTO] % de la potencia TI contratada en régimen estable
+rampa_ocupacion_anios = 3          # [SUPUESTO] años que tarda en llegar a la ocupación objetivo
+
+[emisiones]
+factor_emision_t_mwh = 0.15        # [SUPUESTO] t CO2 por MWh del mix eléctrico peninsular (citar REE/MITECO)
+
+[demanda]
+# Previsión de la demanda eléctrica nacional (modelos/prevision_demanda.py)
+anio_inicio = 2026                 # primer año proyectado
+horizonte_anios = 10               # 2026-2035
+intervalo = 0.8                    # banda de incertidumbre del 80 %
+anios_prueba = [2023, 2024, 2025]  # validación temporal: se predice cada uno de estos años entrenando con lo anterior
+tolerancia_parsimonia = 0.05       # se prefiere la variante de Prophet más simple si su error es <5 % peor que el mejor
+covid_inicio = "2020-03-14"        # confinamiento: variable 0/1 para que no distorsione la tendencia
+covid_fin = "2020-06-21"
+fourier_k = 3                      # armónicos anuales del SARIMAX
+n_muestras_backtest = 200          # trayectorias simuladas por Prophet en la validación
+n_muestras_proyeccion = 100        # trayectorias simuladas por Prophet (solo para su banda de ruido diario)
+crecimiento_bajo_pct = -0.5        # [SUPUESTO] escenario bajo: la demanda cae 0,5 %/año (eficiencia, autoconsumo)
+crecimiento_alto_pct = 2.0         # [SUPUESTO] escenario alto: +2 %/año (electrificación; similar al repunte de 2025 que extrapola un Prophet flexible)
+
+[ranking]
+# Ranking multicriterio TOPSIS por provincia (modelos/ranking_multicriterio.py). Todo son decisiones del equipo, no datos.
+peso_tendencia = 0.20              # [SUPUESTO] cada criterio con serie = 80 % nivel + 20 % tendencia
+winsor_pct = 5                     # los extremos (percentil 5 y 95) se recortan antes de normalizar a 0-1
+n_sensibilidad = 1000              # repeticiones del análisis de sensibilidad de pesos
+concentracion_dirichlet = 50       # cuánto se parecen los pesos simulados a los de partida (más alto = más parecidos)
+tendencia_minima = "orientativa"   # tendencias con fiabilidad 'no concluyente' cuentan como neutras (0,5)
+
+[ranking.pesos]
+# [SUPUESTO] pesos por defecto (suman 100); el chatbot los ajusta según lo que responda el usuario
+energia = 25                       # peso del CPD sobre la demanda eléctrica de la provincia
+clima = 20                         # temperatura media y días de calor extremo (refrigeración)
+conectividad = 20                  # fibra FTTH por 1.000 habitantes
+agua = 15                          # presión sobre los embalses y estado de los embalses
+suelo = 10                         # precio del suelo industrial
+talento = 10                       # % de población con estudios superiores
+
+[ranking.ajustes]
+# [SUPUESTO] multiplicadores de peso según las respuestas del usuario (después se renormaliza a 100)
+agua_evaporativa = 2.0
+agua_adiabatica = 1.5
+agua_aire = 0.5
+agua_inmersion = 0.5
+clima_si_pue_menor_de = 1.3        # un PUE tan exigente depende más del clima...
+clima_multiplicador = 1.5
+energia_si_potencia_mayor_de_mw = 30   # un CPD muy grande depende más de la red...
+energia_multiplicador = 1.5
+conectividad_si_trafico_pico_gbps_mayor_de = 100
+conectividad_multiplicador = 1.5
+
+[auditoria]
+# Control del ranking con modelos entrenados (modelos/auditoria_cpd.py): ¿qué variables distinguen las provincias con CPD?
+semilla = 42
+tolerancia_pr_auc = 0.03           # se elige el modelo MÁS SIMPLE cuyo PR-AUC esté a menos de 0,03 del mejor
+n_repeticiones_cv = 6              # repeticiones de la validación cruzada (5 pliegues) para las importancias
+excluidas = ["n_cpds_existentes", "redes_cpds"]   # variables que SON la respuesta: se quitan para no hacer trampa
+rf_arboles = 500
+rf_min_hoja = 2                    # árboles poco profundos: con 52 filas un árbol profundo memoriza
+xgb_arboles = 150
+xgb_profundidad = 2
+xgb_tasa = 0.05
+
+[simulador]
+# Valores por defecto y límites de las entradas (modelos/simulador.py). Se usan cuando el usuario no sabe o no indica un dato.
+pue_defecto = 1.4                   # [SUPUESTO] PUE típico de un CPD moderno
+inversion_por_mw_eur = 10000000.0   # [SUPUESTO] CAPEX por MW de potencia TI (rango habitual 8-12 M€/MW; contrastar con informes del sector)
+personal_por_mw = 3.0               # [SUPUESTO] empleados por MW de potencia TI
+vida_util_defecto_anios = 15
+vida_minima_anios = 1
+vida_maxima_anios = 50
+potencia_minima_mw = 0.1
+potencia_maxima_mw = 500.0
+pue_minimo = 1.0
+pue_maximo = 3.0
+top_n = 5                           # provincias que se evalúan a fondo (con Monte Carlo) como recomendadas
+tamano_pequeno_mw = 3.0             # [SUPUESTO] potencia TI de un CPD «pequeño» (rango habitual 1-5 MW); solo para la pregunta «¿cuál es la peor/mejor provincia?»
+tamano_mediano_mw = 20.0            # [SUPUESTO] CPD «mediano» (10-30 MW)
+tamano_grande_mw = 80.0             # [SUPUESTO] CPD «grande» (50 MW o más)
+kwh_hogar_anio = 3500.0             # [SUPUESTO] consumo eléctrico medio de un hogar español (orden de magnitud; contrastar con IDAE/INE). Solo sirve para dar ejemplos
+litros_persona_dia = 133.0          # [SUPUESTO] consumo doméstico de agua por persona y día (orden de magnitud; contrastar con INE). Solo sirve para dar ejemplos
+
+[monte_carlo]
+n_simulaciones = 5000
+semilla = 42
+pue_variacion = 0.05               # el PUE se simula con distribución triangular ±0,05
+ocupacion_min = 0.50               # ocupación: triangular (mín, objetivo, máx)
+ocupacion_max = 0.90
+tarifa_variacion_pct = 0.15        # la tarifa se simula ±15 %

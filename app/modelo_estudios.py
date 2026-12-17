@@ -12,7 +12,7 @@ Salida
 
 Cómo usarlo
     from modelo_estudios import responder
-    responder("Alcobendas")            # {'estado': 'ok', 'respuesta': 'sí', ...}
+    responder("Alcobendas")            # {'estado': 'ok', 'respuesta': 'yes', ...}
     responder("Villanueva del Campillo, Ávila")
     Desde la raíz: .venv\\Scripts\\python.exe app/modelo_estudios.py "Alacant"
 
@@ -75,26 +75,26 @@ def responder(texto: str) -> dict:
         sug = difflib.get_close_matches(normalizar(_separar_provincia(texto)[0]), df["_nombre"].tolist(), n=3, cutoff=0.7)
         nombres = df[df["_nombre"].isin(sug)]["municipio"].drop_duplicates().tolist()
         return {"estado": "no_encontrado", "sugerencias": nombres,
-                "mensaje": "No encuentro ese municipio." + (f" ¿Quizá {', '.join(nombres)}?" if nombres else "")}
+                "mensaje": "I can't find that municipality." + (f" Maybe {', '.join(nombres)}?" if nombres else "")}
     if len(hit) > 1:
         opciones = [f"{r.municipio} ({r.provincia})" for r in hit.itertuples()]
         return {"estado": "ambiguo", "opciones": opciones,
-                "mensaje": "Hay varios municipios con ese nombre: " + "; ".join(opciones) + ". ¿Cuál?"}
+                "mensaje": "Several municipalities have that name: " + "; ".join(opciones) + ". Which one?"}
     r = hit.iloc[0]
     base = {"municipio": r.municipio, "provincia": r.provincia, "cod_ine": r.cod_ine, "umbral_mediana_pct": round(umbral, 1)}
     if pd.isna(r.pct_estudios_superiores):
         return {**base, "estado": "sin_datos",
-                "mensaje": f"No tengo datos de estudios superiores de {r.municipio} ({r.provincia}): "
-                           "el INE solo los publica para unos 4.100 municipios."}
+                "mensaje": f"I have no higher-education data for {r.municipio} ({r.provincia}): "
+                           "INE only publishes it for about 4,100 municipalities."}
     pct = float(r.pct_estudios_superiores)
     # Percentil: % de municipios con dato que tienen menos estudios superiores que éste.
     percentil = round(float((df["pct_estudios_superiores"].dropna() < pct).mean() * 100))
     si = pct > umbral
-    return {**base, "estado": "ok", "respuesta": "sí" if si else "no", "pct_estudios_superiores": round(pct, 1),
+    return {**base, "estado": "ok", "respuesta": "yes" if si else "no", "pct_estudios_superiores": round(pct, 1),
             "percentil": percentil,
-            "mensaje": (f"{'Sí' if si else 'No'}: en {r.municipio} ({r.provincia}) el {pct:.1f} % de la población tiene "
-                        f"estudios superiores, {'por encima' if si else 'por debajo'} de la mediana nacional "
-                        f"({umbral:.1f} %). Está en el percentil {percentil}.")}
+            "mensaje": (f"{'Yes' if si else 'No'}: in {r.municipio} ({r.provincia}) {pct:.1f}% of the population has "
+                        f"higher education, {'above' if si else 'below'} the national median "
+                        f"({umbral:.1f}%). It is at percentile {percentil}.")}
 
 
 if __name__ == "__main__":

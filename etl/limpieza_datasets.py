@@ -9,7 +9,7 @@ Salida   : data/clean/csv/<tema>/*.csv    (legible, para Streamlit)
 Temas: energia (demanda, eolica, solar, precio), clima, agua, demografia, suelo,
        telecomunicaciones.
 
-Decisiones principales (se detallan en docs/Proyecto3-CPD.docx):
+Decisiones principales:
   * Todos los ficheros se leen en UTF-8 (con BOM) y se guardan en UTF-8.
   * Los outliers NO se borran, se marcan (un pico de demanda es información real).
   * Valores no numéricos ("n.s.", ".", "N/A") pasan a NaN, nunca a 0.

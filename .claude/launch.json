@@ -26,6 +26,21 @@
         "8767"
       ],
       "port": 8767
+    },
+    {
+      "name": "asistente-cpd",
+      "runtimeExecutable": ".venv/Scripts/streamlit.exe",
+      "runtimeArgs": [
+        "run",
+        "app/chat_cpd.py",
+        "--server.headless",
+        "true",
+        "--client.toolbarMode",
+        "minimal",
+        "--server.port",
+        "8768"
+      ],
+      "port": 8768
     }
   ]
 }

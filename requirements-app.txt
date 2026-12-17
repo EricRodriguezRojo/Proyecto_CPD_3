@@ -1,0 +1,14 @@
+# Project 3 - MINIMUM dependencies to RUN the web application (assistant, simulator, model dashboard, data explorer).
+# Use this file to deploy the app on a server: the models (Prophet, XGBoost, scikit-learn...) are only needed to RE-CALCULATE
+# the results in data/analysis, not to show them. Checked by importing the app with those packages blocked (no errors).
+# Python 3.11 or newer.
+#
+#   .venv\Scripts\python.exe -m pip install -r requirements-app.txt
+
+streamlit>=1.68
+pandas>=3.1
+numpy>=2.5
+scipy>=1.18
+pyarrow>=26.0
+plotly>=7.2
+duckdb>=2.0
