@@ -1,0 +1,13 @@
+{
+  "variante": "plana",
+  "tendencia_historica": {
+    "pendiente_mw_por_anio": -151.45939217292016,
+    "pendiente_pct_anual": -0.561945760329629,
+    "p_valor_mann_kendall": 0.7194444444444444,
+    "n_anios": 6
+  },
+  "entrenado_con": [
+    "2020-01-01",
+    "2025-12-31"
+  ]
+}

@@ -1,0 +1,4 @@
+﻿perfil,pesos,top5,auc_vs_cpds
+"A. 20 MW, evaporative (example)","energia 22, clima 17, conectividad 17, agua 26, suelo 9, talento 9","Barcelona, Madrid, Asturias, A Coruña, Málaga",0.6898395721925134
+"B. 20 MW, air","energia 27, clima 22, conectividad 22, agua 8, suelo 11, talento 11","Asturias, A Coruña, Barcelona, Gipuzkoa, Madrid",0.7299465240641712
+"C. 80 MW, air, PUE 1.25","energia 33, clima 26, conectividad 17, agua 7, suelo 9, talento 9","Asturias, A Coruña, Barcelona, Gipuzkoa, Madrid",0.7165775401069518

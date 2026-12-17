@@ -1,0 +1,37 @@
+# Project 3 - Python dependencies of the whole project: ETL, models, simulator, web app, tests,
+# Word documents and demo video. Python 3.11 or newer is required (the code reads TOML files with `tomllib`).
+# The versions are the ones the project was built and tested with (Python 3.14, Windows 11); newer ones are expected to work.
+#
+# Install (from the project root, inside the virtual environment):
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# --- data engineering (ETL, Data Lake, Data Warehouse) ---
+pandas>=3.1
+numpy>=2.5
+pyarrow>=26.0
+duckdb>=2.0
+openpyxl>=3.1          # read .xlsx raw files
+xlrd>=2.0              # read legacy .xls raw files
+
+# --- analysis, models and simulator ---
+scipy>=1.18
+scikit-learn>=1.10
+statsmodels>=0.15
+prophet>=1.6
+holidays>=0.110        # used by Prophet / the demand forecast
+xgboost>=3.4
+
+# --- web application (Streamlit) ---
+streamlit>=1.68
+plotly>=7.2
+
+# --- documentation (Word, figures) and demo video ---
+python-docx>=1.2
+matplotlib>=3.11
+pillow>=13.0
+
+# --- tests ---
+pytest>=9.2
+
+# Only needed to re-download the raw data with the scripts in data/scripts/ (they use personal API keys, see the installation manual):
+#   requests

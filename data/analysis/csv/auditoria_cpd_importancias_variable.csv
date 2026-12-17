@@ -1,0 +1,21 @@
+﻿variable,bloque,importancia_rf,shap_xgb
+precio_suelo_eur_m2,suelo,0.03801587301587303,1.5192927
+poblacion_2025,energia,0.011329365079365078,0.20324461
+tasa_paro_pct_2025,sin criterio,0.005158730158730153,0.21705678
+pct_estudios_superiores_prov_2024,talento,0.004940476190476187,0.26127493
+lineas_ftth,conectividad,0.00414682539682539,0.48068967
+estaciones_5g,conectividad,0.004067460317460311,0.36871946
+viento_medio_ms,clima,0.003908730158730157,0.6142877
+temp_max_c,clima,0.0037698412698412647,0.23129955
+demanda_2025_mwh,energia,0.0023809523809523755,0.018462678
+embalses_anomalia_pct,agua,0.002063492063492062,0.23470023
+indice_envejecimiento_2025,sin criterio,0.0016468253968253926,0.07264612
+dias_calor_extremo_por_estacion_anio,clima,0.0015476190476190457,0.049764965
+embalses_pct_llenado,agua,0.00023809523809523568,0.3884616
+temp_media_c,clima,9.920634920634903e-05,0.19993132
+hum_media_pct,clima,0.0,0.11159281
+penetracion_ftth_pct,conectividad,0.0,0.07109011
+crecimiento_poblacion_2021_2025_pct,sin criterio,0.0,0.019384159
+ftth_por_1000_hab,conectividad,0.0,0.03622338
+demanda_mwh_por_habitante,energia,0.0,0.14754874
+tasa_actividad_pct_2025,sin criterio,0.0,0.021268645

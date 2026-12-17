@@ -1,0 +1,11 @@
+# Dependencias extra de la Fase 5 (modelos/). Instalar en el entorno del proyecto:
+#   .venv\Scripts\python.exe -m pip install -r modelos/requirements.txt
+numpy
+pandas
+pyarrow
+scipy
+prophet
+statsmodels
+holidays
+scikit-learn
+xgboost
